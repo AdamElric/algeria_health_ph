@@ -15,7 +15,6 @@
             <GameDBLocalizedString><LocID>NURSE_LEVEL_2</LocID><Text>Infirmier de santé publique</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>NURSE_LEVEL_3</LocID><Text>Infirmier major</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_EMERGENCY</LocID><Text>UMC (Urgences médico-chirurgicales)</Text></GameDBLocalizedString>
-            <GameDBLocalizedString><LocID>DPT_ICU</LocID><Text>Réanimation</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_GENERAL_SURGERY_DEPARTMENT</LocID><Text>Service de chirurgie générale</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_INTERNAL_MEDICINE_DEPARTMENT</LocID><Text>Service de médecine interne</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY</LocID><Text>Service d'orthopédie et traumatologie</Text></GameDBLocalizedString>
@@ -23,6 +22,9 @@
             <GameDBLocalizedString><LocID>DPT_NEUROLOGY</LocID><Text>Service de neurologie</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_RADIOLOGY</LocID><Text>Service d'imagerie médicale</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_LAB</LocID><Text>Laboratoire central</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_ICU</LocID><Text>Réanimation polyvalente (A/R)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_DOC_SPEC_ANESTHESIOLOGY</LocID><Text>Anesthésie-Réanimation</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_DOC_SPEC_CRITICAL_CARE</LocID><Text>Réanimation médicale</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>HIRING_SHIFT_DAY_CLINIC</LocID><Text>Jour : consultations</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>HIRING_SHIFT_NIGHT_CLINIC</LocID><Text>Garde : consultations</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>HIRING_SHIFT_DAY_HOSPITALIZATION</LocID><Text>Jour : hospitalisation</Text></GameDBLocalizedString>

@@ -124,6 +124,40 @@ def traitement_xml(tid, t):
             <DressLevel>FULL</DressLevel>
             <DressLevelAfter>FULL</DressLevelAfter>"""
         type_, gene, extra = "PROCEDURE", "Low", ""
+    elif d == "geste_ar":
+        tag = C.SERVICES["DPT_ALG_CTD"]["tag_bureau"]
+        proc = f"""            <StaffSelectionRules>REQUIRED_ROOM_OR_DEFAULT_ROOM</StaffSelectionRules>
+            <RequiredSkillsToPrescribe>
+                <SkillRef>SKILL_DOC_SPEC_ANESTHESIOLOGY</SkillRef>
+            </RequiredSkillsToPrescribe>
+            <RequiredDoctorQualificationList>
+                <SkillRef>SKILL_DOC_SPEC_ANESTHESIOLOGY</SkillRef>
+            </RequiredDoctorQualificationList>
+            <RequiredEquipmentList>
+                <RequiredEquipment>
+                    <Tag>doc_equipment</Tag>
+                </RequiredEquipment>
+                <RequiredEquipment>
+                    <Tag>clean_hands</Tag>
+                </RequiredEquipment>
+            </RequiredEquipmentList>
+            <RequiredRoomTags>
+                <Tag>{tag}</Tag>
+            </RequiredRoomTags>
+            <ProcedureScript>ProcedureScriptTreatmentProcedure</ProcedureScript>
+            <AnimationSetupSitting>
+                <AnimationNameIn>stand_treatment_in</AnimationNameIn>
+                <AnimationNameIdle>stand_treatment_idle</AnimationNameIdle>
+                <AnimationNameOut>stand_treatment_out</AnimationNameOut>
+            </AnimationSetupSitting>
+            <AnimationSetupLying>
+                <AnimationNameIn>stand_treatment_in</AnimationNameIn>
+                <AnimationNameIdle>stand_treatment_idle</AnimationNameIdle>
+                <AnimationNameOut>stand_treatment_out</AnimationNameOut>
+            </AnimationSetupLying>
+            <DressLevel>FULL</DressLevel>
+            <DressLevelAfter>FULL</DressLevelAfter>"""
+        type_, gene, extra = "PROCEDURE", "Medium", ""
     else:
         raise ValueError(d)
     return f"""
@@ -212,11 +246,11 @@ def pathologie_xml(did, p):
         ajouter(trts, "TRT_HOSPITALIZATION_NORMAL")
     for e in exams:
         verifier_exam(e, did)
-        if e not in BASE["dept_exams"].get(p["service"], []):
+        if p["service"] in BASE["dept_exams"] and e not in BASE["dept_exams"][p["service"]]:
             avertissements.append(f"{did} : {e} n'est utilisé par aucune maladie de base de {p['service']}")
     for t in trts:
         verifier_trt(t, did)
-        if t not in trt_mod and t not in BASE["dept_treatments"].get(p["service"], []):
+        if t not in trt_mod and p["service"] in BASE["dept_treatments"] and t not in BASE["dept_treatments"][p["service"]]:
             avertissements.append(f"{did} : {t} n'est utilisé par aucune maladie de base de {p['service']}")
     if p["frequence"] not in BASE["occurrences"]:
         erreurs.append(f"{did} : fréquence inconnue {p['frequence']}")
@@ -251,6 +285,81 @@ def pathologie_xml(did, p):
         <Tags>
 {tags}        </Tags>
     </GameDBMedicalCondition>
+"""
+
+
+# ---------------------------------------------------------------- services
+def salles_xml(svc):
+    with open(os.path.join(ICI, "modele_bureau_consultation.xml.in"), encoding="utf-8") as f:
+        a = f.read()
+    with open(os.path.join(ICI, "modele_bureau_hospitalisation.xml.in"), encoding="utf-8") as f:
+        b = f.read()
+    a = (a.replace("ROOM_TYPE_INTERNAL_MEDICINE_OFFICE", svc["bureau"])
+          .replace("<Tag>intern_workspace</Tag>", "")
+          .replace("<Tag>internal_medicine_office</Tag>", f"<Tag>{svc['tag_bureau']}</Tag>")
+          .replace("SKILL_DOC_SPEC_INTERNAL_MEDICINE", svc["specialite"]))
+    b = (b.replace("ROOM_TYPE_INPATIENT_IM_OFFICE", svc["bureau_hospit"])
+          .replace("<Tag>internal_medicine_office</Tag>", f"<Tag>{svc['tag_bureau']}</Tag>")
+          .replace("<Tag>im_inpatient_office</Tag>", f"<Tag>{svc['tag_bureau_hospit']}</Tag>"))
+    for x in (a, b):
+        if "INTERNAL_MEDICINE" in x or "_IM_" in x:
+            erreurs.append("modèle de salle mal adapté")
+    return "\n" + a + "\n\n" + b + "\n"
+
+
+def salle(ref, mini, maxi):
+    return f"""            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>{ref}</RoomDatabaseEntryRef>
+                <MinCount>{mini}</MinCount>
+                <MaxCount>{maxi}</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+"""
+
+
+def service_xml(did, svc):
+    return f"""
+    <GameDBDepartment ID="{did}">
+        <LockedByDefault>false</LockedByDefault>
+        <HospitalizationLockedByDefault>true</HospitalizationLockedByDefault>
+        <MinDoctorLevel>2</MinDoctorLevel>
+        <PatientGenerationWeight>{svc['poids_patients']}</PatientGenerationWeight>
+        <FirstDoctorSpecialization>{svc['specialite']}</FirstDoctorSpecialization>
+        <SecondDoctorSpecializations>
+            <SkillRef>SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS</SkillRef>
+            <SkillRef>SKILL_DOC_SPEC_CRITICAL_CARE</SkillRef>
+        </SecondDoctorSpecializations>
+        <SurgerySpecialization>{svc['specialite']}</SurgerySpecialization>
+        <RequiredRoomsClinic>
+{salle(svc['bureau'], 1, 1)}{salle('ROOM_TYPE_WAITING', 1, 1)}{salle('ROOM_TYPE_CLEANING_CLOSET', 0, 1)}{salle('ROOM_TYPE_RECEPTION', 0, 1)}        </RequiredRoomsClinic>
+        <SharedRoomsClinic>
+{salle('ROOM_TYPE_WC', 0, 1)}{salle('ROOM_TYPE_COMMON_ROOM', 0, 1)}{salle('ROOM_TYPE_CORRIDOR', 0, 1)}{salle('ROOM_TYPE_ELEVATOR_MARKER', 0, 2)}        </SharedRoomsClinic>
+        <RequiredRoomsHospitalization>
+{salle('ROOM_TYPE_ON_CALL_ROOM', 1, 1)}{salle('ROOM_TYPE_NURSES_STATION', 1, 1)}{salle(svc['bureau_hospit'], 1, 1)}{salle('ROOM_TYPE_INPATIENT_WARD', 1, 1)}        </RequiredRoomsHospitalization>
+        <SharedRoomsHospitalization>
+{salle('ROOM_TYPE_OPERATING_ROOM', 0, 1)}        </SharedRoomsHospitalization>
+        <MinClinicnDoctorsDay>1</MinClinicnDoctorsDay>
+        <MinStretchers>1</MinStretchers>
+        <MinHospitalizationDoctorsDay>2</MinHospitalizationDoctorsDay>
+        <MinHospitalizationDoctorNight>1</MinHospitalizationDoctorNight>
+        <MinHospitalizationNursesDay>2</MinHospitalizationNursesDay>
+        <MinHospitalizationNursesNight>1</MinHospitalizationNursesNight>
+        <MinSurgeonsDay>0</MinSurgeonsDay>
+        <MinAnestezilogistDay>0</MinAnestezilogistDay>
+        <MinSurgeryNurseDay>0</MinSurgeryNurseDay>
+        <IconID>{svc['icone']}</IconID>
+        <PatientRounds>
+            <ExaminationRef>EXM_INTERVIEW</ExaminationRef>
+            <ExaminationRef>EXM_PHYSICAL_AND_VISUAL_EXAMINATION</ExaminationRef>
+        </PatientRounds>
+        <PrefabTag>ui_prefab_emergency</PrefabTag>
+        <PrefabButtonIndex>1</PrefabButtonIndex>
+        <PrestigeModifierStaff>1.0</PrestigeModifierStaff>
+        <PrestigeModifierPatients>1.0</PrestigeModifierPatients>
+        <PrestigeModifierTreated>1.0</PrestigeModifierTreated>
+        <PrestigeModifierDead>1.0</PrestigeModifierDead>
+        <DisplayIndex>{svc['ordre']}</DisplayIndex>
+        <DiagnosisRoleIcon>424</DiagnosisRoleIcon>
+    </GameDBDepartment>
 """
 
 
@@ -289,11 +398,16 @@ def main():
         par_service.setdefault(p["service"], []).append(pathologie_xml(did, p))
     noms = {C.IM: "MedecineInterne", C.CG: "ChirurgieGenerale", C.URG: "Urgences",
             C.CARDIO: "Cardiologie", C.NEURO: "Neurologie", C.ORTHO: "Orthopedie"}
+    noms.update({k: v["nom_fichier"] for k, v in C.SERVICES.items()})
     for svc, corps in par_service.items():
         ecrire(f"Pathologies/Pathologies_{noms[svc]}.xml", "".join(corps))
     with open(os.path.join(ICI, "porc_desactive.xml.in"), encoding="utf-8") as f:
         ecrire("Pathologies/Desactivees_jeu_de_base.xml",
                "\n    <!-- Ténia du porc : sans objet en Algérie, désactivé. -->\n" + f.read() + "\n")
+
+    for did, svc in C.SERVICES.items():
+        ecrire(f"Services/Service_{svc['nom_fichier']}.xml", service_xml(did, svc))
+        ecrire(f"Services/Salles_{svc['nom_fichier']}.xml", salles_xml(svc))
 
     contenu_fr = ""
     for k, v in C.PATHOLOGIES.items():
@@ -302,6 +416,11 @@ def main():
         contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
     for k, v in C.TRAITEMENTS.items():
         contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
+    for did, svc in C.SERVICES.items():
+        contenu_fr += chaine(did, svc["nom"])
+        for cle in ("bureau", "bureau_hospit"):
+            contenu_fr += chaine(svc[cle], svc["nom_" + cle])
+            contenu_fr += chaine(svc[cle] + "_DESCRIPTION", svc["description_" + cle])
     renommages = "".join(chaine(k, v) for k, v in C.RENOMMAGES.items())
 
     ecrire("Traductions/Fr/Textes_CHU_Algerie_Fr.xml",

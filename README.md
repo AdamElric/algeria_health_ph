@@ -20,7 +20,7 @@ neurologie, imagerie médicale et laboratoire central.
 **Gardes** : l'équipe de nuit devient « Garde : consultations » et
 « Garde : hospitalisation ».
 
-**13 pathologies algériennes**
+**Pathologies algériennes** (13 au départ, plus celles de réanimation et du CTD)
 
 | Service | Pathologie | Diagnostic | Prise en charge |
 |---|---|---|---|
@@ -41,6 +41,14 @@ neurologie, imagerie médicale et laboratoire central.
 **Évacuations** : un nouveau traitement « Évacuation vers un centre de
 référence ». Le médecin le prescrit une fois le diagnostic posé et le patient
 quitte le CHU. L'hôpital touche moins d'argent que s'il l'avait soigné.
+
+**Anesthésie-réanimation** : spécialisations renommées « Anesthésie-Réanimation »
+et « Réanimation médicale », réanimation renommée « Réanimation polyvalente (A/R) »,
+3 pathologies de réanimation (organophosphorés, alpha-chloralose, scorpion grave
+avec OAP) et un nouveau service **CTD** tenu par les A/R. Le CTD propose 4 gestes :
+infiltration transforaminale, cryoneurolyse, radiofréquence facettaire et bloc
+d'Arnold. Détails et limites dans
+[docs/organisation_anesthesie_reanimation.md](docs/organisation_anesthesie_reanimation.md).
 
 **Ténia du porc** : désactivé, car sans objet en Algérie.
 

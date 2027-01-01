@@ -12,6 +12,7 @@ URG = "DPT_EMERGENCY"
 CARDIO = "DPT_CARDIOLOGY"
 NEURO = "DPT_NEUROLOGY"
 ORTHO = "DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY"
+CTD = "DPT_ALG_CTD"  # service créé par le mod (voir SERVICES)
 
 # ---------------------------------------------------------------------------
 # Nouveaux traitements
@@ -34,6 +35,26 @@ TRAITEMENTS = {
         nom="Sérovaccination antirabique",
         description="Lavage prolongé de la plaie, sérum antirabique et première dose de vaccin "
                     "(Institut Pasteur d'Algérie). La suite du protocole se fait au centre antirabique."),
+    # Gestes du CTD : réalisés par un anesthésiste-réanimateur dans le bureau du CTD.
+    "TRT_ALG_INFILTRATION_TRANSFORAMINALE": dict(
+        modele="geste_ar", icone=1959, cout=300,
+        nom="Infiltration transforaminale (TFI)",
+        description="Injection de corticoïde au contact de la racine nerveuse, sous contrôle "
+                    "radioscopique, par un anesthésiste-réanimateur du CTD."),
+    "TRT_ALG_CRYONEUROLYSE": dict(
+        modele="geste_ar", icone=1959, cout=400,
+        nom="Cryoneurolyse",
+        description="Destruction réversible d'un nerf périphérique douloureux par le froid, "
+                    "guidée par l'échographie."),
+    "TRT_ALG_RADIOFREQUENCE_FACETTAIRE": dict(
+        modele="geste_ar", icone=1959, cout=400,
+        nom="Thermocoagulation par radiofréquence des facettes",
+        description="Dénervation par radiofréquence des branches médiales innervant les "
+                    "articulations zygapophysaires."),
+    "TRT_ALG_BLOC_ARNOLD": dict(
+        modele="geste_ar", icone=1959, cout=150,
+        nom="Bloc du grand nerf occipital (Arnold)",
+        description="Infiltration d'anesthésique local et de corticoïde au contact du grand nerf occipital."),
 }
 
 # ---------------------------------------------------------------------------
@@ -99,6 +120,39 @@ SYMPTOMES_PRINCIPAUX = {
         examens=["EXM_X_RAY_LOWER_LIMB"], traitement="TRT_OSTEOMYELITIS_SURGERY", danger="Medium",
         icone=1221, nom="Ostéite sur pied diabétique",
         description="La radiographie du pied montre une ostéite sous un mal perforant plantaire."),
+    # --- Réanimation ---
+    "SYM_ALG_CHOLINESTERASES_EFFONDREES": dict(
+        examens=["EXM_BLOOD_TEST_TESTING"], traitement="TRT_INTRAVENOUS_ATROPINE", danger="High",
+        collapsus=("SYM_DYSPNEA", 1, 6), icone=1203,
+        nom="Cholinestérases effondrées",
+        description="Le dosage des cholinestérases confirme une intoxication aux organophosphorés."),
+    "SYM_ALG_ALPHA_CHLORALOSE": dict(
+        examens=["EXM_BLOOD_TEST_TESTING"], traitement="TRT_ANTI_SEIZURES_MEDICINE", danger="High",
+        collapsus=("SYM_UNCONSCIOUSNESS", 1, 6), icone=1203,
+        nom="Alpha-chloralose retrouvé",
+        description="La recherche toxicologique retrouve de l'alpha-chloralose (raticide)."),
+    "SYM_ALG_OAP_SCORPIONIQUE": dict(
+        examens=["EXM_CC_ECHO", "EXM_X_RAY_TORSO"], traitement="TRT_ARTIFICIAL_VENTILATION",
+        danger="High", collapsus=("SYM_HEART_FAILURE", 0.5, 4), icone=1289,
+        nom="Œdème pulmonaire cardiogénique scorpionique",
+        description="Dysfonction ventriculaire gauche avec œdème pulmonaire après une piqûre de scorpion."),
+    # --- CTD ---
+    "SYM_ALG_CONFLIT_DISCO_RADICULAIRE": dict(
+        examens=["EXM_MRI"], traitement="TRT_ALG_INFILTRATION_TRANSFORAMINALE", danger="Low",
+        icone=1219, nom="Conflit disco-radiculaire",
+        description="L'IRM montre une hernie discale au contact de la racine douloureuse."),
+    "SYM_ALG_NEVROME_DOULOUREUX": dict(
+        examens=["EXM_PHYSICAL_AND_VISUAL_EXAMINATION"], traitement="TRT_ALG_CRYONEUROLYSE",
+        danger="Low", icone=1753, nom="Névrome cicatriciel douloureux",
+        description="Point gâchette sur la cicatrice reproduisant la douleur neuropathique."),
+    "SYM_ALG_ARTHROSE_ZYGAPOPHYSAIRE": dict(
+        examens=["EXM_X_RAY_BACK", "EXM_CT"], traitement="TRT_ALG_RADIOFREQUENCE_FACETTAIRE",
+        danger="Low", icone=1217, nom="Arthrose zygapophysaire",
+        description="L'imagerie montre une arthrose des articulations postérieures lombaires."),
+    "SYM_ALG_NEVRALGIE_OCCIPITALE": dict(
+        examens=["EXM_PHYSICAL_AND_VISUAL_EXAMINATION"], traitement="TRT_ALG_BLOC_ARNOLD",
+        danger="Low", icone=1759, nom="Névralgie occipitale",
+        description="Douleur reproduite par la pression du point d'émergence du grand nerf occipital."),
 }
 
 # ---------------------------------------------------------------------------
@@ -236,6 +290,91 @@ PATHOLOGIES = {
         nom="Pied diabétique infecté",
         description="Complication du diabète, très fréquent en Algérie : mal perforant plantaire "
                     "compliqué d'ostéite. Parage chirurgical et antibiothérapie."),
+    # --- Réanimation (hospitalisation en réanimation) ---
+    "DIA_ALG_INTOX_ORGANOPHOSPHORES": dict(
+        service=IM, principal="SYM_ALG_CHOLINESTERASES_EFFONDREES", frequence="OCCURRENCE_UNCOMMON",
+        consultation=False, duree=3, paiement=2500, icone=1203,
+        signes=[("SYM_SWEATING", 80), ("SYM_VOMITING", 60), ("SYM_BRADYCARDIA", 60),
+                ("SYM_BREATHING_DIFFICULTIES", 60), ("SYM_DIARRHEA", 50), ("SYM_SPASMS", 40),
+                ("SYM_CONFUSION", 40)],
+        en_plus=["TRT_HOSPITALIZATION_ICU", "TRT_OXYGENOTHERAPY"],
+        nom="Intoxication aux organophosphorés",
+        description="Intoxication par un insecticide agricole, accidentelle ou volontaire. "
+                    "Syndrome muscarinique et nicotinique ; atropine à fortes doses en réanimation."),
+    "DIA_ALG_INTOX_ALPHA_CHLORALOSE": dict(
+        service=IM, principal="SYM_ALG_ALPHA_CHLORALOSE", frequence="OCCURRENCE_UNCOMMON",
+        consultation=False, duree=2, paiement=2000, icone=1203,
+        signes=[("SYM_SEIZURES", 60), ("SYM_CONFUSION", 60), ("SYM_SPASMS", 50),
+                ("SYM_UNCONSCIOUSNESS", 40), ("SYM_VOMITING", 30)],
+        en_plus=["TRT_HOSPITALIZATION_ICU", "TRT_ARTIFICIAL_VENTILATION"],
+        nom="Intoxication à l'alpha-chloralose",
+        description="Ingestion de raticide, surtout chez l'adolescent et l'adulte jeune. Coma "
+                    "hypertonique et convulsions ; évolution favorable sous réanimation."),
+    "DIA_ALG_SCORPION_GRAVE": dict(
+        service=IM, principal="SYM_ALG_OAP_SCORPIONIQUE", frequence="OCCURRENCE_RARE",
+        consultation=False, duree=2, paiement=3000, icone=1289,
+        signes=[("SYM_DYSPNEA", 90), ("SYM_PAIN", 70), ("SYM_SWEATING", 70),
+                ("SYM_TACHYCARDIA", 70), ("SYM_VOMITING", 60), ("SYM_HYPOTENSION", 40),
+                ("SYM_CYANOSIS", 30)],
+        en_plus=["TRT_HOSPITALIZATION_ICU", "TRT_OXYGENOTHERAPY", "TRT_DIURETICS"],
+        nom="Envenimation scorpionique grave (classe III)",
+        description="Défaillance cardiaque et œdème pulmonaire après une piqûre de scorpion, surtout "
+                    "chez l'enfant. Prise en charge en réanimation."),
+    # --- CTD (centre de traitement de la douleur, tenu par les A/R) ---
+    "DIA_ALG_RADICULALGIE_CHRONIQUE": dict(
+        service=CTD, principal="SYM_ALG_CONFLIT_DISCO_RADICULAIRE", frequence="OCCURRENCE_COMMON",
+        consultation=True, duree=10, paiement=1200, icone=1219,
+        signes=[("SYM_BACK_PAIN", 90), ("SYM_SEVERE_LEG_PAIN", 60), ("SYM_NUMBNESS", 60),
+                ("SYM_WALKING_DIFFICULTIES", 40), ("SYM_SLEEPING_DIFFICULTIES", 40),
+                ("SYM_DEPRESSION", 20)],
+        en_plus=["TRT_ANALGESICS", "TRT_REHABILITATION"],
+        nom="Lombosciatique chronique",
+        description="Radiculalgie chronique sur hernie discale, résistante au traitement médical. "
+                    "Indication d'infiltration transforaminale."),
+    "DIA_ALG_NEVROME_CICATRICIEL": dict(
+        service=CTD, principal="SYM_ALG_NEVROME_DOULOUREUX", frequence="OCCURRENCE_UNCOMMON",
+        consultation=True, duree=10, paiement=1400, icone=1753,
+        signes=[("SYM_PAIN", 90), ("SYM_NUMBNESS", 40), ("SYM_SLEEPING_DIFFICULTIES", 40),
+                ("SYM_ANXIETY", 30)],
+        en_plus=["TRT_ANALGESICS"],
+        nom="Douleur neuropathique post-chirurgicale",
+        description="Douleur chronique sur névrome cicatriciel après une chirurgie (hernie inguinale, "
+                    "thoracotomie…). Indication de cryoneurolyse."),
+    "DIA_ALG_LOMBALGIE_FACETTAIRE": dict(
+        service=CTD, principal="SYM_ALG_ARTHROSE_ZYGAPOPHYSAIRE", frequence="OCCURRENCE_COMMON",
+        consultation=True, duree=10, paiement=1300, icone=1217,
+        signes=[("SYM_BACK_PAIN", 90), ("SYM_STIFFNESS_OF_THE_BACK", 70),
+                ("SYM_SLEEPING_DIFFICULTIES", 30)],
+        en_plus=["TRT_ANALGESICS", "TRT_EXERCISE"],
+        nom="Lombalgie chronique facettaire",
+        description="Lombalgie mécanique chronique d'origine articulaire postérieure. Indication "
+                    "de thermocoagulation par radiofréquence."),
+    "DIA_ALG_NEVRALGIE_ARNOLD": dict(
+        service=CTD, principal="SYM_ALG_NEVRALGIE_OCCIPITALE", frequence="OCCURRENCE_UNCOMMON",
+        consultation=True, duree=10, paiement=700, icone=1759,
+        signes=[("SYM_HEADACHE", 90), ("SYM_NECK_PAIN", 70), ("SYM_STIFFNESS_OF_THE_NECK", 40),
+                ("SYM_PHOTOPHOBIA", 20)],
+        en_plus=["TRT_ANALGESICS"],
+        nom="Névralgie d'Arnold",
+        description="Céphalée occipitale en éclair irradiant vers le vertex. Indication de bloc du "
+                    "grand nerf occipital."),
+}
+
+# ---------------------------------------------------------------------------
+# Services créés par le mod
+# ---------------------------------------------------------------------------
+SERVICES = {
+    "DPT_ALG_CTD": dict(
+        nom="CTD (centre de traitement de la douleur)",
+        specialite="SKILL_DOC_SPEC_ANESTHESIOLOGY",
+        bureau="ROOM_TYPE_ALG_CTD_OFFICE", tag_bureau="alg_ctd_office",
+        nom_bureau="Bureau du CTD",
+        description_bureau="Consultation et gestes antalgiques (infiltrations, blocs, cryoneurolyse, "
+                           "radiofréquence) réalisés par les anesthésistes-réanimateurs.",
+        bureau_hospit="ROOM_TYPE_ALG_CTD_INPATIENT_OFFICE", tag_bureau_hospit="alg_ctd_inpatient_office",
+        nom_bureau_hospit="Bureau médical du CTD (hospitalisation)",
+        description_bureau_hospit="Bureau des médecins pour les patients du CTD hospitalisés.",
+        poids_patients=20, icone=423, ordre=95, nom_fichier="CTD"),
 }
 
 # ---------------------------------------------------------------------------
@@ -253,7 +392,6 @@ RENOMMAGES = {
     "NURSE_LEVEL_3": "Infirmier major",
     # Services du CHU
     "DPT_EMERGENCY": "UMC (Urgences médico-chirurgicales)",
-    "DPT_ICU": "Réanimation",
     "DPT_GENERAL_SURGERY_DEPARTMENT": "Service de chirurgie générale",
     "DPT_INTERNAL_MEDICINE_DEPARTMENT": "Service de médecine interne",
     "DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY": "Service d'orthopédie et traumatologie",
@@ -261,6 +399,10 @@ RENOMMAGES = {
     "DPT_NEUROLOGY": "Service de neurologie",
     "DPT_RADIOLOGY": "Service d'imagerie médicale",
     "DPT_LAB": "Laboratoire central",
+    # Anesthésie-réanimation
+    "DPT_ICU": "Réanimation polyvalente (A/R)",
+    "SKILL_DOC_SPEC_ANESTHESIOLOGY": "Anesthésie-Réanimation",
+    "SKILL_DOC_SPEC_CRITICAL_CARE": "Réanimation médicale",
     # Gardes
     "HIRING_SHIFT_DAY_CLINIC": "Jour : consultations",
     "HIRING_SHIFT_NIGHT_CLINIC": "Garde : consultations",

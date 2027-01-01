@@ -32,6 +32,20 @@
             <GameDBLocalizedString><LocID>DIA_ALG_TUMEUR_CEREBRALE_DESCRIPTION</LocID><Text>Processus expansif intracrânien. Après bilan et mise sous corticoïdes, le patient est adressé en neurochirurgie puis au centre anti-cancer.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DIA_ALG_PIED_DIABETIQUE</LocID><Text>Pied diabétique infecté</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DIA_ALG_PIED_DIABETIQUE_DESCRIPTION</LocID><Text>Complication du diabète, très fréquent en Algérie : mal perforant plantaire compliqué d'ostéite. Parage chirurgical et antibiothérapie.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_INTOX_ORGANOPHOSPHORES</LocID><Text>Intoxication aux organophosphorés</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_INTOX_ORGANOPHOSPHORES_DESCRIPTION</LocID><Text>Intoxication par un insecticide agricole, accidentelle ou volontaire. Syndrome muscarinique et nicotinique ; atropine à fortes doses en réanimation.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_INTOX_ALPHA_CHLORALOSE</LocID><Text>Intoxication à l'alpha-chloralose</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_INTOX_ALPHA_CHLORALOSE_DESCRIPTION</LocID><Text>Ingestion de raticide, surtout chez l'adolescent et l'adulte jeune. Coma hypertonique et convulsions ; évolution favorable sous réanimation.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_SCORPION_GRAVE</LocID><Text>Envenimation scorpionique grave (classe III)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_SCORPION_GRAVE_DESCRIPTION</LocID><Text>Défaillance cardiaque et œdème pulmonaire après une piqûre de scorpion, surtout chez l'enfant. Prise en charge en réanimation.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_RADICULALGIE_CHRONIQUE</LocID><Text>Lombosciatique chronique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_RADICULALGIE_CHRONIQUE_DESCRIPTION</LocID><Text>Radiculalgie chronique sur hernie discale, résistante au traitement médical. Indication d'infiltration transforaminale.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_NEVROME_CICATRICIEL</LocID><Text>Douleur neuropathique post-chirurgicale</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_NEVROME_CICATRICIEL_DESCRIPTION</LocID><Text>Douleur chronique sur névrome cicatriciel après une chirurgie (hernie inguinale, thoracotomie…). Indication de cryoneurolyse.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_LOMBALGIE_FACETTAIRE</LocID><Text>Lombalgie chronique facettaire</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_LOMBALGIE_FACETTAIRE_DESCRIPTION</LocID><Text>Lombalgie mécanique chronique d'origine articulaire postérieure. Indication de thermocoagulation par radiofréquence.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_NEVRALGIE_ARNOLD</LocID><Text>Névralgie d'Arnold</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_NEVRALGIE_ARNOLD_DESCRIPTION</LocID><Text>Céphalée occipitale en éclair irradiant vers le vertex. Indication de bloc du grand nerf occipital.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SYM_ALG_WRIGHT_POSITIF</LocID><Text>Sérodiagnostic de Wright positif</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SYM_ALG_WRIGHT_POSITIF_DESCRIPTION</LocID><Text>La sérologie confirme une infection à Brucella.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SYM_ALG_LEISHMANIES_MYELOGRAMME</LocID><Text>Corps de Leishman au myélogramme</Text></GameDBLocalizedString>
@@ -58,12 +72,39 @@
             <GameDBLocalizedString><LocID>SYM_ALG_PROCESSUS_EXPANSIF_DESCRIPTION</LocID><Text>L'imagerie montre une tumeur cérébrale qui relève de la neurochirurgie et de l'oncologie.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SYM_ALG_OSTEITE_PIED_DIABETIQUE</LocID><Text>Ostéite sur pied diabétique</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SYM_ALG_OSTEITE_PIED_DIABETIQUE_DESCRIPTION</LocID><Text>La radiographie du pied montre une ostéite sous un mal perforant plantaire.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_CHOLINESTERASES_EFFONDREES</LocID><Text>Cholinestérases effondrées</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_CHOLINESTERASES_EFFONDREES_DESCRIPTION</LocID><Text>Le dosage des cholinestérases confirme une intoxication aux organophosphorés.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_ALPHA_CHLORALOSE</LocID><Text>Alpha-chloralose retrouvé</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_ALPHA_CHLORALOSE_DESCRIPTION</LocID><Text>La recherche toxicologique retrouve de l'alpha-chloralose (raticide).</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_OAP_SCORPIONIQUE</LocID><Text>Œdème pulmonaire cardiogénique scorpionique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_OAP_SCORPIONIQUE_DESCRIPTION</LocID><Text>Dysfonction ventriculaire gauche avec œdème pulmonaire après une piqûre de scorpion.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_CONFLIT_DISCO_RADICULAIRE</LocID><Text>Conflit disco-radiculaire</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_CONFLIT_DISCO_RADICULAIRE_DESCRIPTION</LocID><Text>L'IRM montre une hernie discale au contact de la racine douloureuse.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_NEVROME_DOULOUREUX</LocID><Text>Névrome cicatriciel douloureux</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_NEVROME_DOULOUREUX_DESCRIPTION</LocID><Text>Point gâchette sur la cicatrice reproduisant la douleur neuropathique.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_ARTHROSE_ZYGAPOPHYSAIRE</LocID><Text>Arthrose zygapophysaire</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_ARTHROSE_ZYGAPOPHYSAIRE_DESCRIPTION</LocID><Text>L'imagerie montre une arthrose des articulations postérieures lombaires.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_NEVRALGIE_OCCIPITALE</LocID><Text>Névralgie occipitale</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_NEVRALGIE_OCCIPITALE_DESCRIPTION</LocID><Text>Douleur reproduite par la pression du point d'émergence du grand nerf occipital.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_EVACUATION</LocID><Text>Évacuation vers un centre de référence</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_EVACUATION_DESCRIPTION</LocID><Text>Le patient est adressé, avec une lettre de liaison, vers un établissement qui dispose du plateau technique nécessaire (chirurgie cardiaque, centre des grands brûlés, neurochirurgie, centre anti-cancer…). Le patient quitte le CHU.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_ANTITUBERCULEUX</LocID><Text>Traitement antituberculeux (2RHZE/4RH)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_ANTITUBERCULEUX_DESCRIPTION</LocID><Text>Quadrithérapie rifampicine, isoniazide, pyrazinamide, éthambutol pendant 2 mois puis bithérapie 4 mois, délivrée gratuitement par le programme national de lutte antituberculeuse (SCMR).</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_SEROVACCINATION_ANTIRABIQUE</LocID><Text>Sérovaccination antirabique</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_SEROVACCINATION_ANTIRABIQUE_DESCRIPTION</LocID><Text>Lavage prolongé de la plaie, sérum antirabique et première dose de vaccin (Institut Pasteur d'Algérie). La suite du protocole se fait au centre antirabique.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_INFILTRATION_TRANSFORAMINALE</LocID><Text>Infiltration transforaminale (TFI)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_INFILTRATION_TRANSFORAMINALE_DESCRIPTION</LocID><Text>Injection de corticoïde au contact de la racine nerveuse, sous contrôle radioscopique, par un anesthésiste-réanimateur du CTD.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_CRYONEUROLYSE</LocID><Text>Cryoneurolyse</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_CRYONEUROLYSE_DESCRIPTION</LocID><Text>Destruction réversible d'un nerf périphérique douloureux par le froid, guidée par l'échographie.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_RADIOFREQUENCE_FACETTAIRE</LocID><Text>Thermocoagulation par radiofréquence des facettes</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_RADIOFREQUENCE_FACETTAIRE_DESCRIPTION</LocID><Text>Dénervation par radiofréquence des branches médiales innervant les articulations zygapophysaires.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_BLOC_ARNOLD</LocID><Text>Bloc du grand nerf occipital (Arnold)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_BLOC_ARNOLD_DESCRIPTION</LocID><Text>Infiltration d'anesthésique local et de corticoïde au contact du grand nerf occipital.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_ALG_CTD</LocID><Text>CTD (centre de traitement de la douleur)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_CTD_OFFICE</LocID><Text>Bureau du CTD</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_CTD_OFFICE_DESCRIPTION</LocID><Text>Consultation et gestes antalgiques (infiltrations, blocs, cryoneurolyse, radiofréquence) réalisés par les anesthésistes-réanimateurs.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_CTD_INPATIENT_OFFICE</LocID><Text>Bureau médical du CTD (hospitalisation)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_CTD_INPATIENT_OFFICE_DESCRIPTION</LocID><Text>Bureau des médecins pour les patients du CTD hospitalisés.</Text></GameDBLocalizedString>
         </LocalizedStrings>
     </GameDBStringTable>
 </Database>
