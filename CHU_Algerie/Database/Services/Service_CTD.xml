@@ -11,6 +11,7 @@
         <SecondDoctorSpecializations>
             <SkillRef>SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS</SkillRef>
             <SkillRef>SKILL_DOC_SPEC_CRITICAL_CARE</SkillRef>
+            <SkillRef>SKILL_DOC_SPEC_ANESTHESIOLOGY</SkillRef>
         </SecondDoctorSpecializations>
         <SurgerySpecialization>SKILL_DOC_SPEC_ANESTHESIOLOGY</SurgerySpecialization>
         <RequiredRoomsClinic>

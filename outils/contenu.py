@@ -381,17 +381,19 @@ SERVICES = {
 # Les deux réanimations (copie de la réanimation du jeu de base, voir
 # outils/modele_reanimation.xml.in). DPT_ICU est remplacé pour être tenu par les A/R.
 # Le tri des patients entre les deux réas est fait par le plugin (dossier plugin/).
+# autres_specialites : le jeu lit la 1re pour les médecins « diagnostic avancé » et la 2e
+# (la 3e pour un service avec chirurgiens) pour l'embauche des « anesthésistes » : au moins 2.
 # ---------------------------------------------------------------------------
 REANIMATIONS = {
     "DPT_ICU": dict(
         verrou="true", ordre=30, nom_fichier="ReaAR",
         specialite="SKILL_DOC_SPEC_ANESTHESIOLOGY",
-        autres_specialites=["SKILL_DOC_SPEC_CRITICAL_CARE", "SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS"]),
+        autres_specialites=["SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS", "SKILL_DOC_SPEC_ANESTHESIOLOGY", "SKILL_DOC_SPEC_CRITICAL_CARE"]),
     "DPT_ALG_REA_MEDICALE": dict(
         verrou="false", ordre=31, nom_fichier="ReaMedicale",
         nom="Réanimation médicale",
         specialite="SKILL_DOC_SPEC_CRITICAL_CARE",
-        autres_specialites=["SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS"]),
+        autres_specialites=["SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS", "SKILL_DOC_SPEC_CRITICAL_CARE"]),
 }
 
 # ---------------------------------------------------------------------------

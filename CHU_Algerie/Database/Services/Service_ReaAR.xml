@@ -10,8 +10,9 @@
         <FirstDoctorSpecialization>SKILL_DOC_SPEC_ANESTHESIOLOGY</FirstDoctorSpecialization>
 
         <SecondDoctorSpecializations>
-            <SkillRef>SKILL_DOC_SPEC_CRITICAL_CARE</SkillRef>
             <SkillRef>SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS</SkillRef>
+            <SkillRef>SKILL_DOC_SPEC_ANESTHESIOLOGY</SkillRef>
+            <SkillRef>SKILL_DOC_SPEC_CRITICAL_CARE</SkillRef>
         </SecondDoctorSpecializations>
 
         <RequiredRoomsHospitalization>

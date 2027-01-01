@@ -327,6 +327,7 @@ def service_xml(did, svc):
         <SecondDoctorSpecializations>
             <SkillRef>SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS</SkillRef>
             <SkillRef>SKILL_DOC_SPEC_CRITICAL_CARE</SkillRef>
+            <SkillRef>SKILL_DOC_SPEC_ANESTHESIOLOGY</SkillRef>
         </SecondDoctorSpecializations>
         <SurgerySpecialization>{svc['specialite']}</SurgerySpecialization>
         <RequiredRoomsClinic>

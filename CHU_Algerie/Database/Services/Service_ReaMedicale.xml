@@ -11,6 +11,7 @@
 
         <SecondDoctorSpecializations>
             <SkillRef>SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS</SkillRef>
+            <SkillRef>SKILL_DOC_SPEC_CRITICAL_CARE</SkillRef>
         </SecondDoctorSpecializations>
 
         <RequiredRoomsHospitalization>
