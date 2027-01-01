@@ -105,6 +105,7 @@ SYMPTOMES_PRINCIPAUX = {
 # Pathologies
 # ---------------------------------------------------------------------------
 # signes : (symptôme secondaire du jeu de base, probabilité en %)
+# examens_en_plus : explorations proposées en plus de celles déduites des signes.
 # consultation=True : le patient peut venir à pied en consultation ;
 # False : il arrive par les urgences et est hospitalisé.
 PATHOLOGIES = {
@@ -114,6 +115,7 @@ PATHOLOGIES = {
         signes=[("SYM_FEVER", 90), ("SYM_NIGHT_SWEATS", 80), ("SYM_MUSCLES_AND_JOINTS_PAIN", 80),
                 ("SYM_FATIGUE", 70), ("SYM_HEADACHE", 40), ("SYM_WEIGHT_LOSS", 40),
                 ("SYM_LOSS_OF_APETITE", 40)],
+        examens_en_plus=["EXM_BLOOD_TEST_SAMPLING", "EXM_CBC_SAMPLING", "EXM_CRP"],
         en_plus=["TRT_ANTIPYRETICS", "TRT_REST", "TRT_HOME_TREATMENT"],
         nom="Brucellose",
         description="Fièvre sudoro-algique transmise par le lait cru et les fromages frais non "
@@ -124,6 +126,7 @@ PATHOLOGIES = {
         signes=[("SYM_FEVER", 90), ("SYM_ANEMIA", 80), ("SYM_ABDOMINAL_SWELLING", 70),
                 ("SYM_WEIGHT_LOSS", 70), ("SYM_PALE_SKIN", 60), ("SYM_FATIGUE", 70),
                 ("SYM_LEUKOPENIA", 50)],
+        examens_en_plus=["EXM_USG"],
         en_plus=["TRT_HOSPITALIZATION_NORMAL", "TRT_ANTIPYRETICS"],
         nom="Leishmaniose viscérale (kala-azar)",
         description="Parasitose transmise par le phlébotome, surtout chez l'enfant dans le nord du "
@@ -154,6 +157,7 @@ PATHOLOGIES = {
         consultation=True, duree=5, paiement=2800, icone=1095,
         signes=[("SYM_ABDOMINAL_PAIN", 80), ("SYM_ABDOMINAL_SWELLING", 40), ("SYM_NAUSEA", 40),
                 ("SYM_LFT_HIGH_LEVEL", 30), ("SYM_JAUNDICE", 15)],
+        examens_en_plus=["EXM_SEROLOGY_TESTING_SAMPLING"],
         en_plus=["TRT_HOSPITALIZATION_NORMAL", "TRT_ANTIPARASITIC_DRUGS"],
         nom="Kyste hydatique du foie",
         description="Échinococcose due au ténia du chien, endémique dans les régions d'élevage ovin. "
@@ -163,6 +167,7 @@ PATHOLOGIES = {
         consultation=False, duree=5, paiement=3000, icone=1191,
         signes=[("SYM_DRY_COUGH", 70), ("SYM_CHEST_PAIN", 60), ("SYM_DYSPNEA", 40),
                 ("SYM_HEMOPTYSIS", 30), ("SYM_FEVER", 20)],
+        examens_en_plus=["EXM_SEROLOGY_TESTING_SAMPLING"],
         en_plus=["TRT_HOSPITALIZATION_NORMAL", "TRT_ANTIPARASITIC_DRUGS"],
         nom="Kyste hydatique du poumon",
         description="Deuxième localisation de l'hydatidose après le foie, fréquente chez l'enfant. "

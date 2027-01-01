@@ -52,6 +52,9 @@
             <ExaminationRef>EXM_INTERVIEW</ExaminationRef>
             <ExaminationRef>EXM_PHYSICAL_AND_VISUAL_EXAMINATION</ExaminationRef>
             <ExaminationRef>EXM_TEMPERATURE_MEASUREMENT</ExaminationRef>
+            <ExaminationRef>EXM_BLOOD_TEST_SAMPLING</ExaminationRef>
+            <ExaminationRef>EXM_CBC_SAMPLING</ExaminationRef>
+            <ExaminationRef>EXM_CRP</ExaminationRef>
             <ExaminationRef>EXM_SEROLOGY_TESTING_SAMPLING</ExaminationRef>
             <ExaminationRef>EXM_DIFFERENTIAL_DIAGNOSIS</ExaminationRef>
         </Examinations>
@@ -128,6 +131,7 @@
             <ExaminationRef>EXM_BLOOD_TEST_SAMPLING</ExaminationRef>
             <ExaminationRef>EXM_ABDOMINAL_PALPATION</ExaminationRef>
             <ExaminationRef>EXM_CBC_SAMPLING</ExaminationRef>
+            <ExaminationRef>EXM_USG</ExaminationRef>
             <ExaminationRef>EXM_BIOPSY_SAMPLING</ExaminationRef>
             <ExaminationRef>EXM_DIFFERENTIAL_DIAGNOSIS</ExaminationRef>
         </Examinations>
@@ -337,6 +341,7 @@
             <ExaminationRef>EXM_CHEST_LISTENING</ExaminationRef>
             <ExaminationRef>EXM_THORAX_PERCUSSION</ExaminationRef>
             <ExaminationRef>EXM_TEMPERATURE_MEASUREMENT</ExaminationRef>
+            <ExaminationRef>EXM_SEROLOGY_TESTING_SAMPLING</ExaminationRef>
             <ExaminationRef>EXM_X_RAY_TORSO</ExaminationRef>
             <ExaminationRef>EXM_CT</ExaminationRef>
             <ExaminationRef>EXM_DIFFERENTIAL_DIAGNOSIS</ExaminationRef>

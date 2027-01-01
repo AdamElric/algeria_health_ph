@@ -201,6 +201,8 @@ def pathologie_xml(did, p):
             ajouter(exams, prelevement(e))
         for t in sym_base.get(s, {}).get("treatments", []):
             ajouter(trts, t)
+    for e in p.get("examens_en_plus", []):
+        ajouter(exams, e)
     for e in sp["examens"]:
         ajouter(exams, prelevement(e))
     ajouter(exams, "EXM_DIFFERENTIAL_DIAGNOSIS")
