@@ -14,12 +14,19 @@ namespace CHU_Algerie
         public const string Orthopedie = "DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY";
         public const string Traumatologie = "DPT_TRAUMATOLOGY_DEPARTMENT"; // DLC, facultatif
 
+        public const string Radiologie = "DPT_RADIOLOGY";            // service de radiologie (patients hospitalisés)
+        public const string RadioUrgences = "DPT_ALG_RADIO_URGENCES"; // unité de radiologie des urgences (mod XML)
+        public const string SpecRadio = "SKILL_ALG_DOC_SPEC_RADIOLOGIE"; // radiologue (médecin), mod XML
+        public const string SkillMimsp = "SKILL_LAB_SPECIALIST_SPEC_RADIOLOGY"; // manipulateur (MIMSP)
+        public const string RxThorax = "EXM_X_RAY_TORSO";
+
         public const string SalleDeGarde = "ROOM_TYPE_ON_CALL_ROOM";
         public const string SpecAR = "SKILL_DOC_SPEC_ANESTHESIOLOGY";
         public const string SpecReaMed = "SKILL_DOC_SPEC_CRITICAL_CARE";
 
         public const int Interne = 1;
         public const int Resident = 2;
+        public const int MaitreAssistant = 3;
         public const int Professeur = 5;
 
         public static GameDBDepartment Dpt(string id)

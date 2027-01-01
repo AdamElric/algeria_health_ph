@@ -23,7 +23,7 @@ namespace CHU_Algerie
     /// </summary>
     internal static class SeparationReas
     {
-        [ThreadStatic] private static Entity t_patient;
+        [ThreadStatic] internal static Entity t_patient;
 
         private static GameDBDepartment s_icu, s_med;
         private static Database s_base;
@@ -80,7 +80,7 @@ namespace CHU_Algerie
             }
         }
 
-        private static Entity Patient(object contexte)
+        internal static Entity Patient(object contexte)
         {
             Entity e = null;
             var composant = contexte as GLib.Component;
@@ -161,7 +161,12 @@ namespace CHU_Algerie
                     {
                         if (!m.HasBody || m.IsConstructor || m.HasGenericParameters || type.HasGenericParameters)
                             continue;
-                        if (!m.Body.Instructions.Any(i => i.OpCode.Code == Mono.Cecil.Cil.Code.Ldstr && (i.Operand as string) == Ids.ReaAR))
+                        // méthodes qui citent la réa ou la radiologie en dur, ou qui cherchent le service
+                        // où se fait un examen (DetachedDepartmentRef : radiologie, laboratoire…)
+                        if (!m.Body.Instructions.Any(i =>
+                                (i.OpCode.Code == Mono.Cecil.Cil.Code.Ldstr && ((i.Operand as string) == Ids.ReaAR || (i.Operand as string) == Ids.Radiologie))
+                                || ((i.OpCode.Code == Mono.Cecil.Cil.Code.Call || i.OpCode.Code == Mono.Cecil.Cil.Code.Callvirt)
+                                    && i.Operand is Mono.Cecil.MethodReference r && r.Name == "get_DetachedDepartmentRef")))
                             continue;
                         try
                         {
@@ -199,36 +204,66 @@ namespace CHU_Algerie
                    && mi.IsGenericMethod && mi.GetGenericArguments()[0] == typeof(GameDBDepartment);
         }
 
+        private static readonly MethodInfo s_egalRadio = AccessTools.Method(typeof(Radiologie), nameof(Radiologie.EgalRadio));
+        private static readonly MethodInfo s_radioPour = AccessTools.Method(typeof(Radiologie), nameof(Radiologie.RadioPour));
+
+        private static bool EstGetDepartmentOfType(CodeInstruction ci)
+        {
+            var mi = ci.operand as MethodInfo;
+            return mi != null && (ci.opcode == OpCodes.Call || ci.opcode == OpCodes.Callvirt)
+                   && mi.Name == "GetDepartmentOfType" && mi.DeclaringType == typeof(MapScriptInterface);
+        }
+
         private static IEnumerable<CodeInstruction> Transpileur(IEnumerable<CodeInstruction> instructions, MethodBase original)
         {
             var codes = new List<CodeInstruction>(instructions);
-            for (int i = 0; i + 2 < codes.Count; i++)
+            var contexte = original.IsStatic ? OpCodes.Ldnull : OpCodes.Ldarg_0;
+            bool serviceDExamen = codes.Any(c => (c.operand as MethodInfo) != null && ((MethodInfo)c.operand).Name == "get_DetachedDepartmentRef");
+            for (int i = 0; i < codes.Count; i++)
             {
-                if (codes[i].opcode != OpCodes.Ldstr || (codes[i].operand as string) != Ids.ReaAR || !EstGetEntryDepartement(codes[i + 1]))
-                    continue;
-                var suivante = codes[i + 2];
-                var mi = suivante.operand as MethodInfo;
-                if (mi != null && mi.Name == "GetDepartmentOfType" && mi.DeclaringType == typeof(MapScriptInterface))
+                // 1) GetDepartmentOfType(<service d'un examen>) : la radiologie qui convient au patient
+                if (serviceDExamen && EstGetDepartmentOfType(codes[i]) && (i < 2 || !(codes[i - 2].opcode == OpCodes.Ldstr && EstGetEntryDepartement(codes[i - 1]))))
                 {
-                    // pile : [msi, DPT_ICU] -> on ajoute le contexte (this, ou null) puis ReaPour
+                    var appel = codes[i];
+                    var ctx = new CodeInstruction(contexte);
+                    ctx.labels.AddRange(appel.labels);
+                    appel.labels.Clear();
+                    appel.opcode = OpCodes.Call;
+                    appel.operand = s_radioPour;
+                    codes.Insert(i, ctx);
+                    i++;
+                    continue;
+                }
+                if (i + 2 >= codes.Count || codes[i].opcode != OpCodes.Ldstr || !EstGetEntryDepartement(codes[i + 1]))
+                    continue;
+                string id = codes[i].operand as string;
+                MethodInfo pour, egal;
+                if (id == Ids.ReaAR) { pour = s_reaPour; egal = s_egal; }
+                else if (id == Ids.Radiologie) { pour = s_radioPour; egal = s_egalRadio; }
+                else continue;
+
+                var suivante = codes[i + 2];
+                if (EstGetDepartmentOfType(suivante))
+                {
+                    // pile : [msi, service] -> on ajoute le contexte (this, ou null) puis ReaPour / RadioPour
                     suivante.opcode = OpCodes.Call;
-                    suivante.operand = s_reaPour;
-                    codes.Insert(i + 2, new CodeInstruction(original.IsStatic ? OpCodes.Ldnull : OpCodes.Ldarg_0));
+                    suivante.operand = pour;
+                    codes.Insert(i + 2, new CodeInstruction(contexte));
                     continue;
                 }
                 var op = suivante.opcode;
                 if (op == OpCodes.Ceq)
                 {
                     suivante.opcode = OpCodes.Call;
-                    suivante.operand = s_egal;
+                    suivante.operand = egal;
                 }
                 else if (op == OpCodes.Beq || op == OpCodes.Beq_S || op == OpCodes.Bne_Un || op == OpCodes.Bne_Un_S)
                 {
                     object cible = suivante.operand;
-                    bool egal = op == OpCodes.Beq || op == OpCodes.Beq_S;
+                    bool estEgal = op == OpCodes.Beq || op == OpCodes.Beq_S;
                     suivante.opcode = OpCodes.Call;
-                    suivante.operand = s_egal;
-                    codes.Insert(i + 3, new CodeInstruction(egal ? OpCodes.Brtrue : OpCodes.Brfalse, cible));
+                    suivante.operand = egal;
+                    codes.Insert(i + 3, new CodeInstruction(estEgal ? OpCodes.Brtrue : OpCodes.Brfalse, cible));
                 }
             }
             return codes;

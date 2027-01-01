@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+
+    <GameDBRoomType ID="ROOM_TYPE_ALG_SALLE_LECTURE">
+        <AbbreviationLocID>ROOM_TYPE_ALG_SALLE_LECTURE_DESCRIPTION</AbbreviationLocID>
+        <TextureID>384</TextureID>
+        <IconIndex>800</IconIndex>
+        <AccessRights>STAFF</AccessRights>
+        <RequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>ui_pc</Tag>              <MinCount>1</MinCount>    </GameDBRequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>ui_office_desk</Tag>     <MinCount>0</MinCount>    </GameDBRequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>ui_chair_office</Tag>    <MinCount>0</MinCount>    </GameDBRequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>whiteboard</Tag>         <MinCount>0</MinCount>    </GameDBRequiredEquipment>
+        </RequiredEquipment>
+        <LockedByDefault>false</LockedByDefault>
+        <AcceptsOutpatients>false</AcceptsOutpatients>
+        <BuildingModeFilters>
+            <Tag>ui_equipment_table</Tag>
+            <Tag>ui_cabinets</Tag>
+            <Tag>ui_bookcase</Tag>
+            <Tag>ui_chair_def</Tag>
+        </BuildingModeFilters>
+        <Tags>
+            <Tag>doctor_workspace</Tag>
+            <Tag>any_office</Tag>
+        </Tags>
+        <MinWidth>3</MinWidth>
+        <MinHeight>3</MinHeight>
+        <StatisticsMultiplier>1.0</StatisticsMultiplier>
+    </GameDBRoomType>
+</Database>

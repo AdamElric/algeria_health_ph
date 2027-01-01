@@ -25,6 +25,16 @@ namespace CHU_Algerie
                    && t.FirstDoctorSpecialization.Entry != null && t.DatabaseID.ToString() != "DPT_DEFAULT";
         }
 
+        /// <summary>
+        /// Services qui ont un Professeur chef : les services médicaux, plus le service de radiologie
+        /// (sans diagnostic pour le jeu ; ses examens sont bloqués ailleurs, voir Radiologie).
+        /// </summary>
+        public static bool AUnChef(Department d)
+        {
+            return EstConcerne(d) || (d != null && Ids.ModCharge() && d.GetDepartmentType() != null
+                                      && d.GetDepartmentType().DatabaseID.ToString() == Ids.Radiologie);
+        }
+
         public static bool EstProfesseurDuService(Department d, Entity medecin)
         {
             if (medecin == null || Ids.Grade(medecin) < Ids.Professeur)
@@ -49,7 +59,7 @@ namespace CHU_Algerie
         {
             foreach (var d in Hospital.Instance.m_departments)
             {
-                if (!EstConcerne(d) || APourChefUnProfesseur(d))
+                if (!AUnChef(d) || APourChefUnProfesseur(d))
                 {
                     s_signales.Remove(d);
                     continue;
@@ -101,7 +111,7 @@ namespace CHU_Algerie
         {
             private static bool Prefix(Department __instance, int index, bool assignChiefDoctor)
             {
-                if (!assignChiefDoctor || !EstConcerne(__instance))
+                if (!assignChiefDoctor || !AUnChef(__instance))
                     return true;
                 var medecins = __instance.m_departmentPersistentData.m_doctors;
                 if (index < 0 || index >= medecins.Count)

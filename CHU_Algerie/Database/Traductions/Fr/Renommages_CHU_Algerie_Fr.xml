@@ -20,7 +20,11 @@
             <GameDBLocalizedString><LocID>DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY</LocID><Text>Service d'orthopédie et traumatologie</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_CARDIOLOGY</LocID><Text>Service de cardiologie</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_NEUROLOGY</LocID><Text>Service de neurologie</Text></GameDBLocalizedString>
-            <GameDBLocalizedString><LocID>DPT_RADIOLOGY</LocID><Text>Service d'imagerie médicale</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_RADIOLOGY</LocID><Text>Service de radiologie</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>LAB_TECHNOLOGIST_RADIOLOGIST</LocID><Text>MIMSP (manipulateur en imagerie)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>LAB_TECHNOLOGIST_RADIOLOGISTS</LocID><Text>MIMSP</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_LAB_SPECIALIST_SPEC_RADIOLOGY</LocID><Text>Manipulation en imagerie (MIMSP)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_LAB_SPECIALIST_SPEC_RADIOLOGY_DESCRIPTION</LocID><Text>Le MIMSP (manipulateur en imagerie médicale de santé publique) fait tourner les appareils de radiologie. Il fait seul la radio du thorax ; les autres examens sont validés par un radiologue.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_LAB</LocID><Text>Laboratoire central</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_ICU</LocID><Text>Réanimation chirurgicale (département A/R)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ROOM_TYPE_TRAUMA_CENTER</LocID><Text>Centre de trauma (déchocage, A/R)</Text></GameDBLocalizedString>

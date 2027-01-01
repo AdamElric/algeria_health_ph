@@ -375,6 +375,59 @@ def reanimation_xml(did, r):
                    .replace("@SPEC2@", autres).replace("@ORDRE@", str(r["ordre"]))) + "\n"
 
 
+def radiologie_xml(did, r):
+    with open(os.path.join(ICI, "modele_radiologie.xml.in"), encoding="utf-8") as f:
+        m = f.read()
+    m = m.split("\n", 1)[1]
+    salles = "".join(salle(ref, mini, maxi) for ref, mini, maxi in r["salles"])
+    return "\n" + (m.replace("@ID@", did).replace("@VERROU@", r["verrou"]).replace("@SALLES@", salles)
+                   .replace("@ORDRE@", str(r["ordre"]))) + "\n"
+
+
+def salle_lecture_xml(sl):
+    # Bureau sans consultation (AcceptsOutpatients false) : les radiologues n'y reçoivent pas de patients.
+    return f"""
+    <GameDBRoomType ID="{sl['id']}">
+        <AbbreviationLocID>{sl['id']}_DESCRIPTION</AbbreviationLocID>
+        <TextureID>384</TextureID>
+        <IconIndex>800</IconIndex>
+        <AccessRights>STAFF</AccessRights>
+        <RequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>ui_pc</Tag>              <MinCount>1</MinCount>    </GameDBRequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>ui_office_desk</Tag>     <MinCount>0</MinCount>    </GameDBRequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>ui_chair_office</Tag>    <MinCount>0</MinCount>    </GameDBRequiredEquipment>
+            <GameDBRequiredEquipment>    <Tag>whiteboard</Tag>         <MinCount>0</MinCount>    </GameDBRequiredEquipment>
+        </RequiredEquipment>
+        <LockedByDefault>false</LockedByDefault>
+        <AcceptsOutpatients>false</AcceptsOutpatients>
+        <BuildingModeFilters>
+            <Tag>ui_equipment_table</Tag>
+            <Tag>ui_cabinets</Tag>
+            <Tag>ui_bookcase</Tag>
+            <Tag>ui_chair_def</Tag>
+        </BuildingModeFilters>
+        <Tags>
+            <Tag>doctor_workspace</Tag>
+            <Tag>any_office</Tag>
+        </Tags>
+        <MinWidth>3</MinWidth>
+        <MinHeight>3</MinHeight>
+        <StatisticsMultiplier>1.0</StatisticsMultiplier>
+    </GameDBRoomType>
+"""
+
+
+def specialite_xml(sp):
+    return f"""
+    <GameDBSkill ID="{sp['id']}">
+        <AbbreviationLocID>{sp['id']}_DESCRIPTION</AbbreviationLocID>
+        <ParentSkill>SKILL_DOC_QUALIF_GENERAL_MEDICINE</ParentSkill>
+        <IconIndex>437</IconIndex>
+        <ExtraLevelingPercent>100</ExtraLevelingPercent>
+    </GameDBSkill>
+"""
+
+
 # ---------------------------------------------------------------- traductions
 def chaine(loc, texte):
     return f"            <GameDBLocalizedString><LocID>{loc}</LocID><Text>{escape(texte)}</Text></GameDBLocalizedString>\n"
@@ -422,6 +475,10 @@ def main():
         ecrire(f"Services/Salles_{svc['nom_fichier']}.xml", salles_xml(svc))
     for did, r in C.REANIMATIONS.items():
         ecrire(f"Services/Service_{r['nom_fichier']}.xml", reanimation_xml(did, r))
+    for did, r in C.RADIOLOGIES.items():
+        ecrire(f"Services/Service_{r['nom_fichier']}.xml", radiologie_xml(did, r))
+    ecrire("Competences_CHU_Algerie.xml", specialite_xml(C.SPECIALITE_RADIOLOGIE))
+    ecrire("Services/Salles_Radiologie.xml", salle_lecture_xml(C.SALLE_LECTURE))
     ecrire("Notifications_CHU_Algerie.xml", """
     <GameDBNotification ID="NOTIF_ALG_SERVICE_SANS_PROFESSEUR">
         <TextLocID>NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT</TextLocID>
@@ -443,6 +500,13 @@ def main():
     for did, r in C.REANIMATIONS.items():
         if "nom" in r:
             contenu_fr += chaine(did, r["nom"])
+    for did, r in C.RADIOLOGIES.items():
+        if "nom" in r:
+            contenu_fr += chaine(did, r["nom"])
+    sp = C.SPECIALITE_RADIOLOGIE
+    contenu_fr += chaine(sp["id"], sp["nom"]) + chaine(sp["id"] + "_DESCRIPTION", sp["description"])
+    sl = C.SALLE_LECTURE
+    contenu_fr += chaine(sl["id"], sl["nom"]) + chaine(sl["id"] + "_DESCRIPTION", sl["description"])
     for k, v in C.MESSAGES_REGLES.items():
         contenu_fr += chaine(k, v)
     for did, svc in C.SERVICES.items():
