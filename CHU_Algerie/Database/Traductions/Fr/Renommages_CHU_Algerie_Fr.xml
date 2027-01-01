@@ -22,7 +22,8 @@
             <GameDBLocalizedString><LocID>DPT_NEUROLOGY</LocID><Text>Service de neurologie</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_RADIOLOGY</LocID><Text>Service d'imagerie médicale</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_LAB</LocID><Text>Laboratoire central</Text></GameDBLocalizedString>
-            <GameDBLocalizedString><LocID>DPT_ICU</LocID><Text>Réanimation polyvalente (A/R)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_ICU</LocID><Text>Réanimation chirurgicale (département A/R)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ROOM_TYPE_TRAUMA_CENTER</LocID><Text>Centre de trauma (déchocage, A/R)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SKILL_DOC_SPEC_ANESTHESIOLOGY</LocID><Text>Anesthésie-Réanimation</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SKILL_DOC_SPEC_CRITICAL_CARE</LocID><Text>Réanimation médicale</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>HIRING_SHIFT_DAY_CLINIC</LocID><Text>Jour : consultations</Text></GameDBLocalizedString>

@@ -378,6 +378,40 @@ SERVICES = {
 }
 
 # ---------------------------------------------------------------------------
+# Les deux réanimations (copie de la réanimation du jeu de base, voir
+# outils/modele_reanimation.xml.in). DPT_ICU est remplacé pour être tenu par les A/R.
+# Le tri des patients entre les deux réas est fait par le plugin (dossier plugin/).
+# ---------------------------------------------------------------------------
+REANIMATIONS = {
+    "DPT_ICU": dict(
+        verrou="true", ordre=30, nom_fichier="ReaAR",
+        specialite="SKILL_DOC_SPEC_ANESTHESIOLOGY",
+        autres_specialites=["SKILL_DOC_SPEC_CRITICAL_CARE", "SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS"]),
+    "DPT_ALG_REA_MEDICALE": dict(
+        verrou="false", ordre=31, nom_fichier="ReaMedicale",
+        nom="Réanimation médicale",
+        specialite="SKILL_DOC_SPEC_CRITICAL_CARE",
+        autres_specialites=["SKILL_DOC_SPEC_ADVANCED_DIAGNOSIS"]),
+}
+
+# ---------------------------------------------------------------------------
+# Messages des règles du CHU (affichés par le plugin)
+# ---------------------------------------------------------------------------
+MESSAGES_REGLES = {
+    "ALG_REGLE_CHEF_PROFESSEUR": "Seul un Professeur peut être chef de service.",
+    "ALG_REGLE_INTERNE": "L'interne travaille aux UMC, ou de garde la nuit dans les autres services.",
+    "ALG_REGLE_PROFESSEUR_GARDE": "Le Professeur ne prend pas de garde.",
+    "ALG_REGLE_PROFESSEUR_CONSULTATION": "Dans ce service, le Professeur travaille en consultation spécialisée.",
+    "ALG_REGLE_TRAUMA_AR": "Le centre de trauma des UMC est tenu par les anesthésistes-réanimateurs.",
+    "ALG_REGLE_REA_AR": "La réanimation chirurgicale est tenue par les anesthésistes-réanimateurs.",
+    "ALG_REGLE_REA_MED": "La réanimation médicale est tenue par les réanimateurs médicaux.",
+    "ALG_REGLE_CTD_AR": "Le CTD est tenu par les anesthésistes-réanimateurs.",
+    "NOTIF_ALG_SERVICE_SANS_PROFESSEUR": "Service fermé : pas de Professeur",
+    "NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT": "<i>{1}</i> ne peut pas ouvrir sans un Professeur. "
+                                              "Embauchez un Professeur : il deviendra chef de service.",
+}
+
+# ---------------------------------------------------------------------------
 # Textes du jeu de base renommés à l'algérienne (langue française du jeu)
 # ---------------------------------------------------------------------------
 RENOMMAGES = {
@@ -400,7 +434,8 @@ RENOMMAGES = {
     "DPT_RADIOLOGY": "Service d'imagerie médicale",
     "DPT_LAB": "Laboratoire central",
     # Anesthésie-réanimation
-    "DPT_ICU": "Réanimation polyvalente (A/R)",
+    "DPT_ICU": "Réanimation chirurgicale (département A/R)",
+    "ROOM_TYPE_TRAUMA_CENTER": "Centre de trauma (déchocage, A/R)",
     "SKILL_DOC_SPEC_ANESTHESIOLOGY": "Anesthésie-Réanimation",
     "SKILL_DOC_SPEC_CRITICAL_CARE": "Réanimation médicale",
     # Gardes
