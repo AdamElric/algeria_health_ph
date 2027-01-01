@@ -104,6 +104,8 @@
             <GameDBLocalizedString><LocID>DPT_ALG_RADIO_URGENCES</LocID><Text>Radiologie des urgences</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SKILL_ALG_DOC_SPEC_RADIOLOGIE</LocID><Text>Radiologie</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>SKILL_ALG_DOC_SPEC_RADIOLOGIE_DESCRIPTION</LocID><Text>Le radiologue interprète et valide les examens d'imagerie : scanner, IRM, angiographie, radiographies.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_ALG_NURSE_SPEC_AMAR</LocID><Text>AMAR (anesthésie-réanimation)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_ALG_NURSE_SPEC_AMAR_DESCRIPTION</LocID><Text>L'AMAR (assistant médical en anesthésie-réanimation) prépare l'anesthésie et surveille le patient au bloc, avec le médecin A/R.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_SALLE_LECTURE</LocID><Text>Salle d'interprétation</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_SALLE_LECTURE_DESCRIPTION</LocID><Text>Bureau des radiologues : ils y lisent et valident les examens d'imagerie. Un ordinateur par radiologue.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ALG_REGLE_CHEF_PROFESSEUR</LocID><Text>Seul un Professeur peut être chef de service.</Text></GameDBLocalizedString>
@@ -117,6 +119,8 @@
             <GameDBLocalizedString><LocID>ALG_REGLE_RADIO_INTERNE</LocID><Text>Pas d'interne en radiologie : le premier grade est Résident.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ALG_REGLE_RADIO_RADIOLOGUE</LocID><Text>En radiologie, seuls les radiologues peuvent occuper un poste de médecin.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ALG_REGLE_RADIO_URGENCES</LocID><Text>La radiologie des urgences est tenue par des Résidents et des Maîtres-assistants.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_GARDE_COMPOSITION</LocID><Text>Une garde compte au plus 1 interne, 3 résidents et 1 MAHU ou MC.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_GARDE_COMMENCEE</LocID><Text>La garde de ce jour a déjà commencé.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>NOTIF_ALG_SERVICE_SANS_PROFESSEUR</LocID><Text>Service fermé : pas de Professeur</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT</LocID><Text>&lt;i&gt;{1}&lt;/i&gt; ne peut pas ouvrir sans un Professeur. Embauchez un Professeur : il deviendra chef de service.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_ALG_CTD</LocID><Text>CTD (centre de traitement de la douleur)</Text></GameDBLocalizedString>

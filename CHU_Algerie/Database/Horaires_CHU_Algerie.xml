@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+
+    <GameDBSchedule ID="SCHEDULE_OPENING_HOURS_STAFF">
+        <StartTime>8</StartTime>
+        <EndTime>16</EndTime>
+    </GameDBSchedule>
+
+    <GameDBSchedule ID="SCHEDULE_OPENING_HOURS_STAFF_NIGHT">
+        <StartTime>16</StartTime>
+        <EndTime>8</EndTime>
+    </GameDBSchedule>
+
+    <GameDBSchedule ID="SCHEDULE_OPENING_HOURS_PATIENTS">
+        <StartTime>8</StartTime>
+        <EndTime>15</EndTime>
+        <HideIfNightClinic>true</HideIfNightClinic>
+    </GameDBSchedule>
+
+    <GameDBSchedule ID="SCHEDULE_SHIFT_CHANGE_MORNING">
+        <StartTime>8</StartTime>
+        <EndTime>8.5</EndTime>
+        <HiddenInUI>true</HiddenInUI>
+    </GameDBSchedule>
+
+    <GameDBSchedule ID="SCHEDULE_SHIFT_CHANGE_EVENING">
+        <StartTime>16</StartTime>
+        <EndTime>16.5</EndTime>
+        <HiddenInUI>true</HiddenInUI>
+    </GameDBSchedule>
+
+    <GameDBSchedule ID="SCHEDULE_NURSE_PILLS_EVENING">
+        <StartTime>14.5</StartTime>
+        <EndTime>15.5</EndTime>
+        <FunctionalHospitalization>true</FunctionalHospitalization>
+    </GameDBSchedule>
+
+    <GameDBSchedule ID="SCHEDULE_PATIENTS_PILLS_EVENING">
+        <StartTime>14</StartTime>
+        <EndTime>15.5</EndTime>
+        <HiddenInUI>true</HiddenInUI>
+    </GameDBSchedule>
+</Database>

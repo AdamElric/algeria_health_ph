@@ -11,9 +11,28 @@
             <GameDBLocalizedString><LocID>DOCTOR_LEVEL_3</LocID><Text>Maître-assistant</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DOCTOR_LEVEL_4</LocID><Text>Maître de conférences</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DOCTOR_LEVEL_5</LocID><Text>Professeur</Text></GameDBLocalizedString>
-            <GameDBLocalizedString><LocID>NURSE_LEVEL_1</LocID><Text>Élève paramédical</Text></GameDBLocalizedString>
-            <GameDBLocalizedString><LocID>NURSE_LEVEL_2</LocID><Text>Infirmier de santé publique</Text></GameDBLocalizedString>
-            <GameDBLocalizedString><LocID>NURSE_LEVEL_3</LocID><Text>Infirmier major</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE</LocID><Text>Paramédical</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSES</LocID><Text>Paramédicaux</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>OCCUPATION_NURSE</LocID><Text>Paramédical</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE_LEVEL_1</LocID><Text>ATS (aide-soignant)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE_LEVEL_2</LocID><Text>ISP (infirmier de santé publique)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE_LEVEL_3</LocID><Text>ISP principal</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_QUALIF_PATIENT_CARE</LocID><Text>Soins aux patients</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_QUALIF_PATIENT_CARE_DESCRIPTION</LocID><Text>Soins de base et soins infirmiers aux patients.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_SPEC_CLINICAL_SPECIALIST</LocID><Text>ISP spécialisé (clinique)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_SPEC_CLINICAL_SPECIALIST_DESCRIPTION</LocID><Text>L'ISP spécialisé repère l'apparition des symptômes chez le patient.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_SPEC_RECEPTIONIST</LocID><Text>Accueil et orientation</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_SPEC_MEDICAL_SURGERY</LocID><Text>Bloc opératoire (IBOSP)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_NURSE_SPEC_MEDICAL_SURGERY_DESCRIPTION</LocID><Text>L'IBOSP (infirmier de bloc opératoire de santé publique) est instrumentiste au bloc. Les AMAR ont aussi cette compétence de bloc.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SURGERY_NURSE</LocID><Text>Équipe du bloc (IBOSP / AMAR)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SURGERY_NURSES</LocID><Text>Équipe du bloc (IBOSP / AMAR)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>EMPL_ROLE_SURGERY_NURSE</LocID><Text>Bloc opératoire (IBOSP / AMAR)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>LAB_TECHNOLOGIST</LocID><Text>Technicien (MIMSP / LSP)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>LAB_TECHNOLOGISTS</LocID><Text>Techniciens (MIMSP / LSP)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>OCCUPATION_LAB_SPECIALIST</LocID><Text>Technicien</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_LAB_SPECIALIST_QUALIF_SCIENCE_EDUCATION</LocID><Text>Laboratoire (LSP)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_LAB_SPECIALIST_QUALIF_SCIENCE_EDUCATION_DESCRIPTION</LocID><Text>Le LSP (laborantin de santé publique) fait les analyses du laboratoire.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SKILL_LAB_SPECIALIST_SPEC_BIOCHEMISTRY</LocID><Text>Biochimie avancée (LSP)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_EMERGENCY</LocID><Text>UMC (Urgences médico-chirurgicales)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_GENERAL_SURGERY_DEPARTMENT</LocID><Text>Service de chirurgie générale</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_INTERNAL_MEDICINE_DEPARTMENT</LocID><Text>Service de médecine interne</Text></GameDBLocalizedString>

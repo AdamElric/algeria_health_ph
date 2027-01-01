@@ -90,6 +90,34 @@ BepInEx 5. Le détail est dans
 - Les radiologues des urgences ont le chef du service de radiologie comme
   supérieur.
 
+### Horaires, gardes et paramédicaux
+
+- **Horaires** (mod XML) : journée de 8 h à 16 h, garde de 16 h à 8 h.
+  Consultations de 8 h à 15 h. Le plugin fait partir les employés de chez eux
+  à la bonne heure (le jeu avait 7 h et 20 h écrits en dur).
+- **Composition d'une garde** : au plus 1 interne, 3 résidents et 1
+  maître-assistant (MAHU) ou maître de conférences (MC) par service la nuit.
+  Le jeu refuse le quatrième résident, le deuxième interne ou le deuxième
+  senior. Le Professeur ne prend pas de garde.
+- **Liste de garde du mois** : touche **F8** en jeu. Pour chaque service,
+  « Générer la liste » répartit les gardes des 30 prochains jours à tour de
+  rôle (jamais deux gardes de suite), en prenant dans l'équipe de jour 1
+  senior, jusqu'à 3 résidents et 1 interne s'il y en a. On clique sur un jour
+  pour cocher ou décocher des médecins. Chaque jour à 16 h, les médecins de
+  garde passent sur un poste de nuit du service (salle de garde, ou bureau de
+  consultation aux UMC). Le lendemain à 8 h ils rentrent chez eux pour la
+  **récupération**, puis reprennent leur poste de jour le surlendemain à 8 h.
+  La liste est enregistrée à côté des sauvegardes du jeu
+  (`%USERPROFILE%\AppData\LocalLow\Oxymoron Games\Project Hospital\CHU_Algerie_gardes`),
+  un fichier par nom d'hôpital. La case « Appliquer à 16 h » coupe
+  l'application automatique.
+- **Paramédicaux** (renommage des personnels du jeu) : infirmier de niveau 1 =
+  **ATS** (aide-soignant, sans spécialisation), niveaux 2 et 3 = **ISP**, avec
+  les spécialisations du jeu. Au bloc : **IBOSP** (spécialisation bloc du jeu)
+  et **AMAR** (nouvelle spécialisation : la moitié des candidats du bloc sont
+  des AMAR, qui ont aussi la compétence de bloc pour pouvoir y travailler).
+  Techniciens : **MIMSP** (imagerie) et **LSP** (laboratoire).
+
 Installation :
 
 1. Installer BepInEx 5 (version `win_x64`) dans le dossier du jeu : copier le
@@ -126,9 +154,15 @@ service n'utilise : rien de bloquant.
 
 ## Limites connues
 
-- Les horaires des gardes (équipes jour et nuit de 12 h) sont codés dans le
-  jeu : un mod XML peut les renommer mais pas les changer.
-- Le mod et le plugin se chargent sans erreur (menu du jeu atteint, 71
+- Le jeu n'a que deux équipes (jour et nuit) : la garde de 16 h à 8 h est
+  l'équipe de nuit. Pour les paramédicaux, il n'y a pas de liste de garde :
+  chacun reste dans son équipe.
+- La liste de garde déplace les médecins entre postes de jour et de nuit du
+  même service ; il faut donc un poste de nuit libre (salle de garde) pour
+  chaque médecin de garde, sinon il est sauté (message dans le journal).
+- Lancer le jeu par `ProjectHospital.exe` : si Steam a été redémarré par le
+  jeu, les lancements depuis Steam peuvent ne plus charger BepInEx.
+- Le mod et le plugin (0.3.0) se chargent sans erreur (menu du jeu atteint, 71
   méthodes du jeu réécrites pour les réanimations et la radiologie), mais ils
   n'ont pas encore été essayés en cours de partie.
 - Un médecin déjà embauché ailleurs ne peut pas être muté en radiologie (le jeu

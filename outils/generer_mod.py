@@ -418,14 +418,34 @@ def salle_lecture_xml(sl):
 
 
 def specialite_xml(sp):
+    parent = sp.get("parent", "SKILL_DOC_QUALIF_GENERAL_MEDICINE")
+    ligne_parent = f"\n        <ParentSkill>{parent}</ParentSkill>" if parent else ""
     return f"""
     <GameDBSkill ID="{sp['id']}">
-        <AbbreviationLocID>{sp['id']}_DESCRIPTION</AbbreviationLocID>
-        <ParentSkill>SKILL_DOC_QUALIF_GENERAL_MEDICINE</ParentSkill>
-        <IconIndex>437</IconIndex>
+        <AbbreviationLocID>{sp['id']}_DESCRIPTION</AbbreviationLocID>{ligne_parent}
+        <IconIndex>{sp.get('icone', 437)}</IconIndex>
         <ExtraLevelingPercent>100</ExtraLevelingPercent>
     </GameDBSkill>
 """
+
+
+def horaires_xml():
+    corps = ""
+    for sid, (debut, fin) in C.HORAIRES.items():
+        extra = ""
+        if sid == "SCHEDULE_OPENING_HOURS_PATIENTS":
+            extra = "\n        <HideIfNightClinic>true</HideIfNightClinic>"
+        elif sid.startswith("SCHEDULE_NURSE_PILLS"):
+            extra = "\n        <FunctionalHospitalization>true</FunctionalHospitalization>"
+        elif sid.startswith("SCHEDULE_SHIFT_CHANGE") or sid.startswith("SCHEDULE_PATIENTS_PILLS"):
+            extra = "\n        <HiddenInUI>true</HiddenInUI>"
+        corps += f"""
+    <GameDBSchedule ID="{sid}">
+        <StartTime>{debut}</StartTime>
+        <EndTime>{fin}</EndTime>{extra}
+    </GameDBSchedule>
+"""
+    return corps
 
 
 # ---------------------------------------------------------------- traductions
@@ -477,7 +497,8 @@ def main():
         ecrire(f"Services/Service_{r['nom_fichier']}.xml", reanimation_xml(did, r))
     for did, r in C.RADIOLOGIES.items():
         ecrire(f"Services/Service_{r['nom_fichier']}.xml", radiologie_xml(did, r))
-    ecrire("Competences_CHU_Algerie.xml", specialite_xml(C.SPECIALITE_RADIOLOGIE))
+    ecrire("Competences_CHU_Algerie.xml", specialite_xml(C.SPECIALITE_RADIOLOGIE) + specialite_xml(C.SPECIALITE_AMAR))
+    ecrire("Horaires_CHU_Algerie.xml", horaires_xml())
     ecrire("Services/Salles_Radiologie.xml", salle_lecture_xml(C.SALLE_LECTURE))
     ecrire("Notifications_CHU_Algerie.xml", """
     <GameDBNotification ID="NOTIF_ALG_SERVICE_SANS_PROFESSEUR">
@@ -503,8 +524,8 @@ def main():
     for did, r in C.RADIOLOGIES.items():
         if "nom" in r:
             contenu_fr += chaine(did, r["nom"])
-    sp = C.SPECIALITE_RADIOLOGIE
-    contenu_fr += chaine(sp["id"], sp["nom"]) + chaine(sp["id"] + "_DESCRIPTION", sp["description"])
+    for sp in (C.SPECIALITE_RADIOLOGIE, C.SPECIALITE_AMAR):
+        contenu_fr += chaine(sp["id"], sp["nom"]) + chaine(sp["id"] + "_DESCRIPTION", sp["description"])
     sl = C.SALLE_LECTURE
     contenu_fr += chaine(sl["id"], sl["nom"]) + chaine(sl["id"] + "_DESCRIPTION", sl["description"])
     for k, v in C.MESSAGES_REGLES.items():
