@@ -18,7 +18,7 @@ namespace CHU_Algerie
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "adamelric.chu_algerie.regles";
-        public const string Version = "0.3.0";
+        public const string Version = "0.3.1";
 
         internal static ManualLogSource Log;
         private float m_prochaineVerification;
