@@ -403,6 +403,25 @@ SPECIALITE_RADIOLOGIE = dict(
     id="SKILL_ALG_DOC_SPEC_RADIOLOGIE", nom="Radiologie",
     description="Le radiologue interprète et valide les examens d'imagerie : scanner, IRM, angiographie, radiographies.")
 
+# Spécialisation AMAR des infirmiers (posée par le plugin sur la moitié des candidats du bloc)
+SPECIALITE_AMAR = dict(
+    id="SKILL_ALG_NURSE_SPEC_AMAR", nom="AMAR (anesthésie-réanimation)", parent=None, icone=2400,
+    description="L'AMAR (assistant médical en anesthésie-réanimation) prépare l'anesthésie et surveille le patient au bloc, avec le médecin A/R.")
+
+# ---------------------------------------------------------------------------
+# Horaires du CHU : journée 8 h - 16 h, garde 16 h - 8 h (le plugin gère la récupération)
+# (heure de début, heure de fin) ; les autres horaires du jeu restent ceux du jeu de base.
+# ---------------------------------------------------------------------------
+HORAIRES = {
+    "SCHEDULE_OPENING_HOURS_STAFF": (8, 16),
+    "SCHEDULE_OPENING_HOURS_STAFF_NIGHT": (16, 8),
+    "SCHEDULE_OPENING_HOURS_PATIENTS": (8, 15),        # consultations : derniers patients à 15 h
+    "SCHEDULE_SHIFT_CHANGE_MORNING": (8, 8.5),
+    "SCHEDULE_SHIFT_CHANGE_EVENING": (16, 16.5),
+    "SCHEDULE_NURSE_PILLS_EVENING": (14.5, 15.5),      # avant la relève de 16 h
+    "SCHEDULE_PATIENTS_PILLS_EVENING": (14, 15.5),
+}
+
 SALLE_LECTURE = dict(
     id="ROOM_TYPE_ALG_SALLE_LECTURE", nom="Salle d'interprétation",
     description="Bureau des radiologues : ils y lisent et valident les examens d'imagerie. Un ordinateur par radiologue.")
@@ -435,6 +454,8 @@ MESSAGES_REGLES = {
     "ALG_REGLE_RADIO_INTERNE": "Pas d'interne en radiologie : le premier grade est Résident.",
     "ALG_REGLE_RADIO_RADIOLOGUE": "En radiologie, seuls les radiologues peuvent occuper un poste de médecin.",
     "ALG_REGLE_RADIO_URGENCES": "La radiologie des urgences est tenue par des Résidents et des Maîtres-assistants.",
+    "ALG_REGLE_GARDE_COMPOSITION": "Une garde compte au plus 1 interne, 3 résidents et 1 MAHU ou MC.",
+    "ALG_REGLE_GARDE_COMMENCEE": "La garde de ce jour a déjà commencé.",
     "NOTIF_ALG_SERVICE_SANS_PROFESSEUR": "Service fermé : pas de Professeur",
     "NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT": "<i>{1}</i> ne peut pas ouvrir sans un Professeur. "
                                               "Embauchez un Professeur : il deviendra chef de service.",
@@ -450,9 +471,29 @@ RENOMMAGES = {
     "DOCTOR_LEVEL_3": "Maître-assistant",
     "DOCTOR_LEVEL_4": "Maître de conférences",
     "DOCTOR_LEVEL_5": "Professeur",
-    "NURSE_LEVEL_1": "Élève paramédical",
-    "NURSE_LEVEL_2": "Infirmier de santé publique",
-    "NURSE_LEVEL_3": "Infirmier major",
+    # Paramédicaux : ATS, ISP (avec spécialisations), IBOSP et AMAR au bloc, MIMSP et LSP
+    "NURSE": "Paramédical",
+    "NURSES": "Paramédicaux",
+    "OCCUPATION_NURSE": "Paramédical",
+    "NURSE_LEVEL_1": "ATS (aide-soignant)",
+    "NURSE_LEVEL_2": "ISP (infirmier de santé publique)",
+    "NURSE_LEVEL_3": "ISP principal",
+    "SKILL_NURSE_QUALIF_PATIENT_CARE": "Soins aux patients",
+    "SKILL_NURSE_QUALIF_PATIENT_CARE_DESCRIPTION": "Soins de base et soins infirmiers aux patients.",
+    "SKILL_NURSE_SPEC_CLINICAL_SPECIALIST": "ISP spécialisé (clinique)",
+    "SKILL_NURSE_SPEC_CLINICAL_SPECIALIST_DESCRIPTION": "L'ISP spécialisé repère l'apparition des symptômes chez le patient.",
+    "SKILL_NURSE_SPEC_RECEPTIONIST": "Accueil et orientation",
+    "SKILL_NURSE_SPEC_MEDICAL_SURGERY": "Bloc opératoire (IBOSP)",
+    "SKILL_NURSE_SPEC_MEDICAL_SURGERY_DESCRIPTION": "L'IBOSP (infirmier de bloc opératoire de santé publique) est instrumentiste au bloc. Les AMAR ont aussi cette compétence de bloc.",
+    "SURGERY_NURSE": "Équipe du bloc (IBOSP / AMAR)",
+    "SURGERY_NURSES": "Équipe du bloc (IBOSP / AMAR)",
+    "EMPL_ROLE_SURGERY_NURSE": "Bloc opératoire (IBOSP / AMAR)",
+    "LAB_TECHNOLOGIST": "Technicien (MIMSP / LSP)",
+    "LAB_TECHNOLOGISTS": "Techniciens (MIMSP / LSP)",
+    "OCCUPATION_LAB_SPECIALIST": "Technicien",
+    "SKILL_LAB_SPECIALIST_QUALIF_SCIENCE_EDUCATION": "Laboratoire (LSP)",
+    "SKILL_LAB_SPECIALIST_QUALIF_SCIENCE_EDUCATION_DESCRIPTION": "Le LSP (laborantin de santé publique) fait les analyses du laboratoire.",
+    "SKILL_LAB_SPECIALIST_SPEC_BIOCHEMISTRY": "Biochimie avancée (LSP)",
     # Services du CHU
     "DPT_EMERGENCY": "UMC (Urgences médico-chirurgicales)",
     "DPT_GENERAL_SURGERY_DEPARTMENT": "Service de chirurgie générale",

@@ -18,7 +18,7 @@ namespace CHU_Algerie
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "adamelric.chu_algerie.regles";
-        public const string Version = "0.2.0";
+        public const string Version = "0.3.0";
 
         internal static ManualLogSource Log;
         private float m_prochaineVerification;
@@ -75,7 +75,23 @@ namespace CHU_Algerie
             {
                 Log.LogError(e);
             }
-            Log.LogInfo("CHU Algérie : règles chargées (" + n + " méthodes du jeu adaptées aux deux réanimations).");
+            string bilan = "CHU Algérie " + Version + " : règles chargées (" + n + " méthodes du jeu adaptées aux deux réanimations).";
+            Log.LogInfo(bilan);
+            Debug.Log(bilan); // aussi dans le journal du jeu (output_log.txt)
+        }
+
+        private void OnGUI()
+        {
+            if (!s_patchsPoses || !Ids.ModCharge() || Lopital.Hospital.Instance == null)
+                return;
+            try
+            {
+                Gardes.Dessiner();
+            }
+            catch (Exception e)
+            {
+                Log.LogError(e);
+            }
         }
 
         private bool m_updateVu;
@@ -87,6 +103,8 @@ namespace CHU_Algerie
                 m_updateVu = true;
                 Log.LogInfo("Boucle du plugin active.");
             }
+            if (s_patchsPoses)
+                Gardes.Touches();
             if (Time.unscaledTime < m_prochaineVerification)
                 return;
             m_prochaineVerification = Time.unscaledTime + 1f;
@@ -103,6 +121,7 @@ namespace CHU_Algerie
                     ChefDeService.VerifierTousLesServices();
                     DepartementAR.RattacherLesAR();
                     Radiologie.RattacherLesRadiologues();
+                    Gardes.Verifier();
                 }
             }
             catch (Exception e)

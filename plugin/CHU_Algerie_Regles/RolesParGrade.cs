@@ -72,7 +72,10 @@ namespace CHU_Algerie
         {
             private static bool Prefix(Entity character, TileObject tileObject, Shift shift)
             {
-                string refus = Verifier(character, SalleDe(tileObject), shift);
+                var salle = SalleDe(tileObject);
+                string refus = Verifier(character, salle, shift);
+                if (refus == null && shift == Shift.NIGHT && salle != null)
+                    refus = Gardes.VerifierComposition(character, salle.m_roomPersistentData.m_department.GetEntity());
                 if (refus == null)
                     return true;
                 Ids.Refuser(refus);

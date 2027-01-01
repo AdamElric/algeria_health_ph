@@ -8,4 +8,10 @@
         <IconIndex>437</IconIndex>
         <ExtraLevelingPercent>100</ExtraLevelingPercent>
     </GameDBSkill>
+
+    <GameDBSkill ID="SKILL_ALG_NURSE_SPEC_AMAR">
+        <AbbreviationLocID>SKILL_ALG_NURSE_SPEC_AMAR_DESCRIPTION</AbbreviationLocID>
+        <IconIndex>2400</IconIndex>
+        <ExtraLevelingPercent>100</ExtraLevelingPercent>
+    </GameDBSkill>
 </Database>
