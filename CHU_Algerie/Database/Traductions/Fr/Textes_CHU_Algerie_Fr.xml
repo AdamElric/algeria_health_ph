@@ -100,6 +100,17 @@
             <GameDBLocalizedString><LocID>TRT_ALG_RADIOFREQUENCE_FACETTAIRE_DESCRIPTION</LocID><Text>Dénervation par radiofréquence des branches médiales innervant les articulations zygapophysaires.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_BLOC_ARNOLD</LocID><Text>Bloc du grand nerf occipital (Arnold)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>TRT_ALG_BLOC_ARNOLD_DESCRIPTION</LocID><Text>Infiltration d'anesthésique local et de corticoïde au contact du grand nerf occipital.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_ALG_REA_MEDICALE</LocID><Text>Réanimation médicale</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_CHEF_PROFESSEUR</LocID><Text>Seul un Professeur peut être chef de service.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_INTERNE</LocID><Text>L'interne travaille aux UMC, ou de garde la nuit dans les autres services.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_PROFESSEUR_GARDE</LocID><Text>Le Professeur ne prend pas de garde.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_PROFESSEUR_CONSULTATION</LocID><Text>Dans ce service, le Professeur travaille en consultation spécialisée.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_TRAUMA_AR</LocID><Text>Le centre de trauma des UMC est tenu par les anesthésistes-réanimateurs.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_REA_AR</LocID><Text>La réanimation chirurgicale est tenue par les anesthésistes-réanimateurs.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_REA_MED</LocID><Text>La réanimation médicale est tenue par les réanimateurs médicaux.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>ALG_REGLE_CTD_AR</LocID><Text>Le CTD est tenu par les anesthésistes-réanimateurs.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NOTIF_ALG_SERVICE_SANS_PROFESSEUR</LocID><Text>Service fermé : pas de Professeur</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT</LocID><Text>&lt;i&gt;{1}&lt;/i&gt; ne peut pas ouvrir sans un Professeur. Embauchez un Professeur : il deviendra chef de service.</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>DPT_ALG_CTD</LocID><Text>CTD (centre de traitement de la douleur)</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_CTD_OFFICE</LocID><Text>Bureau du CTD</Text></GameDBLocalizedString>
             <GameDBLocalizedString><LocID>ROOM_TYPE_ALG_CTD_OFFICE_DESCRIPTION</LocID><Text>Consultation et gestes antalgiques (infiltrations, blocs, cryoneurolyse, radiofréquence) réalisés par les anesthésistes-réanimateurs.</Text></GameDBLocalizedString>

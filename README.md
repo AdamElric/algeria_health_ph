@@ -61,6 +61,33 @@ Le reste du jeu n'est pas modifié.
 2. Lancer le jeu en français et activer le mod dans la liste des mods au
    démarrage d'une partie.
 
+## Plugin de règles (facultatif, change le code du jeu)
+
+Certaines règles du CHU ne peuvent pas s'écrire en XML : chef de service
+Professeur obligatoire, réanimation A/R séparée de la réanimation médicale,
+département A/R, rôles par grade (interne, résident, professeur) et centre de
+trauma tenu par les A/R. Elles sont dans `plugin/CHU_Algerie_Regles`, un plugin
+BepInEx 5. Le détail est dans
+[docs/organisation_anesthesie_reanimation.md](docs/organisation_anesthesie_reanimation.md).
+
+Installation :
+
+1. Installer BepInEx 5 (version `win_x64`) dans le dossier du jeu : copier le
+   contenu de l'archive à côté de `ProjectHospital.exe`, lancer le jeu une fois
+   puis le fermer.
+2. Dans `BepInEx\config\BepInEx.cfg`, mettre `HideManagerGameObject = true`
+   (sinon le jeu détruit le plugin au démarrage).
+3. Copier `CHU_Algerie_Regles.dll` dans `BepInEx\plugins\`.
+
+Compilation (SDK .NET récent) :
+
+```
+dotnet build plugin/CHU_Algerie_Regles -c Release -p:JeuDir="C:\Program Files (x86)\Steam\steamapps\common\Project Hospital"
+```
+
+Pour tout enlever : supprimer `winhttp.dll`, `doorstop_config.ini`,
+`.doorstop_version` et le dossier `BepInEx` du dossier du jeu.
+
 ## Modifier ou ajouter des pathologies
 
 Tout le contenu est décrit en français dans `outils/contenu.py`. Après une
@@ -81,7 +108,6 @@ service n'utilise : rien de bloquant.
 
 - Les horaires des gardes (équipes jour et nuit de 12 h) sont codés dans le
   jeu : un mod XML peut les renommer mais pas les changer.
-- Le mod n'a pas encore été testé en jeu. Les XML suivent le format des mods
-  publiés sur le Workshop et ont été vérifiés contre les données du jeu de base,
-  mais il faut vérifier en partie que les textes renommés s'affichent et que
-  les nouvelles maladies apparaissent.
+- Le mod et le plugin se chargent sans erreur (menu du jeu atteint, 45
+  méthodes du jeu adaptées aux deux réanimations), mais ils n'ont pas encore
+  été essayés en cours de partie.

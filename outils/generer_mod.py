@@ -363,6 +363,18 @@ def service_xml(did, svc):
 """
 
 
+def reanimation_xml(did, r):
+    with open(os.path.join(ICI, "modele_reanimation.xml.in"), encoding="utf-8") as f:
+        m = f.read()
+    m = m.split("\n", 1)[1]  # retire le commentaire d'en-tête du modèle
+    for s in [r["specialite"]] + r["autres_specialites"]:
+        if not s.startswith("SKILL_DOC_SPEC_"):
+            erreurs.append(f"{did} : spécialité inconnue {s}")
+    autres = "".join(f"            <SkillRef>{s}</SkillRef>\n" for s in r["autres_specialites"])
+    return "\n" + (m.replace("@ID@", did).replace("@VERROU@", r["verrou"]).replace("@SPEC1@", r["specialite"])
+                   .replace("@SPEC2@", autres).replace("@ORDRE@", str(r["ordre"]))) + "\n"
+
+
 # ---------------------------------------------------------------- traductions
 def chaine(loc, texte):
     return f"            <GameDBLocalizedString><LocID>{loc}</LocID><Text>{escape(texte)}</Text></GameDBLocalizedString>\n"
@@ -408,6 +420,18 @@ def main():
     for did, svc in C.SERVICES.items():
         ecrire(f"Services/Service_{svc['nom_fichier']}.xml", service_xml(did, svc))
         ecrire(f"Services/Salles_{svc['nom_fichier']}.xml", salles_xml(svc))
+    for did, r in C.REANIMATIONS.items():
+        ecrire(f"Services/Service_{r['nom_fichier']}.xml", reanimation_xml(did, r))
+    ecrire("Notifications_CHU_Algerie.xml", """
+    <GameDBNotification ID="NOTIF_ALG_SERVICE_SANS_PROFESSEUR">
+        <TextLocID>NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT</TextLocID>
+        <DefaultMessageLevel>POPUP</DefaultMessageLevel>
+        <PopupButtonActionA>POPUP_HIDDEN_BUTTON</PopupButtonActionA>
+        <PopupButtonActionB>POPUP_GOTO</PopupButtonActionB>
+        <PopupButtonActionC>POPUP_OK</PopupButtonActionC>
+        <DefaultColorRef>NOTIF_COLOR_YELLOW</DefaultColorRef>
+    </GameDBNotification>
+""")
 
     contenu_fr = ""
     for k, v in C.PATHOLOGIES.items():
@@ -416,6 +440,11 @@ def main():
         contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
     for k, v in C.TRAITEMENTS.items():
         contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
+    for did, r in C.REANIMATIONS.items():
+        if "nom" in r:
+            contenu_fr += chaine(did, r["nom"])
+    for k, v in C.MESSAGES_REGLES.items():
+        contenu_fr += chaine(k, v)
     for did, svc in C.SERVICES.items():
         contenu_fr += chaine(did, svc["nom"])
         for cle in ("bureau", "bureau_hospit"):

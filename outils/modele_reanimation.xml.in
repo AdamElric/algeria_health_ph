@@ -1,0 +1,87 @@
+<!-- Modèle : réanimation du jeu de base (DPT_ICU, Departments.xml), rempli par generer_mod.py -->
+    <GameDBDepartment ID="@ID@">
+        <LockedByDefault>@VERROU@</LockedByDefault>
+        <HospitalizationLockedByDefault>false</HospitalizationLockedByDefault>
+
+        <MinDoctorLevel>2</MinDoctorLevel>
+        <FirstDoctorSpecialization>@SPEC1@</FirstDoctorSpecialization>
+
+        <SecondDoctorSpecializations>
+@SPEC2@        </SecondDoctorSpecializations>
+
+        <RequiredRoomsHospitalization>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_ON_CALL_ROOM</RoomDatabaseEntryRef>
+                <MinCount>1</MinCount>
+                <MaxCount>2</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_NURSES_STATION</RoomDatabaseEntryRef>
+                <MinCount>1</MinCount>
+                <MaxCount>2</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_INTENSIVE_CARE_UNIT</RoomDatabaseEntryRef>
+                <MinCount>1</MinCount>
+                <MaxCount>8</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_CLEANING_CLOSET</RoomDatabaseEntryRef>
+                <MinCount>0</MinCount>
+                <MaxCount>1</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+        </RequiredRoomsHospitalization>
+
+        <SharedRoomsHospitalization>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_WC</RoomDatabaseEntryRef>
+                <MinCount>0</MinCount>
+                <MaxCount>1</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_COMMON_ROOM</RoomDatabaseEntryRef>
+                <MinCount>0</MinCount>
+                <MaxCount>1</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_CORRIDOR</RoomDatabaseEntryRef>
+                <MinCount>0</MinCount>
+                <MaxCount>1</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+            <GameDBDepartmentRoomRequirement>
+                <RoomDatabaseEntryRef>ROOM_TYPE_ELEVATOR_MARKER</RoomDatabaseEntryRef>
+                <MinCount>0</MinCount>
+                <MaxCount>2</MaxCount>
+            </GameDBDepartmentRoomRequirement>
+        </SharedRoomsHospitalization>
+
+        <MinStretchers>1</MinStretchers>
+
+        <MinHospitalizationDoctorsDay>1</MinHospitalizationDoctorsDay>
+        <MinHospitalizationDoctorNight>1</MinHospitalizationDoctorNight>
+        <MinHospitalizationNursesDay>1</MinHospitalizationNursesDay>
+        <MinHospitalizationNursesNight>1</MinHospitalizationNursesNight>
+
+        <NoClinic>true</NoClinic>
+        <NoVisitors>true</NoVisitors>
+        <HospitalizationWithoutSurgeons>true</HospitalizationWithoutSurgeons>
+        <PatientRounds>
+            <ExaminationRef>EXM_PHYSICAL_AND_VISUAL_EXAMINATION</ExaminationRef>
+            <ExaminationRef>EXM_TEMPERATURE_MEASUREMENT</ExaminationRef>
+            <ExaminationRef>EXM_CHEST_LISTENING</ExaminationRef>
+        </PatientRounds>
+
+        <IconID>395</IconID>
+
+        <PrefabTag>ui_prefab_icu</PrefabTag>
+        <PrefabButtonIndex>4</PrefabButtonIndex>
+
+        <PrestigeModifierStaff>1.25</PrestigeModifierStaff>
+        <PrestigeModifierPatients>1.0</PrestigeModifierPatients>
+        <PrestigeModifierTreated>0.0</PrestigeModifierTreated>
+        <PrestigeModifierDead>0.0</PrestigeModifierDead>
+
+        <DisplayIndex>@ORDRE@</DisplayIndex>
+        <DiagnosisRoleIcon>396</DiagnosisRoleIcon>
+    </GameDBDepartment>
