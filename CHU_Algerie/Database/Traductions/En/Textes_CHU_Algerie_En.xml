@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+
+    <GameDBStringTable ID="LOC_EN_CHU_ALGERIE">
+        <LanguageCode>en</LanguageCode>
+        <LanguageNameLocalized>English</LanguageNameLocalized>
+        <LocalizedStrings>
+            <GameDBLocalizedString><LocID>DIA_ALG_BRUCELLOSE</LocID><Text>Brucellose</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_BRUCELLOSE_DESCRIPTION</LocID><Text>Fièvre sudoro-algique transmise par le lait cru et les fromages frais non pasteurisés ou par contact avec le bétail. Très fréquente dans les Hauts Plateaux.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_LEISHMANIOSE_VISCERALE</LocID><Text>Leishmaniose viscérale (kala-azar)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_LEISHMANIOSE_VISCERALE_DESCRIPTION</LocID><Text>Parasitose transmise par le phlébotome, surtout chez l'enfant dans le nord du pays (Kabylie). Fièvre prolongée, pâleur et grosse rate ; traitement par antimoniés.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_TUBERCULOSE_PULMONAIRE</LocID><Text>Tuberculose pulmonaire commune</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_TUBERCULOSE_PULMONAIRE_DESCRIPTION</LocID><Text>Tuberculose pulmonaire à microscopie positive. Déclaration obligatoire et traitement gratuit par le programme national ; suivi au service de contrôle des maladies respiratoires.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_FIEVRE_TYPHOIDE</LocID><Text>Fièvre typhoïde</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_FIEVRE_TYPHOIDE_DESCRIPTION</LocID><Text>Salmonellose transmise par l'eau ou les aliments souillés, avec des pics en été. Fièvre en plateau, tuphos et troubles digestifs. Maladie à déclaration obligatoire.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_KYSTE_HYDATIQUE_FOIE</LocID><Text>Kyste hydatique du foie</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_KYSTE_HYDATIQUE_FOIE_DESCRIPTION</LocID><Text>Échinococcose due au ténia du chien, endémique dans les régions d'élevage ovin. Le traitement est chirurgical, encadré par l'albendazole.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_KYSTE_HYDATIQUE_POUMON</LocID><Text>Kyste hydatique du poumon</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_KYSTE_HYDATIQUE_POUMON_DESCRIPTION</LocID><Text>Deuxième localisation de l'hydatidose après le foie, fréquente chez l'enfant. Vomique possible en cas de rupture ; traitement chirurgical.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_ENVENIMATION_SCORPIONIQUE</LocID><Text>Envenimation scorpionique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_ENVENIMATION_SCORPIONIQUE_DESCRIPTION</LocID><Text>Piqûre de scorpion, surtout l'été dans le Sud et les Hauts Plateaux. La plupart des cas sont simples, mais l'enfant peut faire une défaillance cardiaque : surveillance aux urgences.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_MORSURE_CHIEN</LocID><Text>Morsure de chien (exposition rabique)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_MORSURE_CHIEN_DESCRIPTION</LocID><Text>Morsure par un chien errant ou non vacciné. La rage reste présente en Algérie : toute morsure profonde impose une sérovaccination.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_BRULURE_GRAVE</LocID><Text>Brûlure grave (à évacuer)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_BRULURE_GRAVE_DESCRIPTION</LocID><Text>Brûlure domestique (bouteille de gaz, chauffe-bain, eau bouillante) trop étendue pour le CHU : mise en condition puis évacuation vers un centre des grands brûlés.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_VALVULOPATHIE_RHUMATISMALE</LocID><Text>Valvulopathie rhumatismale (à évacuer)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_VALVULOPATHIE_RHUMATISMALE_DESCRIPTION</LocID><Text>Séquelle d'un rhumatisme articulaire aigu mal traité dans l'enfance. L'indication chirurgicale impose une évacuation vers un service de chirurgie cardiaque.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_CARDIOPATHIE_CONGENITALE</LocID><Text>Cardiopathie congénitale (à évacuer)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_CARDIOPATHIE_CONGENITALE_DESCRIPTION</LocID><Text>Shunt intracardiaque découvert tardivement. La fermeture chirurgicale ou percutanée se fait dans un centre spécialisé, parfois à l'étranger.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_TUMEUR_CEREBRALE</LocID><Text>Tumeur cérébrale (à évacuer)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_TUMEUR_CEREBRALE_DESCRIPTION</LocID><Text>Processus expansif intracrânien. Après bilan et mise sous corticoïdes, le patient est adressé en neurochirurgie puis au centre anti-cancer.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_PIED_DIABETIQUE</LocID><Text>Pied diabétique infecté</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DIA_ALG_PIED_DIABETIQUE_DESCRIPTION</LocID><Text>Complication du diabète, très fréquent en Algérie : mal perforant plantaire compliqué d'ostéite. Parage chirurgical et antibiothérapie.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_WRIGHT_POSITIF</LocID><Text>Sérodiagnostic de Wright positif</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_WRIGHT_POSITIF_DESCRIPTION</LocID><Text>La sérologie confirme une infection à Brucella.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_LEISHMANIES_MYELOGRAMME</LocID><Text>Corps de Leishman au myélogramme</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_LEISHMANIES_MYELOGRAMME_DESCRIPTION</LocID><Text>Le myélogramme montre des corps de Leishman-Donovan.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_BK_CRACHATS</LocID><Text>BK positif dans les crachats</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_BK_CRACHATS_DESCRIPTION</LocID><Text>L'examen des crachats retrouve des bacilles de Koch.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_HEMOCULTURE_TYPHI</LocID><Text>Hémoculture positive à Salmonella Typhi</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_HEMOCULTURE_TYPHI_DESCRIPTION</LocID><Text>Les hémocultures isolent Salmonella Typhi.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_KYSTE_HYDATIQUE_FOIE</LocID><Text>Kyste hydatique hépatique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_KYSTE_HYDATIQUE_FOIE_DESCRIPTION</LocID><Text>L'imagerie montre un kyste hydatique du foie (membrane décollée, vésicules filles).</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_KYSTE_HYDATIQUE_POUMON</LocID><Text>Kyste hydatique pulmonaire</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_KYSTE_HYDATIQUE_POUMON_DESCRIPTION</LocID><Text>Opacité ronde « en boulet de canon » à la radiographie, confirmée au scanner.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_PIQURE_SCORPION</LocID><Text>Piqûre de scorpion</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_PIQURE_SCORPION_DESCRIPTION</LocID><Text>Point de piqûre douloureux ; le risque est l'atteinte cardiaque dans les heures qui suivent.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_EXPOSITION_RABIQUE</LocID><Text>Exposition rabique (catégorie III)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_EXPOSITION_RABIQUE_DESCRIPTION</LocID><Text>Morsure transdermique par un animal non suivi : la prophylaxie antirabique est obligatoire.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_BRULURE_ETENDUE</LocID><Text>Brûlure étendue (plus de 20 % de la surface corporelle)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_BRULURE_ETENDUE_DESCRIPTION</LocID><Text>Brûlure profonde et étendue qui relève d'un centre des grands brûlés.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_VALVULOPATHIE_RHUMATISMALE</LocID><Text>Valvulopathie rhumatismale sévère</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_VALVULOPATHIE_RHUMATISMALE_DESCRIPTION</LocID><Text>L'échocardiographie montre une atteinte mitrale serrée d'origine rhumatismale, à opérer.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_CARDIOPATHIE_CONGENITALE</LocID><Text>Cardiopathie congénitale opérable</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_CARDIOPATHIE_CONGENITALE_DESCRIPTION</LocID><Text>L'échocardiographie montre une communication interauriculaire ou interventriculaire à fermer.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_PROCESSUS_EXPANSIF</LocID><Text>Processus expansif intracrânien</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_PROCESSUS_EXPANSIF_DESCRIPTION</LocID><Text>L'imagerie montre une tumeur cérébrale qui relève de la neurochirurgie et de l'oncologie.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_OSTEITE_PIED_DIABETIQUE</LocID><Text>Ostéite sur pied diabétique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>SYM_ALG_OSTEITE_PIED_DIABETIQUE_DESCRIPTION</LocID><Text>La radiographie du pied montre une ostéite sous un mal perforant plantaire.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_EVACUATION</LocID><Text>Évacuation vers un centre de référence</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_EVACUATION_DESCRIPTION</LocID><Text>Le patient est adressé, avec une lettre de liaison, vers un établissement qui dispose du plateau technique nécessaire (chirurgie cardiaque, centre des grands brûlés, neurochirurgie, centre anti-cancer…). Le patient quitte le CHU.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_ANTITUBERCULEUX</LocID><Text>Traitement antituberculeux (2RHZE/4RH)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_ANTITUBERCULEUX_DESCRIPTION</LocID><Text>Quadrithérapie rifampicine, isoniazide, pyrazinamide, éthambutol pendant 2 mois puis bithérapie 4 mois, délivrée gratuitement par le programme national de lutte antituberculeuse (SCMR).</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_SEROVACCINATION_ANTIRABIQUE</LocID><Text>Sérovaccination antirabique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>TRT_ALG_SEROVACCINATION_ANTIRABIQUE_DESCRIPTION</LocID><Text>Lavage prolongé de la plaie, sérum antirabique et première dose de vaccin (Institut Pasteur d'Algérie). La suite du protocole se fait au centre antirabique.</Text></GameDBLocalizedString>
+        </LocalizedStrings>
+    </GameDBStringTable>
+</Database>

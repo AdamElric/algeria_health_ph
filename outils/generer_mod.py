@@ -1,0 +1,328 @@
+# -*- coding: utf-8 -*-
+"""Génère les fichiers XML du mod dans CHU_Algerie/Database à partir de contenu.py.
+
+Usage :  python outils/generer_mod.py
+Vérifie aussi que chaque identifiant du jeu de base utilisé existe
+(liste dans donnees_jeu_de_base.json, extraite des fichiers du jeu sans DLC).
+"""
+import json
+import os
+import sys
+from xml.sax.saxutils import escape
+
+ICI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ICI)
+import contenu as C  # noqa: E402
+
+RACINE = os.path.join(os.path.dirname(ICI), "CHU_Algerie")
+DB = os.path.join(RACINE, "Database")
+BASE = json.load(open(os.path.join(ICI, "donnees_jeu_de_base.json"), encoding="utf-8"))
+
+ENTETE = "<?xml version='1.0' encoding='UTF-8' standalone='no'?>\n<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->\n<Database>\n"
+PIED = "</Database>\n"
+
+erreurs, avertissements = [], []
+
+
+def ecrire(chemin, corps):
+    chemin = os.path.join(DB, chemin)
+    os.makedirs(os.path.dirname(chemin), exist_ok=True)
+    with open(chemin, "w", encoding="utf-8", newline="\n") as f:
+        f.write(ENTETE + corps + PIED)
+
+
+# ---------------------------------------------------------------- vérifications
+sym_mod = set(C.SYMPTOMES_PRINCIPAUX)
+trt_mod = set(C.TRAITEMENTS)
+exams_base = set(BASE["examinations"])
+trt_base = set(BASE["treatments"])
+sym_base = BASE["symptoms"]
+
+
+def verifier_exam(e, ou):
+    if e not in exams_base:
+        erreurs.append(f"{ou} : examen inconnu {e}")
+
+
+def verifier_trt(t, ou):
+    if t not in trt_base and t not in trt_mod:
+        erreurs.append(f"{ou} : traitement inconnu {t}")
+
+
+def verifier_sym(s, ou):
+    if s not in sym_base:
+        erreurs.append(f"{ou} : symptôme inconnu {s}")
+    elif sym_base[s]["main"]:
+        erreurs.append(f"{ou} : {s} est un symptôme principal d'une autre maladie")
+
+
+# ---------------------------------------------------------------- traitements
+def traitement_xml(tid, t):
+    d = t["modele"]
+    if d == "prescription":
+        proc = """            <StaffSelectionRules>REQUIRED_ROOM_OR_DEFAULT_ROOM</StaffSelectionRules>
+            <RequiredDoctorQualificationList>
+                <SkillRef>SKILL_DOC_QUALIF_GENERAL_MEDICINE</SkillRef>
+            </RequiredDoctorQualificationList>
+            <RequiredRoomTags>
+                <Tag>receipt</Tag>
+            </RequiredRoomTags>
+            <ProcedureScript>ProcedureScriptTreatmentPrescription</ProcedureScript>
+            <AnimationSetupSitting>
+                <AnimationNameIn>sit_doc_recommendation_in</AnimationNameIn>
+                <AnimationNameIdle>sit_doc_recommendation_idle</AnimationNameIdle>
+                <AnimationNameOut>sit_doc_recommendation_out</AnimationNameOut>
+            </AnimationSetupSitting>
+            <DressLevel>FULL</DressLevel>
+            <DressLevelAfter>FULL</DressLevelAfter>"""
+        type_, gene, extra = "PRESCRIPTION", "None", ""
+    elif d == "ordonnance":
+        proc = """            <StaffSelectionRules>REQUIRED_ROOM_OR_DEFAULT_ROOM</StaffSelectionRules>
+            <RequiredDoctorQualificationList>
+                <SkillRef>SKILL_DOC_QUALIF_GENERAL_MEDICINE</SkillRef>
+            </RequiredDoctorQualificationList>
+            <RequiredEquipmentList>
+                <RequiredEquipment>
+                    <Tag>receipt</Tag>
+                </RequiredEquipment>
+            </RequiredEquipmentList>
+            <RequiredRoomTags>
+                <Tag>receipt</Tag>
+            </RequiredRoomTags>
+            <ProcedureScript>ProcedureScriptTreatmentReceipt</ProcedureScript>"""
+        type_, gene, extra = "RECEIPT", "None", "        <PharmacyPickup>true</PharmacyPickup>\n"
+    elif d == "soin":
+        proc = """            <StaffSelectionRules>REQUIRED_ROOM_OR_DEFAULT_ROOM</StaffSelectionRules>
+            <RequiredDoctorQualificationList>
+                <SkillRef>SKILL_DOC_QUALIF_GENERAL_MEDICINE</SkillRef>
+            </RequiredDoctorQualificationList>
+            <RequiredEquipmentList>
+                <RequiredEquipment>
+                    <Tag>sit_exam</Tag>
+                </RequiredEquipment>
+                <RequiredEquipment>
+                    <Tag>doc_equipment</Tag>
+                </RequiredEquipment>
+                <RequiredEquipment>
+                    <Tag>clean_hands</Tag>
+                </RequiredEquipment>
+            </RequiredEquipmentList>
+            <RequiredRoomTags>
+                <Tag>examinations_basic_equipment</Tag>
+            </RequiredRoomTags>
+            <ProcedureScript>ProcedureScriptTreatmentProcedure</ProcedureScript>
+            <AnimationSetupSitting>
+                <AnimationNameIn>stand_treatment_in</AnimationNameIn>
+                <AnimationNameIdle>stand_treatment_idle</AnimationNameIdle>
+                <AnimationNameOut>stand_treatment_out</AnimationNameOut>
+            </AnimationSetupSitting>
+            <AnimationSetupLying>
+                <AnimationNameIn>stand_treatment_in</AnimationNameIn>
+                <AnimationNameIdle>stand_treatment_idle</AnimationNameIdle>
+                <AnimationNameOut>stand_treatment_out</AnimationNameOut>
+            </AnimationSetupLying>
+            <DressLevel>FULL</DressLevel>
+            <DressLevelAfter>FULL</DressLevelAfter>"""
+        type_, gene, extra = "PROCEDURE", "Low", ""
+    else:
+        raise ValueError(d)
+    return f"""
+    <GameDBTreatment ID="{tid}">
+        <AbbreviationLocID>{tid}_DESCRIPTION</AbbreviationLocID>
+        <DiscomfortLevel>{gene}</DiscomfortLevel>
+        <Procedure>
+{proc}
+        </Procedure>
+        <TreatmentType>{type_}</TreatmentType>
+{extra}        <Cost>{t['cout']}</Cost>
+        <IconIndex>{t['icone']}</IconIndex>
+        <DurationHours>0</DurationHours>
+    </GameDBTreatment>
+"""
+
+
+# ---------------------------------------------------------------- symptômes
+def symptome_xml(sid, s):
+    for e in s["examens"]:
+        verifier_exam(e, sid)
+    verifier_trt(s["traitement"], sid)
+    collapsus = ""
+    if "collapsus" in s:
+        cs, debut, fin = s["collapsus"]
+        if cs not in sym_base:
+            erreurs.append(f"{sid} : symptôme de collapsus inconnu {cs}")
+        collapsus = f"""        <RiskOfCollapseStartHours>{debut}</RiskOfCollapseStartHours>
+        <RiskOfCollapseEndHours>{fin}</RiskOfCollapseEndHours>
+        <CollapseSymptomRef>{cs}</CollapseSymptomRef>
+"""
+    exams = "".join(f"            <ExaminationRef>{e}</ExaminationRef>\n" for e in s["examens"])
+    return f"""
+    <GameDBSymptom ID="{sid}">
+        <DescriptionLocID>{sid}_DESCRIPTION</DescriptionLocID>
+        <DiscomfortLevel>None</DiscomfortLevel>
+        <PatientComplains>false</PatientComplains>
+        <Hazard>{s['danger']}</Hazard>
+        <PatientMobility>MOBILE</PatientMobility>
+{collapsus}        <Examinations>
+{exams}        </Examinations>
+        <Treatments>
+            <TreatmentRef>{s['traitement']}</TreatmentRef>
+        </Treatments>
+        <ShameLevel>0</ShameLevel>
+        <IsMainSymptom>true</IsMainSymptom>
+        <SpeechBubbleRef>BUBBLE_PLACEHOLDER</SpeechBubbleRef>
+        <IconIndex>{s['icone']}</IconIndex>
+    </GameDBSymptom>
+"""
+
+
+# ---------------------------------------------------------------- pathologies
+def prelevement(e):
+    """Les symptômes sont révélés par *_TESTING ; la maladie liste le *_SAMPLING."""
+    if e.endswith("_TESTING"):
+        s = e[: -len("_TESTING")] + "_SAMPLING"
+        if s in exams_base:
+            return s
+    return e
+
+
+def ajouter(liste, x):
+    if x not in liste:
+        liste.append(x)
+
+
+def pathologie_xml(did, p):
+    sp = C.SYMPTOMES_PRINCIPAUX[p["principal"]]
+    exams = ["EXM_INTERVIEW", "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"]
+    trts = [sp["traitement"]]
+    for s, _ in p["signes"]:
+        verifier_sym(s, did)
+        for e in sym_base.get(s, {}).get("exams", []):
+            ajouter(exams, prelevement(e))
+        for t in sym_base.get(s, {}).get("treatments", []):
+            ajouter(trts, t)
+    for e in sp["examens"]:
+        ajouter(exams, prelevement(e))
+    ajouter(exams, "EXM_DIFFERENTIAL_DIAGNOSIS")
+    for t in p["en_plus"]:
+        ajouter(trts, t)
+    if sp["traitement"] in BASE["treatments"] and "SURGERY" in sp["traitement"]:
+        ajouter(trts, "TRT_HOSPITALIZATION_NORMAL")
+    for e in exams:
+        verifier_exam(e, did)
+        if e not in BASE["dept_exams"].get(p["service"], []):
+            avertissements.append(f"{did} : {e} n'est utilisé par aucune maladie de base de {p['service']}")
+    for t in trts:
+        verifier_trt(t, did)
+        if t not in trt_mod and t not in BASE["dept_treatments"].get(p["service"], []):
+            avertissements.append(f"{did} : {t} n'est utilisé par aucune maladie de base de {p['service']}")
+    if p["frequence"] not in BASE["occurrences"]:
+        erreurs.append(f"{did} : fréquence inconnue {p['frequence']}")
+
+    regles = "".join(f"""            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>{pr}</ProbabilityPercent>
+                <GameDBSymptomRef>{s}</GameDBSymptomRef>
+            </GameDBSymptomRules>
+""" for s, pr in p["signes"])
+    regles += f"""            <GameDBSymptomRules>
+                <ProbabilityPercent>100</ProbabilityPercent>
+                <GameDBSymptomRef>{p['principal']}</GameDBSymptomRef>
+            </GameDBSymptomRules>
+"""
+    tags = "            <Tag>disease</Tag>\n" + ("            <Tag>clinic</Tag>\n" if p["consultation"] else "")
+    return f"""
+    <!-- {p['nom']} -->
+    <GameDBMedicalCondition ID="{did}">
+        <AbbreviationLocID>{did}_DESCRIPTION</AbbreviationLocID>
+        <Duration>{p['duree']}</Duration>
+        <OccurrenceRef>{p['frequence']}</OccurrenceRef>
+        <Symptoms>
+{regles}        </Symptoms>
+        <Examinations>
+{''.join(f'            <ExaminationRef>{e}</ExaminationRef>{chr(10)}' for e in exams)}        </Examinations>
+        <Treatments>
+{''.join(f'            <TreatmentRef>{t}</TreatmentRef>{chr(10)}' for t in trts)}        </Treatments>
+        <IconIndex>{p['icone']}</IconIndex>
+        <DepartmentRef>{p['service']}</DepartmentRef>
+        <InsurancePayment>{p['paiement']}</InsurancePayment>
+        <Tags>
+{tags}        </Tags>
+    </GameDBMedicalCondition>
+"""
+
+
+# ---------------------------------------------------------------- traductions
+def chaine(loc, texte):
+    return f"            <GameDBLocalizedString><LocID>{loc}</LocID><Text>{escape(texte)}</Text></GameDBLocalizedString>\n"
+
+
+def table(id_, code, nom_langue, chaines):
+    return f"""
+    <GameDBStringTable ID="{id_}">
+        <LanguageCode>{code}</LanguageCode>
+        <LanguageNameLocalized>{nom_langue}</LanguageNameLocalized>
+        <LocalizedStrings>
+{chaines}        </LocalizedStrings>
+    </GameDBStringTable>
+"""
+
+
+def main():
+    # vérifie l'unicité des symptômes principaux
+    vus = {}
+    for did, p in C.PATHOLOGIES.items():
+        if p["principal"] in vus:
+            erreurs.append(f"{did} et {vus[p['principal']]} partagent le symptôme principal {p['principal']}")
+        vus[p["principal"]] = did
+        if p["principal"] not in sym_mod:
+            erreurs.append(f"{did} : symptôme principal non défini {p['principal']}")
+
+    ecrire("Traitements/Traitements_CHU_Algerie.xml",
+           "".join(traitement_xml(k, v) for k, v in C.TRAITEMENTS.items()))
+    ecrire("Symptomes/Symptomes_principaux_CHU_Algerie.xml",
+           "".join(symptome_xml(k, v) for k, v in C.SYMPTOMES_PRINCIPAUX.items()))
+    par_service = {}
+    for did, p in C.PATHOLOGIES.items():
+        par_service.setdefault(p["service"], []).append(pathologie_xml(did, p))
+    noms = {C.IM: "MedecineInterne", C.CG: "ChirurgieGenerale", C.URG: "Urgences",
+            C.CARDIO: "Cardiologie", C.NEURO: "Neurologie", C.ORTHO: "Orthopedie"}
+    for svc, corps in par_service.items():
+        ecrire(f"Pathologies/Pathologies_{noms[svc]}.xml", "".join(corps))
+    with open(os.path.join(ICI, "porc_desactive.xml.in"), encoding="utf-8") as f:
+        ecrire("Pathologies/Desactivees_jeu_de_base.xml",
+               "\n    <!-- Ténia du porc : sans objet en Algérie, désactivé. -->\n" + f.read() + "\n")
+
+    contenu_fr = ""
+    for k, v in C.PATHOLOGIES.items():
+        contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
+    for k, v in C.SYMPTOMES_PRINCIPAUX.items():
+        contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
+    for k, v in C.TRAITEMENTS.items():
+        contenu_fr += chaine(k, v["nom"]) + chaine(k + "_DESCRIPTION", v["description"])
+    renommages = "".join(chaine(k, v) for k, v in C.RENOMMAGES.items())
+
+    ecrire("Traductions/Fr/Textes_CHU_Algerie_Fr.xml",
+           table("LOC_FR_CHU_ALGERIE", "fr", "Français", contenu_fr))
+    ecrire("Traductions/Fr/Renommages_CHU_Algerie_Fr.xml",
+           table("LOC_FR_CHU_ALGERIE_RENOMMAGES", "fr", "Français", renommages))
+    # Les nouveaux contenus sont aussi lisibles si le jeu est en anglais (textes en français).
+    ecrire("Traductions/En/Textes_CHU_Algerie_En.xml",
+           table("LOC_EN_CHU_ALGERIE", "en", "English", contenu_fr))
+    ecrire("Addon_CHU_Algerie.xml", """    <GameDBAddon ID="ADDON_MOD_CHU_ALGERIE">
+        <Author>AdamElric</Author>
+    </GameDBAddon>
+""")
+
+    for a in avertissements:
+        print("avertissement :", a)
+    if erreurs:
+        for e in erreurs:
+            print("ERREUR :", e)
+        sys.exit(1)
+    print(f"OK : {len(C.PATHOLOGIES)} pathologies, {len(C.SYMPTOMES_PRINCIPAUX)} symptômes principaux, "
+          f"{len(C.TRAITEMENTS)} traitements, {len(C.RENOMMAGES)} textes renommés.")
+
+
+if __name__ == "__main__":
+    main()

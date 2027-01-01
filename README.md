@@ -1,0 +1,79 @@
+# CHU Algérie — mod pour Project Hospital
+
+Ce mod transforme l'hôpital de Project Hospital en CHU algérien : hiérarchie
+hospitalo-universitaire, services et gardes renommés, pathologies fréquentes en
+Algérie et évacuations vers les centres de référence.
+
+Il ne dépend d'aucun autre mod ni d'aucun DLC : il n'utilise que les services,
+examens et traitements du jeu de base.
+
+## Contenu
+
+**Hiérarchie médicale** : Interne → Résident → Maître-assistant → Maître de
+conférences → Professeur. Paramédicaux : Élève paramédical → Infirmier de santé
+publique → Infirmier major.
+
+**Services** : UMC (urgences médico-chirurgicales), Réanimation, services de
+médecine interne, chirurgie générale, orthopédie-traumatologie, cardiologie,
+neurologie, imagerie médicale et laboratoire central.
+
+**Gardes** : l'équipe de nuit devient « Garde : consultations » et
+« Garde : hospitalisation ».
+
+**13 pathologies algériennes**
+
+| Service | Pathologie | Diagnostic | Prise en charge |
+|---|---|---|---|
+| Médecine interne | Brucellose | Sérologie (Wright) | Antibiotiques |
+| Médecine interne | Leishmaniose viscérale | Myélogramme | Antiparasitaires, hospitalisation |
+| Médecine interne | Tuberculose pulmonaire | BK dans les crachats | Traitement antituberculeux gratuit (nouveau) |
+| Médecine interne | Fièvre typhoïde | Hémocultures | Antibiotiques IV, hospitalisation |
+| Médecine interne | Kyste hydatique du poumon | Radio / scanner | Chirurgie pulmonaire |
+| Chirurgie générale | Kyste hydatique du foie | Échographie / scanner | Chirurgie abdominale |
+| Orthopédie | Pied diabétique infecté | Radio du pied | Chirurgie de l'ostéite |
+| UMC | Envenimation scorpionique | Examen clinique | Soins d'urgence, surveillance |
+| UMC | Morsure de chien | Examen clinique | Sérovaccination antirabique (nouveau) |
+| UMC | Brûlure grave | Examen clinique | **Évacuation** (centre des grands brûlés) |
+| Cardiologie | Valvulopathie rhumatismale | Échocardiographie | **Évacuation** (chirurgie cardiaque) |
+| Cardiologie | Cardiopathie congénitale | Échocardiographie | **Évacuation** |
+| Neurologie | Tumeur cérébrale | IRM / scanner | **Évacuation** (neurochirurgie, CAC) |
+
+**Évacuations** : un nouveau traitement « Évacuation vers un centre de
+référence ». Le médecin le prescrit une fois le diagnostic posé et le patient
+quitte le CHU. L'hôpital touche moins d'argent que s'il l'avait soigné.
+
+**Ténia du porc** : désactivé, car sans objet en Algérie.
+
+Le reste du jeu n'est pas modifié.
+
+## Installation
+
+1. Copier le dossier `CHU_Algerie` dans le dossier des add-ons du jeu :
+   `…\steamapps\common\Project Hospital\ProjectHospital_Data\StreamingAssets\Addons\`
+2. Lancer le jeu en français et activer le mod dans la liste des mods au
+   démarrage d'une partie.
+
+## Modifier ou ajouter des pathologies
+
+Tout le contenu est décrit en français dans `outils/contenu.py`. Après une
+modification :
+
+```
+python outils/generer_mod.py
+```
+
+Le script réécrit les XML de `CHU_Algerie/Database` et vérifie que chaque
+symptôme, examen et traitement du jeu de base cité existe bien (liste tirée des
+fichiers du jeu sans DLC dans `outils/donnees_jeu_de_base.json`). Il s'arrête
+avec un message d'erreur en cas de faute. Les « avertissements » signalent
+seulement un examen ou un traitement secondaire qu'aucune maladie de base de ce
+service n'utilise : rien de bloquant.
+
+## Limites connues
+
+- Les horaires des gardes (équipes jour et nuit de 12 h) sont codés dans le
+  jeu : un mod XML peut les renommer mais pas les changer.
+- Le mod n'a pas encore été testé en jeu. Les XML suivent le format des mods
+  publiés sur le Workshop et ont été vérifiés contre les données du jeu de base,
+  mais il faut vérifier en partie que les textes renommés s'affichent et que
+  les nouvelles maladies apparaissent.

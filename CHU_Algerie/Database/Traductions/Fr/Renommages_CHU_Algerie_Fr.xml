@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+
+    <GameDBStringTable ID="LOC_FR_CHU_ALGERIE_RENOMMAGES">
+        <LanguageCode>fr</LanguageCode>
+        <LanguageNameLocalized>Français</LanguageNameLocalized>
+        <LocalizedStrings>
+            <GameDBLocalizedString><LocID>DOCTOR_LEVEL_1</LocID><Text>Interne</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DOCTOR_LEVEL_2</LocID><Text>Résident</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DOCTOR_LEVEL_3</LocID><Text>Maître-assistant</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DOCTOR_LEVEL_4</LocID><Text>Maître de conférences</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DOCTOR_LEVEL_5</LocID><Text>Professeur</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE_LEVEL_1</LocID><Text>Élève paramédical</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE_LEVEL_2</LocID><Text>Infirmier de santé publique</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NURSE_LEVEL_3</LocID><Text>Infirmier major</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_EMERGENCY</LocID><Text>UMC (Urgences médico-chirurgicales)</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_ICU</LocID><Text>Réanimation</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_GENERAL_SURGERY_DEPARTMENT</LocID><Text>Service de chirurgie générale</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_INTERNAL_MEDICINE_DEPARTMENT</LocID><Text>Service de médecine interne</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY</LocID><Text>Service d'orthopédie et traumatologie</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_CARDIOLOGY</LocID><Text>Service de cardiologie</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_NEUROLOGY</LocID><Text>Service de neurologie</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_RADIOLOGY</LocID><Text>Service d'imagerie médicale</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>DPT_LAB</LocID><Text>Laboratoire central</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>HIRING_SHIFT_DAY_CLINIC</LocID><Text>Jour : consultations</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>HIRING_SHIFT_NIGHT_CLINIC</LocID><Text>Garde : consultations</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>HIRING_SHIFT_DAY_HOSPITALIZATION</LocID><Text>Jour : hospitalisation</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>HIRING_SHIFT_NIGHT_CLINIC_HOSPITALIZATION</LocID><Text>Garde : hospitalisation</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NO_NIGHT_SHIFT_WITHOUT_EMERGENCY</LocID><Text>Pas de garde dans les services sans garde aux UMC.</Text></GameDBLocalizedString>
+            <GameDBLocalizedString><LocID>NOTIF_NIGHT_CLINIC_CLOSED_TEXT</LocID><Text>Sans médecin de garde, les consultations ne fonctionnent plus que de jour.</Text></GameDBLocalizedString>
+        </LocalizedStrings>
+    </GameDBStringTable>
+</Database>

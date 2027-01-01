@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+    <GameDBAddon ID="ADDON_MOD_CHU_ALGERIE">
+        <Author>AdamElric</Author>
+    </GameDBAddon>
+</Database>

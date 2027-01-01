@@ -1,0 +1,5459 @@
+{
+ "symptoms": {
+  "SYM_A1AT_DEFICIENCY": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_A1AT_REPLACEMENT"
+   ],
+   "main": false
+  },
+  "SYM_ABDOMINAL_CRAMPS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [
+    "TRT_SPASMOLYTICS"
+   ],
+   "main": false
+  },
+  "SYM_ABDOMINAL_GUARDING": {
+   "exams": [
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_ABDOMINAL_INJURY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_ABDOMINAL_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_ABDOMINAL_SWELLING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": false
+  },
+  "SYM_ACIDOSIS": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_INFUSION"
+   ],
+   "main": false
+  },
+  "SYM_AMNESIA_ABOUT_TRAUMA": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_ANEMIA": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_VITAMIN_SUPPLEMENTATION"
+   ],
+   "main": false
+  },
+  "SYM_ANKLE_BRUISE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": false
+  },
+  "SYM_ANKLE_INJURY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_LEG_ORTHOSIS"
+   ],
+   "main": false
+  },
+  "SYM_ANXIETY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_SPEECH_LISTENING"
+   ],
+   "treatments": [
+    "TRT_ANXIOLYTICS"
+   ],
+   "main": false
+  },
+  "SYM_ASTASIS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EXERCISE"
+   ],
+   "main": false
+  },
+  "SYM_ATHEROSCLEROSIS": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_ACE_INHIBITOR"
+   ],
+   "main": false
+  },
+  "SYM_AZOTEMIA": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIALYSIS"
+   ],
+   "main": false
+  },
+  "SYM_BACK_INJURY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_BACK_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_BACTEREMIA": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": false
+  },
+  "SYM_BAD_BREATH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_ANTISEPTICS"
+   ],
+   "main": false
+  },
+  "SYM_BLOATING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_BLOOD_LOSS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_BLOOD_TRANSFUSION"
+   ],
+   "main": false
+  },
+  "SYM_BLURRED_VISION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_BASIC_VISUAL_TEST",
+    "EXM_OPHTHALMOSCOPY"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_BONE_FRACTURE_VISIBLE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_BRADYCARDIA": {
+   "exams": [
+    "EXM_HEART_MONITORING",
+    "EXM_ECG"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ATROPINE"
+   ],
+   "main": false
+  },
+  "SYM_BREATHING_DIFFICULTIES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_CHEST_LISTENING"
+   ],
+   "treatments": [
+    "TRT_BRONCHODILATORS"
+   ],
+   "main": false
+  },
+  "SYM_BRUISE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_COLD_TILING"
+   ],
+   "main": false
+  },
+  "SYM_BURNING_EYE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_BUTTERFLY_RASH": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": false
+  },
+  "SYM_CARDIOMEGALY": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_DIURETICS"
+   ],
+   "main": false
+  },
+  "SYM_CEREBROSPINAL_FLUID_LEAKAGE": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_CRANIOTOMY"
+   ],
+   "main": false
+  },
+  "SYM_CLOUDY_URINE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+    "EXM_URINE_SAMPLE_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_REHYDRATION"
+   ],
+   "main": false
+  },
+  "SYM_COMA": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_LIFE_SUPPORT"
+   ],
+   "main": false
+  },
+  "SYM_CONFUSION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_SPEECH_LISTENING"
+   ],
+   "treatments": [
+    "TRT_TRANQUILIZERS"
+   ],
+   "main": false
+  },
+  "SYM_CONSTIPATION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [
+    "TRT_PURGATIVES"
+   ],
+   "main": false
+  },
+  "SYM_CRAMPS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_CREATINE_KINASE_HIGH": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_CRP_HIGH": {
+   "exams": [
+    "EXM_CRP"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_CRUMBLY_NAIL": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_FOOT_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_CYANOSIS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_DARK_URINE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_URINE_SAMPLE_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_REHYDRATION"
+   ],
+   "main": false
+  },
+  "SYM_DEGLOVED_SKIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REPLANTATION"
+   ],
+   "main": false
+  },
+  "SYM_DEHYDRATION": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHYDRATION"
+   ],
+   "main": false
+  },
+  "SYM_DEPRESSION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_SPEECH_LISTENING"
+   ],
+   "treatments": [
+    "TRT_ANTIDEPRESSIVES"
+   ],
+   "main": false
+  },
+  "SYM_DIARRHEA": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_ANTIDIARRHEALS"
+   ],
+   "main": false
+  },
+  "SYM_DIMINISHED_HEARING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_AUDIOMETRY"
+   ],
+   "treatments": [
+    "TRT_EAR_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_DIZZINESS": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_DRY_COUGH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_CHEST_LISTENING"
+   ],
+   "treatments": [
+    "TRT_ANTITUSICS"
+   ],
+   "main": false
+  },
+  "SYM_DYSPHAGIA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NECK_PALPATION"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_DYSPNEA": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_DYSURIA": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_EAR_FLUID_DRAINAGE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_EDEMA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DIURETICS"
+   ],
+   "main": false
+  },
+  "SYM_ELBOW_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_ELBOW_STIFFNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_EXCESSIVE_BURPING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STOMACHICS"
+   ],
+   "main": false
+  },
+  "SYM_EXHAUSTION": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_INFUSION"
+   ],
+   "main": false
+  },
+  "SYM_EYE_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_FAT_MALABSORPTION": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_PERT"
+   ],
+   "main": false
+  },
+  "SYM_FAINTING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NEUROLOGICAL_TESTING"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_FATIGUE": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": false
+  },
+  "SYM_FEVER": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_TEMPERATURE_MEASUREMENT"
+   ],
+   "treatments": [
+    "TRT_ANTIPYRETICS"
+   ],
+   "main": false
+  },
+  "SYM_FINGER_NUMBNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_FLATULENCE": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_STOMACHICS"
+   ],
+   "main": false
+  },
+  "SYM_FREQUENT_FALLING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_FREQUENT_URINATION": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_GALLBLADDER_RUPTURE": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": false
+  },
+  "SYM_HAIR_LOSS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_HALLUCINATION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_EEG"
+   ],
+   "treatments": [
+    "TRT_ANTIPSYCHOTICS"
+   ],
+   "main": false
+  },
+  "SYM_HAND_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_HAND_WEAKNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_HARMFUL_ANTIBODIES": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_PLASMAPHERESIS"
+   ],
+   "main": false
+  },
+  "SYM_HEAD_TRAUMA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_HEADACHE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_HEARING_DIFFICULTIES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_AUDIOMETRY"
+   ],
+   "treatments": [
+    "TRT_EAR_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_HEART_FAILURE": {
+   "exams": [
+    "EXM_ECG"
+   ],
+   "treatments": [
+    "TRT_DEFIBRILLATION"
+   ],
+   "main": false
+  },
+  "SYM_HEAT_CRAMPS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIPYRETICS"
+   ],
+   "main": false
+  },
+  "SYM_HEMATOCHEZIA": {
+   "exams": [
+    "EXM_STOOL_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_HEMATURIA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_URINE_SAMPLE_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": false
+  },
+  "SYM_HEMIPARESIS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_HEMOGLOBIN_LOW": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_HEMOPTYSIS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_HEMORRHAGE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIHEMORRHAGICS"
+   ],
+   "main": false
+  },
+  "SYM_HOARSENESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_HUNGER": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_HYPERACIDITY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTACIDS"
+   ],
+   "main": false
+  },
+  "SYM_HYPERLIPIDEMIA": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_HYPERPYREXIA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_TEMPERATURE_MEASUREMENT"
+   ],
+   "treatments": [
+    "TRT_ANTIPYRETICS"
+   ],
+   "main": false
+  },
+  "SYM_HYPERTENSION": {
+   "exams": [
+    "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT"
+   ],
+   "treatments": [
+    "TRT_ANTIHYPERTENSIVES"
+   ],
+   "main": false
+  },
+  "SYM_HYPOCALCAEMIA": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_CALCIUM_GLUCONATE"
+   ],
+   "main": false
+  },
+  "SYM_HYPOTENSION": {
+   "exams": [
+    "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_HYPOVOLEMIC_SHOCK": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_BLOOD_TRANSFUSION"
+   ],
+   "main": false
+  },
+  "SYM_CHEST_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_THORAX_PERCUSSION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_CHILLS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIPYRETICS"
+   ],
+   "main": false
+  },
+  "SYM_INABILITY_TO_MOVE_THE_JOINT": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_INCREASED_ICP": {
+   "exams": [
+    "EXM_SPINAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_VP_SHUNTING"
+   ],
+   "main": false
+  },
+  "SYM_INDIGESTION": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_STOMACHICS"
+   ],
+   "main": false
+  },
+  "SYM_INFECTED_WOUND": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTISEPTICS"
+   ],
+   "main": false
+  },
+  "SYM_INFLAMMED_SINUSES": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_SALINE_NASAL_SPRAY"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_ARM": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_COLLARBONE": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_FOOT": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_HAND": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_HEAD": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_CHEST": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_INJURY_TO_THE_LEG": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_INTERNAL_BLEEDING_STOMACH": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_ENDOSCOPIC_CAUTERIZATION"
+   ],
+   "main": false
+  },
+  "SYM_INTESTINAL_BLEEDING": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_ENDOSCOPIC_CAUTERIZATION"
+   ],
+   "main": false
+  },
+  "SYM_INTRACRANIAL_HEMORRHAGE": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_CRANIOTOMY"
+   ],
+   "main": false
+  },
+  "SYM_IRREGULAR_HEARTBEAT": {
+   "exams": [
+    "EXM_HEART_MONITORING",
+    "EXM_ECG"
+   ],
+   "treatments": [
+    "TRT_BETA_BLOCKERS"
+   ],
+   "main": false
+  },
+  "SYM_IRRITABILITY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_TRANQUILIZERS"
+   ],
+   "main": false
+  },
+  "SYM_IRRITABLE_COUGH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_CHEST_LISTENING"
+   ],
+   "treatments": [
+    "TRT_ANTITUSICS"
+   ],
+   "main": false
+  },
+  "SYM_ITCHING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIHISTAMINES"
+   ],
+   "main": false
+  },
+  "SYM_ITCHING_EYE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_ITCHY_BLISTERS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": false
+  },
+  "SYM_JAUNDICE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_VITAMIN_SUPPLEMENTATION"
+   ],
+   "main": false
+  },
+  "SYM_KNEE_INJURY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_LDL_HIGH_LEVEL": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_LEUKOCYTOSIS": {
+   "exams": [
+    "EXM_CBC_TESTING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_LEUKOPENIA": {
+   "exams": [
+    "EXM_CBC_TESTING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_LIMITED_ARM_MOTION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_LIMITED_LEG_MOTION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_LIPIDURIA": {
+   "exams": [
+    "EXM_URINE_SAMPLE_ANALYSIS_TESTING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_LFT_HIGH_LEVEL": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_LONG_REACT_TIME": {
+   "exams": [
+    "EXM_SPEECH_LISTENING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_LOSS_OF_APETITE": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_STOMACHICS"
+   ],
+   "main": false
+  },
+  "SYM_LOSS_OF_BLADDER_CONTROL": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EXERCISE"
+   ],
+   "main": false
+  },
+  "SYM_LOSS_OF_VISION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_OPHTHALMOSCOPY"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_LUNG_FINDINGS": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_MALAISE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": false
+  },
+  "SYM_MALNUTRITION": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_MANDIBULAR_INJURY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_MOUTH_OPENING_DIFFICULTIES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_MULTIPLE_ARTERIES_DAMAGE": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_MUSCLES_AND_JOINTS_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": false
+  },
+  "SYM_MUSCLES_AND_SKIN_DAMAGED": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_MUSCLE_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_MUSCLE_WEAKNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_NAIL_DISCOLORATION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_FOOT_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_NASAL_CONGESTION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NASAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_NASAL_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_NASAL_DEFORMITY": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_CLOSED_REDUCTION"
+   ],
+   "main": false
+  },
+  "SYM_NAUSEA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STOMACHICS"
+   ],
+   "main": false
+  },
+  "SYM_NECK_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_NOSEBLEEDS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_COLD_TILING"
+   ],
+   "main": false
+  },
+  "SYM_NUMBNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_NIGHT_SWEATS": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_OCULAR_HYPERTENSION": {
+   "exams": [
+    "EXM_TONOMETRY"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_OESOPHAGUS_ABNORMALITIES": {
+   "exams": [
+    "EXM_BARRIUM_SWALLOV_X_RAY"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_OLIGURIA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_OPEN_WOUND": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EMERGENCY_CARE"
+   ],
+   "main": false
+  },
+  "SYM_OSTEOPOROSIS": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_BONE_STRENGTH_PILLS"
+   ],
+   "main": false
+  },
+  "SYM_OTALGIA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_OTORHINOLARYNGOLOGICAL_FINDINGS": {
+   "exams": [
+    "EXM_LARYNGOSCOPY"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": false
+  },
+  "SYM_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_PAIN_IN_THE_EARS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_PAINFUL_CERVICAL_LYMPH_NODES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NECK_PALPATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_PAINFUL_URINATION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHYDRATION"
+   ],
+   "main": false
+  },
+  "SYM_PAINFUL_VESICULAR_RASH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": false
+  },
+  "SYM_PALE_SKIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_B-COMPLEX_SUPPLEMENT"
+   ],
+   "main": false
+  },
+  "SYM_PALPITATIONS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_HEART_MONITORING",
+    "EXM_ECG"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_INFUSION"
+   ],
+   "main": false
+  },
+  "SYM_PERSISTENT_URGE_TO_URINATE": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_PETECHIAE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_PHOTOPHOBIA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NEUROLOGICAL_TESTING"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_PNEUMATOCELE": {
+   "exams": [
+    "EXM_USG",
+    "EXM_FAST"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_POLYURIA": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_POOR_BALANCE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_PORTAL_HYPERTENSION": {
+   "exams": [
+    "EXM_USG",
+    "EXM_FAST"
+   ],
+   "treatments": [
+    "TRT_BETA_BLOCKERS"
+   ],
+   "main": false
+  },
+  "SYM_PROLONGED_BLEEDING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIHEMORRHAGICS"
+   ],
+   "main": false
+  },
+  "SYM_PROTEINURIA": {
+   "exams": [
+    "EXM_URINE_SAMPLE_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_ACE_INHIBITOR"
+   ],
+   "main": false
+  },
+  "SYM_PULMONARY_ARTERY_BLOCKAGE": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_THROMBOLYTICS"
+   ],
+   "main": false
+  },
+  "SYM_PURPURA": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": false
+  },
+  "SYM_RASH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_RASH_ON_ARM": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_RASH_ON_LEG": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_RASH_ON_NECK": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_RASH_ON_TORSO": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_RED_EYE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_RED_SWOLLEN_TONSILS": {
+   "exams": [
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_REDNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_REDNESS_OF_SWELLING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_REDNESS_OF_SKIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_RESPIRATORY_FAILURE": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ARTIFICIAL_VENTILATION"
+   ],
+   "main": false
+  },
+  "SYM_RINGING_IN_THE_EARS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_SAGGING_SHOULDER": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ARM_ORTHOSIS"
+   ],
+   "main": false
+  },
+  "SYM_SEPTIC_SHOCK": {
+   "exams": [
+    "EXM_CBC_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": false
+  },
+  "SYM_SEVERE_ARM_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_SEVERE_HEMORRHAGE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_PRESSURE_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_SEVERE_LEG_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_SEVERE_PAIN_IN_ANKLE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_SHORTNESS_OF_BREATH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_CHEST_LISTENING"
+   ],
+   "treatments": [
+    "TRT_BRONCHODILATORS"
+   ],
+   "main": false
+  },
+  "SYM_SHOULDER_INJURY": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_SKIN_AVULSION": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_WOUND_CLOSURE"
+   ],
+   "main": false
+  },
+  "SYM_SKULL_BASIS_FRACTURE": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_HEAD"
+   ],
+   "main": false
+  },
+  "SYM_SKULL_FRACTURE": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_HEAD"
+   ],
+   "main": false
+  },
+  "SYM_SLEEPING_DIFFICULTIES": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_SLEEPING_DRUGS"
+   ],
+   "main": false
+  },
+  "SYM_SLURRED_SPEECH": {
+   "exams": [
+    "EXM_SPEECH_LISTENING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_SNEEZING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_SORE_THROAT": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_SPASMS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_SPASMOLYTICS"
+   ],
+   "main": false
+  },
+  "SYM_SPUTUM_COUGH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_CHEST_LISTENING"
+   ],
+   "treatments": [
+    "TRT_MUCOLYTICS"
+   ],
+   "main": false
+  },
+  "SYM_STEATORRHEA": {
+   "exams": [
+    "EXM_STOOL_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_STIFFNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHABILITATION"
+   ],
+   "main": false
+  },
+  "SYM_STIFFNESS_IN_THE_HIP": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHABILITATION"
+   ],
+   "main": false
+  },
+  "SYM_STIFFNESS_IN_THE_KNEE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHABILITATION"
+   ],
+   "main": false
+  },
+  "SYM_STIFFNESS_OF_THE_BACK": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHABILITATION"
+   ],
+   "main": false
+  },
+  "SYM_STIFFNESS_OF_THE_JOINTS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHABILITATION"
+   ],
+   "main": false
+  },
+  "SYM_STIFFNESS_OF_THE_NECK": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_REHABILITATION"
+   ],
+   "main": false
+  },
+  "SYM_STOMACH_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_SPASMOLYTICS"
+   ],
+   "main": false
+  },
+  "SYM_STRONG-SMELLING_URINE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_URINE_SAMPLE_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_REHYDRATION"
+   ],
+   "main": false
+  },
+  "SYM_SUPPURATIVE_TONSILS": {
+   "exams": [
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_SWALLOV_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NECK_PALPATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_SWEATING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTICHOLINERGICS"
+   ],
+   "main": false
+  },
+  "SYM_SWELLING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_COLD_TILING"
+   ],
+   "main": false
+  },
+  "SYM_SWELLING_FOOT": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTI_INFLAMMATORY_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_SWELLING_JOINTS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTI_INFLAMMATORY_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_SWELLING_KNEE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTI_INFLAMMATORY_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_SWELLING_LIMBS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTI_INFLAMMATORY_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_SWOLLEN_EAR_LOBE": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_SWOLLEN_EAR_CANAL": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EAR_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_SWOLLEN_EYELIDS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_SWOLLEN_LYMPH_NODES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_NECK_PALPATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_SWOLLEN_THYROID_GLAND": {
+   "exams": [
+    "EXM_NECK_PALPATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_TACHYCARDIA": {
+   "exams": [
+    "EXM_HEART_MONITORING",
+    "EXM_ECG"
+   ],
+   "treatments": [
+    "TRT_ANTI_ARRHYTMICALS"
+   ],
+   "main": false
+  },
+  "SYM_TENDERNESS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_THICKENING_AND_DISTORTION_OF_THE_NAIL": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_FOOT_CREAM"
+   ],
+   "main": false
+  },
+  "SYM_THIRST": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_REHYDRATION"
+   ],
+   "main": false
+  },
+  "SYM_THUMB_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_TREMOR": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_BETA_BLOCKERS"
+   ],
+   "main": false
+  },
+  "SYM_TROUBLE_RISING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_ULNAR_CLAW": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EXERCISE"
+   ],
+   "main": false
+  },
+  "SYM_UNCONSCIOUSNESS": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_UNSTOPPABLE_BLEEDING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_PRESSURE_BANDAGE"
+   ],
+   "main": false
+  },
+  "SYM_VISUAL_FIELD_LIMITED": {
+   "exams": [
+    "EXM_PERIMETRY"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_VITAMIN_DEFICIENCY": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_VITAMIN_SUPPLEMENTATION"
+   ],
+   "main": false
+  },
+  "SYM_VOMITING": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_STOMACHICS"
+   ],
+   "main": false
+  },
+  "SYM_WADDLING_GAIT": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_WALKING_DIFFICULTIES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": false
+  },
+  "SYM_WARMTH": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": false
+  },
+  "SYM_WATERY_EYES": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": false
+  },
+  "SYM_WEAKNESS": {
+   "exams": [
+    "EXM_INTERVIEW"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": false
+  },
+  "SYM_WEIGHT_GAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_WEIGHT_LOSS": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": false
+  },
+  "SYM_WHEEZING": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_CHEST_LISTENING"
+   ],
+   "treatments": [],
+   "main": false
+  },
+  "SYM_WRIST_PAIN": {
+   "exams": [
+    "EXM_INTERVIEW",
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": false
+  },
+  "SYM_PLEURAL_EFFUSION": {
+   "exams": [
+    "EXM_X_RAY_TORSO",
+    "EXM_MRI",
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_THORACENTESIS"
+   ],
+   "main": false
+  },
+  "SYM_CARDIAC_TAMPONADE": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_PERICARDIOCENTESIS"
+   ],
+   "main": false
+  },
+  "SYM_BLEEDING_FROM_THE_WOUND": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIHEMORRHAGICS"
+   ],
+   "main": false
+  },
+  "SYM_WOUND_INFECTION": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTISEPTICS"
+   ],
+   "main": false
+  },
+  "SYM_BRAIN_SWELLING": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_UNSTABLE_BLOOD_PRESSURE": {
+   "exams": [
+    "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_INFUSION"
+   ],
+   "main": false
+  },
+  "SYM_SEIZURES": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTI_SEIZURES_MEDICINE"
+   ],
+   "main": false
+  },
+  "SYM_ABSCESS": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_INCISION_AND_DRAINAGE"
+   ],
+   "main": false
+  },
+  "SYM_ALVEOLAR_COLLAPSE": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": false
+  },
+  "SYM_SEPSIS": {
+   "exams": [
+    "EXM_CC_BLOOD_ANALYSIS",
+    "EXM_URGENT_BLOOD_ANALYSIS"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": false
+  },
+  "SYM_ACL_INJURY": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_RICE"
+   ],
+   "main": true
+  },
+  "SYM_AIRWAYS_INFECTED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_ALLERGEN_DETECTED": {
+   "exams": [
+    "EXM_SKIN_INJECTION_TEST"
+   ],
+   "treatments": [
+    "TRT_ANTIHISTAMINES"
+   ],
+   "main": true
+  },
+  "SYM_ALLERGIC_CONJUNCTIVITIS": {
+   "exams": [
+    "EXM_SKIN_INJECTION_TEST"
+   ],
+   "treatments": [
+    "TRT_ANTIHISTAMINES"
+   ],
+   "main": true
+  },
+  "SYM_ALLERGY_DISCOVERED": {
+   "exams": [
+    "EXM_SKIN_INJECTION_TEST"
+   ],
+   "treatments": [
+    "TRT_ANTIHISTAMINES"
+   ],
+   "main": true
+  },
+  "SYM_ARTERIAL_STENOSIS": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_NITRATES"
+   ],
+   "main": true
+  },
+  "SYM_ANKLE_CONTUSION": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_ANKLE_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_LEG_CAST"
+   ],
+   "main": true
+  },
+  "SYM_ANKLE_SPRAIN": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_AORTIC_ANEURYSM": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_BETA_BLOCKERS"
+   ],
+   "main": true
+  },
+  "SYM_ARM_PENETRATION": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_WOUND_CLOSURE"
+   ],
+   "main": true
+  },
+  "SYM_ASPERGILLOMA_DISCOVERED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_ANTIMYCOTICS",
+    "TRT_PULMONARY_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_ATOPIC_ECZEMA_FINDINGS": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_B._ANTHRACIS_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_B._HENSELAE_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_B._PERTUSSIS_DETECTED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_BABESIOSIS_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_BACTERIAL_BLEPHARITIS": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTIC_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_BACTERIAL_CONJUNCTIVITIS": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTIC_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_BEEF_TAPEWORM_PRESENT": {
+   "exams": [
+    "EXM_STOOL_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTITAPEWORM_PILLS"
+   ],
+   "main": true
+  },
+  "SYM_BELLYBUTTON_PAIN": {
+   "exams": [
+    "EXM_ABDOMINAL_PALPATION"
+   ],
+   "treatments": [
+    "TRT_LAPAROSCOPIC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_BLADDER_INFECTION": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_BLADDER_LINING_DEFECTED": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_BLADDER_STONES_DETECTED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_SHOCK_WAVE_LITHOTRIPSY"
+   ],
+   "main": true
+  },
+  "SYM_BLUNT_KIDNEY_CONTUSION": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_NUTRITION"
+   ],
+   "main": true
+  },
+  "SYM_BLUNT_PANCREAS_CONTUSION": {
+   "exams": [
+    "EXM_USG",
+    "EXM_FAST"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_NUTRITION"
+   ],
+   "main": true
+  },
+  "SYM_BLUNT_PANCREAS_LACERATION": {
+   "exams": [
+    "EXM_USG",
+    "EXM_FAST"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_BLUNT_PULMONARY_CONTUSION": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_BLUNT_SPLEEN_CONTUSION": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_BLOOD_TRANSFUSION"
+   ],
+   "main": true
+  },
+  "SYM_BLUNT_SPLEEN_RUPTURE": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_BONE_INFECTED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_OSTEOMYELITIS_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_BRAIN_ARTERIES_BLOCKED": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO",
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_TPA"
+   ],
+   "main": true
+  },
+  "SYM_BRAIN_HEMATOMAS": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_CRANIOTOMY"
+   ],
+   "main": true
+  },
+  "SYM_BRAIN_INFLAMMATION": {
+   "exams": [
+    "EXM_SPINAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIVIROTICS"
+   ],
+   "main": true
+  },
+  "SYM_BRONCHIAL_HYPERREACTIVITY": {
+   "exams": [
+    "EXM_SPIROMETRY"
+   ],
+   "treatments": [
+    "TRT_BRONCHODILATORS"
+   ],
+   "main": true
+  },
+  "SYM_BRONCHIAL_INFECTION": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_CALF_CONTUSION": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_CARBOXYHEMOGLOBIN_HIGH_LEVEL": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_CAROTID_ARTERIES_BLOCKED": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_THROMBOLYTICS"
+   ],
+   "main": true
+  },
+  "SYM_CELIAC_ANTIBODIES_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": true
+  },
+  "SYM_CEREBRAL_CONTUSION_FINDINGS": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_CHR._FATIGUE_SYNDROME": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_DOCTOR'S_RECOMMENDATIONS"
+   ],
+   "main": true
+  },
+  "SYM_CLAVICLE_FRACTURE": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_ARM_ORTHOSIS"
+   ],
+   "main": true
+  },
+  "SYM_CLAVICLE_SHAFT_FRACTURE": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_ARM"
+   ],
+   "main": true
+  },
+  "SYM_CLOSED_ANGLE": {
+   "exams": [
+    "EXM_GONIOSCOPY"
+   ],
+   "treatments": [
+    "TRT_EYE_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_CLOTTING_FACTOR_LOW": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DESMOPRESSIN"
+   ],
+   "main": true
+  },
+  "SYM_CLUSTER_HEADACHE_FINDINGS": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_CONCUSSION": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": true
+  },
+  "SYM_CONSTANT_BRONCHIAL_INFECTION": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_CROHN_DISEASE_DISCOVERED": {
+   "exams": [
+    "EXM_CT_ENTEROGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_CYSTIC_DUCT_OBSTRUCTED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_LAPAROSCOPIC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_DEGENERATIVE_FINDINGS": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_EXERCISE"
+   ],
+   "main": true
+  },
+  "SYM_DEMYELINIZATION_FINDINGS": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_IMMUNOGLOBULIN"
+   ],
+   "main": true
+  },
+  "SYM_DEPICTION_OF_FEMUR_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_LEG"
+   ],
+   "main": true
+  },
+  "SYM_DEPICTION_OF_HUMERUS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_ARM"
+   ],
+   "main": true
+  },
+  "SYM_DEPICTION_OF_TIBIA_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_LEG"
+   ],
+   "main": true
+  },
+  "SYM_DEPICTION_OF_ULNAR_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_ARM"
+   ],
+   "main": true
+  },
+  "SYM_DIFFUSE_AXONAL_INJURY": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_DIURETICS"
+   ],
+   "main": true
+  },
+  "SYM_DILATED_VENTRICLE": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_DUODENITIS_DISCOVERED": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_PROTON_PUMP_INHIBITORS"
+   ],
+   "main": true
+  },
+  "SYM_E._HISTOLYTICA_DISCOVERED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_EAR_CANAL_INFECTED": {
+   "exams": [
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_EBV_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_ELBOW_MUSCLES_DAMAGED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_PROLIFERATION_THERAPY"
+   ],
+   "main": true
+  },
+  "SYM_ELBOW_TENDONS_DAMAGED": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_COLD_TILING"
+   ],
+   "main": true
+  },
+  "SYM_EMPHYSEMA_DISCOVERED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_ENDOCARDITIS_DETECTED": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_F._TULARENSIS_DETECTED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_FEET_PENETRATION": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_WOUND_CLOSURE"
+   ],
+   "main": true
+  },
+  "SYM_FEMUR_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_LEG_CAST"
+   ],
+   "main": true
+  },
+  "SYM_FEMUR_FRAGMENTS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_LEG"
+   ],
+   "main": true
+  },
+  "SYM_FIBROTIC_LIVER_TISSUE": {
+   "exams": [
+    "EXM_TRANSIENT_ELASTOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_FIBULA_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_LEG_CAST"
+   ],
+   "main": true
+  },
+  "SYM_FINGER_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_ARM_CAST"
+   ],
+   "main": true
+  },
+  "SYM_FLAIL_CHEST": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_FLUID_IN_MIDDLE_EAR": {
+   "exams": [
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_EAR_DROPS"
+   ],
+   "main": true
+  },
+  "SYM_FOREARM_CONTUSION": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_FORMATE_TOXIC_LEVEL": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_ETHANOL_DOSES"
+   ],
+   "main": true
+  },
+  "SYM_FRACTURE_OF_MANDIBLE": {
+   "exams": [
+    "EXM_X_RAY_HEAD"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_HEAD_OT"
+   ],
+   "main": true
+  },
+  "SYM_FRACTURE_OF_NOSE": {
+   "exams": [
+    "EXM_X_RAY_HEAD"
+   ],
+   "treatments": [
+    "TRT_CLOSED_REDUCTION"
+   ],
+   "main": true
+  },
+  "SYM_FUNGAL_INFECTION": {
+   "exams": [
+    "EXM_FUNGAL_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIFUNGAL_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_GALLSTONES_DISCOVERED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_LAPAROSCOPIC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_GASTRIC_ULCERS_DISCOVERED": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_PROTON_PUMP_INHIBITORS"
+   ],
+   "main": true
+  },
+  "SYM_GASTRITIS_DISCOVERED": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": true
+  },
+  "SYM_GIANT_CELLS": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_GIARDIA_LAMBLIA_DISCOVERED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_GRANULOMAS_EYES": {
+   "exams": [
+    "EXM_OPHTHALMOSCOPY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_GRANULOMAS_HEART": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_GRANULOMAS_LUNGS": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_GUILLAIN-BARRE_FINDINGS": {
+   "exams": [
+    "EXM_SPINAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_IMMUNOGLOBULIN"
+   ],
+   "main": true
+  },
+  "SYM_H._PYLORI_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_TRIPLE_THERAPY_TREATMENT"
+   ],
+   "main": true
+  },
+  "SYM_HAND_BURSAE_INFLAMMED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROID_INJECTIONS"
+   ],
+   "main": true
+  },
+  "SYM_HAND_PENETRATION": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_WOUND_CLOSURE"
+   ],
+   "main": true
+  },
+  "SYM_HAPTOGLOBIN_HIGH": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_BLOOD_TRANSFUSION"
+   ],
+   "main": true
+  },
+  "SYM_HEART_ATTACK": {
+   "exams": [
+    "EXM_HEART_MONITORING",
+    "EXM_ECG"
+   ],
+   "treatments": [
+    "TRT_NITRATES"
+   ],
+   "main": true
+  },
+  "SYM_HEART_FAILING": {
+   "exams": [
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_ACE_INHIBITOR"
+   ],
+   "main": true
+  },
+  "SYM_HEPATITIS_A_POSITIVE": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": true
+  },
+  "SYM_HEPATITIS_B_POSITIVE": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTERFERON_ALPHA-2B"
+   ],
+   "main": true
+  },
+  "SYM_HIGH_CHLORIDE_LEVEL": {
+   "exams": [
+    "EXM_SWEAT_CHLORIDE_TEST"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_HIGH_SUGAR_LEVEL": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_INSULIN_THERAPY"
+   ],
+   "main": true
+  },
+  "SYM_HIP_JOINTS_DAMAGED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_HIP_REPLACEMENT_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_HUMERUS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_ARM_CAST"
+   ],
+   "main": true
+  },
+  "SYM_HUMERUS_FRAGMENTS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_ARM"
+   ],
+   "main": true
+  },
+  "SYM_HYPERTENSIVE_FINDINGS": {
+   "exams": [
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": true
+  },
+  "SYM_HISTOPLASMA_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIMYCOTICS"
+   ],
+   "main": true
+  },
+  "SYM_CHLORINE_DETECTED": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_IBS-D_CONFIRMED": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": true
+  },
+  "SYM_INFLAMMED_BILDUCT": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_INFLAMMED_MYOCARDIUM": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_INFLAMMED_THYROID": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_INFLUENZA_A_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIVIROTICS"
+   ],
+   "main": true
+  },
+  "SYM_INSOMNIA_REVEALED": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_SLEEPING_DRUGS"
+   ],
+   "main": true
+  },
+  "SYM_INSTEP_CONTUSION": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_INTESTINAL_FISTULA": {
+   "exams": [
+    "EXM_BARRIUM_SWALLOV_X_RAY"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_INTRACRANIAL_HEMATOMA": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_CRANIOTOMY"
+   ],
+   "main": true
+  },
+  "SYM_KIDNEY_INTERSTITIUM_ABSCESS": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_KIDNEY_PROGRESSIVE_DAMAGE": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_DIALYSIS"
+   ],
+   "main": true
+  },
+  "SYM_KIDNEY_STONES_DISCOVERED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_SHOCK_WAVE_LITHOTRIPSY"
+   ],
+   "main": true
+  },
+  "SYM_KIDNEY_TISSUE_DAMAGED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_DIALYSIS"
+   ],
+   "main": true
+  },
+  "SYM_KIDNEY_TISSUE_INFLAMMED": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_KNEE_BURSAE_INFLAMMED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROID_INJECTIONS"
+   ],
+   "main": true
+  },
+  "SYM_KNEE_JOINT_DAMAGED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROID_INJECTIONS"
+   ],
+   "main": true
+  },
+  "SYM_KNEE_SPRAIN": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_LACTOSE_INTOLERANCE_DETECTED": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_DIET_MODIFICATION"
+   ],
+   "main": true
+  },
+  "SYM_LARYNX_INFECTED": {
+   "exams": [
+    "EXM_LARYNGOSCOPY"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_LEAD_LEVELS_HIGH": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_CHELATION_THERAPY"
+   ],
+   "main": true
+  },
+  "SYM_LEG_PENETRATION": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_WOUND_CLOSURE"
+   ],
+   "main": true
+  },
+  "SYM_LEGIONELLA_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_LIVER_CONTUSION": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_LIVER_LACERATION": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_LOW_HEMATOCRIT": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_IRON_SUPPLEMENT"
+   ],
+   "main": true
+  },
+  "SYM_LUNG_EMBOLISM": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CLOT_PREVENTING_DRUGS"
+   ],
+   "main": true
+  },
+  "SYM_LUNG_TISSUE_FINDINGS": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_LUPUS_FINDINGS": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_LYME_DISEASE_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_M._TUBERCULOSIS_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_MAC_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_MASTOID_CELLS_INFECTED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_MEDIAN_NERVE_COMPRESSION": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_ENDOSCOPIC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_METATARSAL_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_LEG_CAST"
+   ],
+   "main": true
+  },
+  "SYM_MIGRAINE_DETECTED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_ANALGESICS"
+   ],
+   "main": true
+  },
+  "SYM_MITRAL_STENOSIS": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_MITRAL_VALVE_PROLAPSED": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CLOT_PREVENTING_DRUGS"
+   ],
+   "main": true
+  },
+  "SYM_MUSCLES_INFLAMMED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_MYOCARDIAL_CONTUSION": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_MYOCARDIAL_SCARRING": {
+   "exams": [
+    "EXM_CC_ECHO",
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_NARROWED_ARTERIES": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_NASAL_OBSTRUCTION": {
+   "exams": [
+    "EXM_NASAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_SALINE_NASAL_SPRAY"
+   ],
+   "main": true
+  },
+  "SYM_NASAL_VIRAL_INFECTION": {
+   "exams": [
+    "EXM_NASAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": true
+  },
+  "SYM_NECK_BONE_SPURS": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_NEUROMYELITIS_DISCOVERED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_NO_PULSE_PRESENT": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_DEFIBRILLATION"
+   ],
+   "main": true
+  },
+  "SYM_OBSTRUCTED_AIRWAYS": {
+   "exams": [
+    "EXM_SPIROMETRY"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_OLECRANON_BURSAE_INFLAMMED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROID_INJECTIONS"
+   ],
+   "main": true
+  },
+  "SYM_OPEN_HEAD_WOUND": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_CRANIOTOMY"
+   ],
+   "main": true
+  },
+  "SYM_OPTIC_NERVE_ATROPHY": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": true
+  },
+  "SYM_OTOSCLEROSIS_DISCOVERED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_STAPEDECTOMY",
+    "TRT_MIEP"
+   ],
+   "main": true
+  },
+  "SYM_OUT-OF-PLACE_ANKLE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_CLOSED_REDUCTION"
+   ],
+   "main": true
+  },
+  "SYM_OUT-OF-PLACE_KNEE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_JOINT_SURGERY_LEG"
+   ],
+   "main": true
+  },
+  "SYM_OUT-OF-PLACE_SHOULDER": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_JOINT_SURGERY_ARM"
+   ],
+   "main": true
+  },
+  "SYM_OUTER_EAR_INFECTED": {
+   "exams": [
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_P._AERUGINOSA": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTIC_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_P._MENINGITIS": {
+   "exams": [
+    "EXM_SPINAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_PANCREATIC_ELASTASE_LOW_LEVEL": {
+   "exams": [
+    "EXM_FECAL_ELASTASE_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_PERT"
+   ],
+   "main": true
+  },
+  "SYM_PANCREATIC_TISSUE_INFLAMMED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_PAPULAS_AND_VESICLES": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIVIROTICS"
+   ],
+   "main": true
+  },
+  "SYM_PAROTID_INFECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_PENETRATING_KIDNEY_LACERATION": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_PENETRATING_PANCREAS_LACERATION": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_PENETRATING_PULMONARY_LACERATION": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_PULMONARY_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_PENETRATING_SPLEEN_RUPTURE": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_PERITONEAL_FLUID_INFECTED": {
+   "exams": [
+    "EXM_PERITONEAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_ABDOMINAL_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_PNEUMONIC_LUNGS": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_POLYMYOSITIS_FINDINGS": {
+   "exams": [
+    "EXM_EMG"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_PORK_TAPEWORM_PRESENT": {
+   "exams": [
+    "EXM_STOOL_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTITAPEWORM_PILLS"
+   ],
+   "main": true
+  },
+  "SYM_PORTAL_VEIN_BLOCKED": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_THROMBOLYTICS"
+   ],
+   "main": true
+  },
+  "SYM_PSEUDOFRACTURES": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_CHOLECALCIFEROL_SUPPLEMENT"
+   ],
+   "main": true
+  },
+  "SYM_PULMONARY_DAMAGE": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_THORACENTESIS"
+   ],
+   "main": true
+  },
+  "SYM_PULMONARY_HYPERTENSION_DETECTED": {
+   "exams": [
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_VASODILATORS"
+   ],
+   "main": true
+  },
+  "SYM_R._TYPHI_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_RABIES_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_RABIES_IMMUNE_GLOBULIN"
+   ],
+   "main": true
+  },
+  "SYM_RADIUS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_ARM_CAST"
+   ],
+   "main": true
+  },
+  "SYM_RAYNAUD'S_FINDINGS": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_VASODILATORS"
+   ],
+   "main": true
+  },
+  "SYM_RENAL_HYPERTENSION": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_RENAL_VASCULAR_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_RETINA_SCARRING": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_RETINOPATHY_DISCOVERED": {
+   "exams": [
+    "EXM_OPHTHALMOSCOPY"
+   ],
+   "treatments": [
+    "TRT_ACE_INHIBITOR"
+   ],
+   "main": true
+  },
+  "SYM_RIBS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_COMPRESSION_WRAPS"
+   ],
+   "main": true
+  },
+  "SYM_RH._FEVER": {
+   "exams": [
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_RHEUMATOID_FACTOR": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_RSV_AND_ADVS_PRESENT": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_REST"
+   ],
+   "main": true
+  },
+  "SYM_S-IBM_FINDINGS": {
+   "exams": [
+    "EXM_EMG"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_S._MENINGITIS": {
+   "exams": [
+    "EXM_SPINAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_S._PYOGENES_PRESENT": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_SALMONELLA_TYPHI_DETECTED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_SALMONELLOSIS_CONFIRMED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_SCLERA_CHANGES": {
+   "exams": [
+    "EXM_GONIOSCOPY"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_SCLEROTIC_LIVER_TISSUE": {
+   "exams": [
+    "EXM_TRANSIENT_ELASTOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_LIVER_CONTROL_MEDICATION"
+   ],
+   "main": true
+  },
+  "SYM_SCOLIOTIC_FINDINGS": {
+   "exams": [
+    "EXM_X_RAY_BACK"
+   ],
+   "treatments": [
+    "TRT_EXERCISE"
+   ],
+   "main": true
+  },
+  "SYM_SCRATCHED_CORNEA": {
+   "exams": [
+    "EXM_GONIOSCOPY"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": true
+  },
+  "SYM_SHIFTED_VERTEBRA": {
+   "exams": [
+    "EXM_X_RAY_BACK"
+   ],
+   "treatments": [
+    "TRT_BOSTON_BRACE"
+   ],
+   "main": true
+  },
+  "SYM_SHOULDER_SPRAIN": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_SPATULA_TEST_POSITIVE": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_IMMUNOGLOBULIN"
+   ],
+   "main": true
+  },
+  "SYM_STOOL_CONTAINING_BACTERIAS": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_STREP_SKIN_INFECTION": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_STREPTOBACILLUS_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_STRESS_VERTEBRAL_FRACTURE": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_BOSTON_BRACE"
+   ],
+   "main": true
+  },
+  "SYM_SUPERFICIAL_THROMBOSIS": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_THROMBOLYTICS"
+   ],
+   "main": true
+  },
+  "SYM_SWOLLEN_PERICARDIUM": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_T._PEDIS_DETECTED": {
+   "exams": [
+    "EXM_FUNGAL_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIFUNGAL_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_TBE_DETECTED": {
+   "exams": [
+    "EXM_SPINAL_FLUID_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_TIBIA_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_LEG_CAST"
+   ],
+   "main": true
+  },
+  "SYM_TIBIA_SPIRAL_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_LOWER_LIMB"
+   ],
+   "treatments": [
+    "TRT_LEG_CAST"
+   ],
+   "main": true
+  },
+  "SYM_THALASSEMIA_DISCOVERED": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_BLOOD_TRANSFUSION"
+   ],
+   "main": true
+  },
+  "SYM_THORAX_CONTUSION": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_TOXOPLASMOSIS_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIPARASITIC_DRUGS"
+   ],
+   "main": true
+  },
+  "SYM_TRAUMATIC_AORTIC_RUPTURE": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_TRAUMATIC_CARDIAC_ARREST": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_TRICUSPID_REGURGITATION": {
+   "exams": [
+    "EXM_ECHO"
+   ],
+   "treatments": [
+    "TRT_CARDIAC_SURGERY"
+   ],
+   "main": true
+  },
+  "SYM_THROMBOCYTOPENIA_DETECTED": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_PLATELET_TRANSFUSION"
+   ],
+   "main": true
+  },
+  "SYM_TRYPANOSOMA_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIPARASITIC_DRUGS"
+   ],
+   "main": true
+  },
+  "SYM_TSH_LEVEL_HIGH": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_SYNTHETIC_THYROID_HORMONES"
+   ],
+   "main": true
+  },
+  "SYM_TSH_LEVEL_LOW": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTITHYROID_MEDICATION"
+   ],
+   "main": true
+  },
+  "SYM_TUBULUS_INFLAMMED": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_TYMPANIC_MEMBRANE_INFLAMMED": {
+   "exams": [
+    "EXM_EAR_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_ULCERS_IN_COLON_DISCOVERED": {
+   "exams": [
+    "EXM_CT_ENTEROGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_ULNA_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_ARM_CAST"
+   ],
+   "main": true
+  },
+  "SYM_ULNA_FRAGMENTS_FRACTURE": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_FRACTURE_SURGERY_ARM"
+   ],
+   "main": true
+  },
+  "SYM_ULNAR_NERVE_COMPRESSION": {
+   "exams": [
+    "EXM_EMG"
+   ],
+   "treatments": [
+    "TRT_ELBOW_PAD"
+   ],
+   "main": true
+  },
+  "SYM_URETHRAL_STONES_DETECTED": {
+   "exams": [
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_SHOCK_WAVE_LITHOTRIPSY"
+   ],
+   "main": true
+  },
+  "SYM_VARICES_IN_OESOPHAGUS": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_BAND_LIGATION"
+   ],
+   "main": true
+  },
+  "SYM_VEIN_OCCLUSION": {
+   "exams": [
+    "EXM_ANGIOGRAPHY"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_VIBRIO_CHOLERAE_DETECTED": {
+   "exams": [
+    "EXM_BACTERIA_CULTIVATION_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_VIRAL_INFECTION_OF_OESOPHAGUS": {
+   "exams": [
+    "EXM_GASTROSCOPY"
+   ],
+   "treatments": [
+    "TRT_ANTIVIROTICS"
+   ],
+   "main": true
+  },
+  "SYM_WHITE_PATCHES_ON_TONSILS": {
+   "exams": [
+    "EXM_ORAL_CAVITY_INSPECTION"
+   ],
+   "treatments": [
+    "TRT_NSAIDS"
+   ],
+   "main": true
+  },
+  "SYM_WIDESPREAD_PAINFUL_RASH": {
+   "exams": [
+    "EXM_PHYSICAL_AND_VISUAL_EXAMINATION"
+   ],
+   "treatments": [
+    "TRT_ANTIVIROTICS"
+   ],
+   "main": true
+  },
+  "SYM_WRIST_CONTUSION": {
+   "exams": [
+    "EXM_X_RAY_UPPER_LIMB"
+   ],
+   "treatments": [
+    "TRT_NUMBING_OINTMENT"
+   ],
+   "main": true
+  },
+  "SYM_INFLUENZA_B_DETECTED": {
+   "exams": [
+    "EXM_SEROLOGY_TESTING_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIVIROTICS"
+   ],
+   "main": true
+  },
+  "SYM_E_COLI_TOXIN_DETECTED": {
+   "exams": [
+    "EXM_STOOL_ANALYSIS_TESTING"
+   ],
+   "treatments": [
+    "TRT_BLOOD_TRANSFUSION"
+   ],
+   "main": true
+  },
+  "SYM_C_JEJUNI_DETECTED": {
+   "exams": [
+    "EXM_ELISA_TESTING"
+   ],
+   "treatments": [
+    "TRT_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_MASTADENOVIRUS_B_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_EYE_DROPS"
+   ],
+   "main": true
+  },
+  "SYM_TIA_DETECTED": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_ACE_INHIBITOR"
+   ],
+   "main": true
+  },
+  "SYM_C_BOTULINUM_DETECTED": {
+   "exams": [
+    "EXM_ELISA_TESTING"
+   ],
+   "treatments": [
+    "TRT_BOTULINUM_ANTITOXIN"
+   ],
+   "main": true
+  },
+  "SYM_BACTERIAL_INFECTION_DETECTED": {
+   "exams": [
+    "EXM_PCR_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_ASBESTOSIS_DETECTED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_OXYGENOTHERAPY"
+   ],
+   "main": true
+  },
+  "SYM_HEAT_RASH": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": true
+  },
+  "SYM_CIGUATOXIN_DETECTED": {
+   "exams": [
+    "EXM_BLOOD_TEST_TESTING"
+   ],
+   "treatments": [
+    "TRT_MANNITOL_DOSES"
+   ],
+   "main": true
+  },
+  "SYM_HEMOTHORAX_DISCOVERED": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_THORACENTESIS"
+   ],
+   "main": true
+  },
+  "SYM_PUNCTURED_LUNGS": {
+   "exams": [
+    "EXM_FAST",
+    "EXM_USG"
+   ],
+   "treatments": [
+    "TRT_THORACENTESIS"
+   ],
+   "main": true
+  },
+  "SYM_PLEURAL_FLUID_INFECTED": {
+   "exams": [
+    "EXM_BIOPSY_TESTING"
+   ],
+   "treatments": [
+    "TRT_INTRAVENOUS_ANTIBIOTICS"
+   ],
+   "main": true
+  },
+  "SYM_CHYLOTHORAX_DETECTED": {
+   "exams": [
+    "EXM_X_RAY_TORSO"
+   ],
+   "treatments": [
+    "TRT_THORACENTESIS"
+   ],
+   "main": true
+  },
+  "SYM_PLEURAL_TRANSUDATE": {
+   "exams": [
+    "EXM_MRI"
+   ],
+   "treatments": [
+    "TRT_THORACENTESIS"
+   ],
+   "main": true
+  },
+  "SYM_CHOLESTEATOMA_DISCOVERED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_MIEP"
+   ],
+   "main": true
+  },
+  "SYM_NASAL_POLYPS_DETECTED": {
+   "exams": [
+    "EXM_CT"
+   ],
+   "treatments": [
+    "TRT_MIEP"
+   ],
+   "main": true
+  },
+  "SYM_CROUP_PRESENT": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_CORTICOSTEROIDS"
+   ],
+   "main": true
+  },
+  "SYM_MENIERES_DISEASE_PRESENT": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_DIURETICS"
+   ],
+   "main": true
+  },
+  "SYM_THROMBOCYTHEMIA": {
+   "exams": [
+    "EXM_CBC_TESTING"
+   ],
+   "treatments": [
+    "TRT_HYDROXYUREA"
+   ],
+   "main": true
+  },
+  "SYM_POISON_IVY_RASH": {
+   "exams": [
+    "EXM_EVALUATION"
+   ],
+   "treatments": [
+    "TRT_STEROID_TOPICAL_CREAM"
+   ],
+   "main": true
+  }
+ },
+ "examinations": [
+  "EXM_ABDOMINAL_PALPATION",
+  "EXM_ANGIOGRAPHY",
+  "EXM_AUDIOMETRY",
+  "EXM_BACTERIA_CULTIVATION_SAMPLING",
+  "EXM_BACTERIA_CULTIVATION_TESTING",
+  "EXM_BARRIUM_SWALLOV_X_RAY",
+  "EXM_BASIC_VISUAL_TEST",
+  "EXM_BIOPSY_SAMPLING",
+  "EXM_BIOPSY_TESTING",
+  "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT",
+  "EXM_BLOOD_TEST_SAMPLING",
+  "EXM_BLOOD_TEST_TESTING",
+  "EXM_CBC_SAMPLING",
+  "EXM_CBC_TESTING",
+  "EXM_CC_BLOOD_ANALYSIS",
+  "EXM_CC_ECHO",
+  "EXM_HEART_MONITORING",
+  "EXM_CRP",
+  "EXM_CT",
+  "EXM_CT_ENTEROGRAPHY",
+  "EXM_EAR_EXAMINATION",
+  "EXM_ECG",
+  "EXM_EEG",
+  "EXM_ECHO",
+  "EXM_EMG",
+  "EXM_EVALUATION",
+  "EXM_FAST",
+  "EXM_FECAL_ELASTASE_TEST_SAMPLING",
+  "EXM_FECAL_ELASTASE_TEST_TESTING",
+  "EXM_FUNGAL_CULTIVATION_SAMPLING",
+  "EXM_FUNGAL_CULTIVATION_TESTING",
+  "EXM_GASTROSCOPY",
+  "EXM_GONIOSCOPY",
+  "EXM_CHEST_LISTENING",
+  "EXM_LARYNGOSCOPY",
+  "EXM_MRI",
+  "EXM_NASAL_CAVITY_INSPECTION",
+  "EXM_NECK_PALPATION",
+  "EXM_NEUROLOGICAL_TESTING",
+  "EXM_OPHTHALMOSCOPY",
+  "EXM_ORAL_CAVITY_INSPECTION",
+  "EXM_PCR_SAMPLING",
+  "EXM_PCR_TESTING",
+  "EXM_PERIMETRY",
+  "EXM_PERITONEAL_FLUID_ANALYSIS_SAMPLING",
+  "EXM_PERITONEAL_FLUID_ANALYSIS_TESTING",
+  "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+  "EXM_INTERVIEW",
+  "EXM_SEROLOGY_TESTING_SAMPLING",
+  "EXM_SEROLOGY_TESTING_TESTING",
+  "EXM_SKIN_INJECTION_TEST",
+  "EXM_SPEECH_LISTENING",
+  "EXM_SPINAL_FLUID_ANALYSIS_SAMPLING",
+  "EXM_SPINAL_FLUID_ANALYSIS_TESTING",
+  "EXM_SPIROMETRY",
+  "EXM_STOOL_ANALYSIS_SAMPLING",
+  "EXM_STOOL_ANALYSIS_TESTING",
+  "EXM_SWEAT_CHLORIDE_TEST",
+  "EXM_TEMPERATURE_MEASUREMENT",
+  "EXM_THORAX_PERCUSSION",
+  "EXM_TONOMETRY",
+  "EXM_TRANSIENT_ELASTOGRAPHY",
+  "EXM_URGENT_BLOOD_ANALYSIS",
+  "EXM_URINE_SAMPLE_ANALYSIS_SAMPLING",
+  "EXM_URINE_SAMPLE_ANALYSIS_TESTING",
+  "EXM_USG",
+  "EXM_X_RAY_BACK",
+  "EXM_X_RAY_HEAD",
+  "EXM_X_RAY_LOWER_LIMB",
+  "EXM_X_RAY_TORSO",
+  "EXM_X_RAY_UPPER_LIMB",
+  "EXM_ANALYTIC_INTERVIEW",
+  "EXM_DIFFERENTIAL_DIAGNOSIS",
+  "EXM_RT_PCR_SAMPLING",
+  "EXM_RT_PCR_TESTING",
+  "EXM_ELISA_SAMPLING",
+  "EXM_ELISA_TESTING",
+  "EXM_PULSE_OXYMETRY",
+  "EXM_CONSULTATIVE_EXAMINATIONS",
+  "EXM_OBSERVATION",
+  "EXM_RECEPTION",
+  "EXM_RECEPTION_FAST"
+ ],
+ "treatments": [
+  "TRT_HOME_TREATMENT",
+  "TRT_A1AT_REPLACEMENT",
+  "TRT_ACE_INHIBITOR",
+  "TRT_ANALGESICS",
+  "TRT_ANTACIDS",
+  "TRT_ANTI_SEIZURES_MEDICINE",
+  "TRT_ANTI_ARRHYTMICALS",
+  "TRT_ANTIBIOTICS",
+  "TRT_ANTIBIOTIC_OINTMENT",
+  "TRT_ANTIDEPRESSIVES",
+  "TRT_ANTIDIARRHEALS",
+  "TRT_ANTIMYCOTICS",
+  "TRT_ANTIFUNGAL_OINTMENT",
+  "TRT_ANTIHEMORRHAGICS",
+  "TRT_ANTIHISTAMINES",
+  "TRT_ANTIHYPERTENSIVES",
+  "TRT_ANTICHOLINERGICS",
+  "TRT_ANTI_INFLAMMATORY_CREAM",
+  "TRT_ANTIPARASITIC_DRUGS",
+  "TRT_ANTIPSYCHOTICS",
+  "TRT_ANTIPYRETICS",
+  "TRT_ANTISEPTICS",
+  "TRT_ANTITAPEWORM_PILLS",
+  "TRT_ANTITHYROID_MEDICATION",
+  "TRT_ANTITUSICS",
+  "TRT_ANTIVIROTICS",
+  "TRT_ANXIOLYTICS",
+  "TRT_ARM_CAST",
+  "TRT_ARM_ORTHOSIS",
+  "TRT_ARTIFICIAL_VENTILATION",
+  "TRT_B-COMPLEX_SUPPLEMENT",
+  "TRT_BANDAGE",
+  "TRT_BETA_BLOCKERS",
+  "TRT_BLOOD_TRANSFUSION",
+  "TRT_BONE_STRENGTH_PILLS",
+  "TRT_BOSTON_BRACE",
+  "TRT_BRONCHODILATORS",
+  "TRT_CLOT_PREVENTING_DRUGS",
+  "TRT_CLOSED_REDUCTION",
+  "TRT_COLD_TILING",
+  "TRT_COMPRESSION_WRAPS",
+  "TRT_CORTICOSTEROIDS",
+  "TRT_CORTICOSTEROID_INJECTIONS",
+  "TRT_DEFIBRILLATION",
+  "TRT_DESMOPRESSIN",
+  "TRT_DIALYSIS",
+  "TRT_DIET_MODIFICATION",
+  "TRT_DIURETICS",
+  "TRT_DOCTOR'S_RECOMMENDATIONS",
+  "TRT_EAR_DROPS",
+  "TRT_ELBOW_PAD",
+  "TRT_EMERGENCY_CARE",
+  "TRT_ETHANOL_DOSES",
+  "TRT_EYE_DROPS",
+  "TRT_EXERCISE",
+  "TRT_FOOT_CREAM",
+  "TRT_CHELATION_THERAPY",
+  "TRT_CHOLECALCIFEROL_SUPPLEMENT",
+  "TRT_INCISION_AND_DRAINAGE",
+  "TRT_INDUCED_COMA",
+  "TRT_INTERFERON_ALPHA-2B",
+  "TRT_INSULIN_THERAPY",
+  "TRT_INTRAVENOUS_ANTIBIOTICS",
+  "TRT_INTRAVENOUS_ATROPINE",
+  "TRT_INTRAVENOUS_CALCIUM_GLUCONATE",
+  "TRT_INTRAVENOUS_CORTICOSTEROIDS",
+  "TRT_INTRAVENOUS_IMMUNOGLOBULIN",
+  "TRT_INTRAVENOUS_INFUSION",
+  "TRT_INTRAVENOUS_NUTRITION",
+  "TRT_IRON_SUPPLEMENT",
+  "TRT_LEG_CAST",
+  "TRT_LEG_ORTHOSIS",
+  "TRT_LIFE_SUPPORT",
+  "TRT_LIVER_CONTROL_MEDICATION",
+  "TRT_MUCOLYTICS",
+  "TRT_NASAL_DROPS",
+  "TRT_NITRATES",
+  "TRT_NSAIDS",
+  "TRT_NUMBING_OINTMENT",
+  "TRT_PERT",
+  "TRT_OXYGENOTHERAPY",
+  "TRT_PLASMAPHERESIS",
+  "TRT_PLATELET_TRANSFUSION",
+  "TRT_PRESSURE_BANDAGE",
+  "TRT_PROLIFERATION_THERAPY",
+  "TRT_PROTON_PUMP_INHIBITORS",
+  "TRT_PURGATIVES",
+  "TRT_RABIES_IMMUNE_GLOBULIN",
+  "TRT_RICE",
+  "TRT_REHABILITATION",
+  "TRT_REHYDRATION",
+  "TRT_REPLANTATION",
+  "TRT_REST",
+  "TRT_SALINE_NASAL_SPRAY",
+  "TRT_SHOCK_WAVE_LITHOTRIPSY",
+  "TRT_SLEEPING_DRUGS",
+  "TRT_SPASMOLYTICS",
+  "TRT_STEROID_TOPICAL_CREAM",
+  "TRT_STOMACHICS",
+  "TRT_SYNTHETIC_THYROID_HORMONES",
+  "TRT_TPA",
+  "TRT_TRANQUILIZERS",
+  "TRT_TRIPLE_THERAPY_TREATMENT",
+  "TRT_THROMBOLYTICS",
+  "TRT_VASODILATORS",
+  "TRT_VITAMIN_SUPPLEMENTATION",
+  "TRT_WOUND_CLOSURE",
+  "TRT_BLOOD_COMPONENT_THERAPY",
+  "TRT_FOREIGN_OBJECT_REMOVAL",
+  "TRT_THORACENTESIS",
+  "TRT_MIEP",
+  "TRT_MANNITOL_DOSES",
+  "TRT_HYDROXYUREA",
+  "TRT_BOTULINUM_ANTITOXIN",
+  "TRT_HOSPITALIZATION_OBSERVATION",
+  "TRT_HOSPITALIZATION_TRAUMA",
+  "TRT_HOSPITALIZATION_NORMAL",
+  "TRT_HOSPITALIZATION_HIGH_PRIORITY",
+  "TRT_HOSPITALIZATION_ICU",
+  "TRT_ABDOMINAL_SURGERY",
+  "TRT_BAND_LIGATION",
+  "TRT_CARDIAC_SURGERY",
+  "TRT_CRANIOTOMY",
+  "TRT_ENDOSCOPIC_CAUTERIZATION",
+  "TRT_ENDOSCOPIC_SURGERY",
+  "TRT_FRACTURE_SURGERY_HEAD",
+  "TRT_EYE_SURGERY",
+  "TRT_FRACTURE_SURGERY_HEAD_OT",
+  "TRT_FRACTURE_SURGERY_ARM",
+  "TRT_FRACTURE_SURGERY_LEG",
+  "TRT_HIP_REPLACEMENT_SURGERY",
+  "TRT_JOINT_SURGERY_ARM",
+  "TRT_JOINT_SURGERY_LEG",
+  "TRT_LAPAROSCOPIC_SURGERY",
+  "TRT_OSTEOMYELITIS_SURGERY",
+  "TRT_PERICARDIOCENTESIS",
+  "TRT_RENAL_VASCULAR_SURGERY",
+  "TRT_VP_SHUNTING",
+  "TRT_STAPEDECTOMY",
+  "TRT_PULMONARY_SURGERY"
+ ],
+ "dept_exams": {
+  "DPT_EMERGENCY": [
+   "EXM_ABDOMINAL_PALPATION",
+   "EXM_BACTERIA_CULTIVATION_SAMPLING",
+   "EXM_BLOOD_TEST_SAMPLING",
+   "EXM_CHEST_LISTENING",
+   "EXM_DIFFERENTIAL_DIAGNOSIS",
+   "EXM_EAR_EXAMINATION",
+   "EXM_EVALUATION",
+   "EXM_FUNGAL_CULTIVATION_SAMPLING",
+   "EXM_INTERVIEW",
+   "EXM_LARYNGOSCOPY",
+   "EXM_NASAL_CAVITY_INSPECTION",
+   "EXM_NECK_PALPATION",
+   "EXM_ORAL_CAVITY_INSPECTION",
+   "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+   "EXM_SEROLOGY_TESTING_SAMPLING",
+   "EXM_SKIN_INJECTION_TEST",
+   "EXM_SPEECH_LISTENING",
+   "EXM_STOOL_ANALYSIS_SAMPLING",
+   "EXM_TEMPERATURE_MEASUREMENT",
+   "EXM_THORAX_PERCUSSION",
+   "EXM_X_RAY_BACK",
+   "EXM_X_RAY_LOWER_LIMB",
+   "EXM_X_RAY_TORSO",
+   "EXM_X_RAY_UPPER_LIMB"
+  ],
+  "DPT_GENERAL_SURGERY_DEPARTMENT": [
+   "EXM_ABDOMINAL_PALPATION",
+   "EXM_AUDIOMETRY",
+   "EXM_BACTERIA_CULTIVATION_SAMPLING",
+   "EXM_BARRIUM_SWALLOV_X_RAY",
+   "EXM_BIOPSY_SAMPLING",
+   "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT",
+   "EXM_BLOOD_TEST_SAMPLING",
+   "EXM_CBC_SAMPLING",
+   "EXM_CC_BLOOD_ANALYSIS",
+   "EXM_CC_ECHO",
+   "EXM_CHEST_LISTENING",
+   "EXM_CRP",
+   "EXM_CT",
+   "EXM_CT_ENTEROGRAPHY",
+   "EXM_DIFFERENTIAL_DIAGNOSIS",
+   "EXM_ECG",
+   "EXM_ECHO",
+   "EXM_ELISA_SAMPLING",
+   "EXM_FAST",
+   "EXM_FECAL_ELASTASE_TEST_SAMPLING",
+   "EXM_GASTROSCOPY",
+   "EXM_HEART_MONITORING",
+   "EXM_INTERVIEW",
+   "EXM_MRI",
+   "EXM_NECK_PALPATION",
+   "EXM_NEUROLOGICAL_TESTING",
+   "EXM_OPHTHALMOSCOPY",
+   "EXM_ORAL_CAVITY_INSPECTION",
+   "EXM_PERITONEAL_FLUID_ANALYSIS_SAMPLING",
+   "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+   "EXM_SEROLOGY_TESTING_SAMPLING",
+   "EXM_SPEECH_LISTENING",
+   "EXM_STOOL_ANALYSIS_SAMPLING",
+   "EXM_TEMPERATURE_MEASUREMENT",
+   "EXM_THORAX_PERCUSSION",
+   "EXM_TRANSIENT_ELASTOGRAPHY",
+   "EXM_URINE_SAMPLE_ANALYSIS_SAMPLING",
+   "EXM_USG"
+  ],
+  "DPT_INTERNAL_MEDICINE_DEPARTMENT": [
+   "EXM_ABDOMINAL_PALPATION",
+   "EXM_AUDIOMETRY",
+   "EXM_BACTERIA_CULTIVATION_SAMPLING",
+   "EXM_BASIC_VISUAL_TEST",
+   "EXM_BIOPSY_SAMPLING",
+   "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT",
+   "EXM_BLOOD_TEST_SAMPLING",
+   "EXM_CBC_SAMPLING",
+   "EXM_CC_BLOOD_ANALYSIS",
+   "EXM_CC_ECHO",
+   "EXM_CHEST_LISTENING",
+   "EXM_CRP",
+   "EXM_CT",
+   "EXM_DIFFERENTIAL_DIAGNOSIS",
+   "EXM_EAR_EXAMINATION",
+   "EXM_ECG",
+   "EXM_ECHO",
+   "EXM_EEG",
+   "EXM_EVALUATION",
+   "EXM_FAST",
+   "EXM_GASTROSCOPY",
+   "EXM_HEART_MONITORING",
+   "EXM_INTERVIEW",
+   "EXM_MRI",
+   "EXM_NASAL_CAVITY_INSPECTION",
+   "EXM_NECK_PALPATION",
+   "EXM_NEUROLOGICAL_TESTING",
+   "EXM_OPHTHALMOSCOPY",
+   "EXM_ORAL_CAVITY_INSPECTION",
+   "EXM_PCR_SAMPLING",
+   "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+   "EXM_SEROLOGY_TESTING_SAMPLING",
+   "EXM_SPEECH_LISTENING",
+   "EXM_SPIROMETRY",
+   "EXM_STOOL_ANALYSIS_SAMPLING",
+   "EXM_SWEAT_CHLORIDE_TEST",
+   "EXM_TEMPERATURE_MEASUREMENT",
+   "EXM_THORAX_PERCUSSION",
+   "EXM_URINE_SAMPLE_ANALYSIS_SAMPLING",
+   "EXM_USG",
+   "EXM_X_RAY_TORSO"
+  ],
+  "DPT_CARDIOLOGY": [
+   "EXM_ABDOMINAL_PALPATION",
+   "EXM_ANGIOGRAPHY",
+   "EXM_BASIC_VISUAL_TEST",
+   "EXM_BIOPSY_SAMPLING",
+   "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT",
+   "EXM_BLOOD_TEST_SAMPLING",
+   "EXM_CC_ECHO",
+   "EXM_CHEST_LISTENING",
+   "EXM_CRP",
+   "EXM_CT",
+   "EXM_DIFFERENTIAL_DIAGNOSIS",
+   "EXM_ECG",
+   "EXM_ECHO",
+   "EXM_FAST",
+   "EXM_GASTROSCOPY",
+   "EXM_HEART_MONITORING",
+   "EXM_INTERVIEW",
+   "EXM_MRI",
+   "EXM_NASAL_CAVITY_INSPECTION",
+   "EXM_NECK_PALPATION",
+   "EXM_NEUROLOGICAL_TESTING",
+   "EXM_OPHTHALMOSCOPY",
+   "EXM_ORAL_CAVITY_INSPECTION",
+   "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+   "EXM_PULSE_FINDING",
+   "EXM_SPEECH_LISTENING",
+   "EXM_TEMPERATURE_MEASUREMENT",
+   "EXM_THORAX_PERCUSSION",
+   "EXM_URINE_SAMPLE_ANALYSIS_SAMPLING",
+   "EXM_USG"
+  ],
+  "DPT_NEUROLOGY": [
+   "EXM_ABDOMINAL_PALPATION",
+   "EXM_ANGIOGRAPHY",
+   "EXM_AUDIOMETRY",
+   "EXM_BACTERIA_CULTIVATION_SAMPLING",
+   "EXM_BASIC_VISUAL_TEST",
+   "EXM_BIOPSY_SAMPLING",
+   "EXM_BLOOD_PRESSURE_AND_PULSE_MEASUREMENT",
+   "EXM_BLOOD_TEST_SAMPLING",
+   "EXM_CBC_SAMPLING",
+   "EXM_CC_BLOOD_ANALYSIS",
+   "EXM_CC_ECHO",
+   "EXM_CHEST_LISTENING",
+   "EXM_CT",
+   "EXM_DIFFERENTIAL_DIAGNOSIS",
+   "EXM_EAR_EXAMINATION",
+   "EXM_ECG",
+   "EXM_ECHO",
+   "EXM_EEG",
+   "EXM_ELISA_SAMPLING",
+   "EXM_EVALUATION",
+   "EXM_GONIOSCOPY",
+   "EXM_HEART_MONITORING",
+   "EXM_INTERVIEW",
+   "EXM_MRI",
+   "EXM_NECK_PALPATION",
+   "EXM_NEUROLOGICAL_TESTING",
+   "EXM_OPHTHALMOSCOPY",
+   "EXM_ORAL_CAVITY_INSPECTION",
+   "EXM_PCR_SAMPLING",
+   "EXM_PERIMETRY",
+   "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+   "EXM_SEROLOGY_TESTING_SAMPLING",
+   "EXM_SKIN_INJECTION_TEST",
+   "EXM_SPEECH_LISTENING",
+   "EXM_SPINAL_FLUID_ANALYSIS_SAMPLING",
+   "EXM_TEMPERATURE_MEASUREMENT",
+   "EXM_THORAX_PERCUSSION",
+   "EXM_TONOMETRY"
+  ],
+  "DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY": [
+   "EXM_ABDOMINAL_PALPATION",
+   "EXM_BLOOD_TEST_SAMPLING",
+   "EXM_CBC_SAMPLING",
+   "EXM_CHEST_LISTENING",
+   "EXM_CRP",
+   "EXM_CT",
+   "EXM_DIFFERENTIAL_DIAGNOSIS",
+   "EXM_EAR_EXAMINATION",
+   "EXM_EMG",
+   "EXM_INTERVIEW",
+   "EXM_MRI",
+   "EXM_NECK_PALPATION",
+   "EXM_ORAL_CAVITY_INSPECTION",
+   "EXM_PHYSICAL_AND_VISUAL_EXAMINATION",
+   "EXM_SEROLOGY_TESTING_SAMPLING",
+   "EXM_TEMPERATURE_MEASUREMENT",
+   "EXM_USG",
+   "EXM_X_RAY_BACK",
+   "EXM_X_RAY_HEAD",
+   "EXM_X_RAY_LOWER_LIMB",
+   "EXM_X_RAY_TORSO",
+   "EXM_X_RAY_UPPER_LIMB"
+  ]
+ },
+ "dept_treatments": {
+  "DPT_EMERGENCY": [
+   "TRT_ANALGESICS",
+   "TRT_ANTIBIOTICS",
+   "TRT_ANTIDEPRESSIVES",
+   "TRT_ANTIDIARRHEALS",
+   "TRT_ANTIFUNGAL_OINTMENT",
+   "TRT_ANTIHISTAMINES",
+   "TRT_ANTIPYRETICS",
+   "TRT_ANTITAPEWORM_PILLS",
+   "TRT_ANTITUSICS",
+   "TRT_ANTIVIROTICS",
+   "TRT_BANDAGE",
+   "TRT_BRONCHODILATORS",
+   "TRT_COLD_TILING",
+   "TRT_DIET_MODIFICATION",
+   "TRT_DOCTOR'S_RECOMMENDATIONS",
+   "TRT_EMERGENCY_CARE",
+   "TRT_EXERCISE",
+   "TRT_FOOT_CREAM",
+   "TRT_HOME_TREATMENT",
+   "TRT_IRON_SUPPLEMENT",
+   "TRT_LEG_ORTHOSIS",
+   "TRT_MUCOLYTICS",
+   "TRT_NSAIDS",
+   "TRT_NUMBING_OINTMENT",
+   "TRT_REHYDRATION",
+   "TRT_REST",
+   "TRT_SALINE_NASAL_SPRAY",
+   "TRT_SLEEPING_DRUGS",
+   "TRT_STEROID_TOPICAL_CREAM",
+   "TRT_STOMACHICS",
+   "TRT_VASODILATORS",
+   "TRT_VITAMIN_SUPPLEMENTATION"
+  ],
+  "DPT_GENERAL_SURGERY_DEPARTMENT": [
+   "TRT_A1AT_REPLACEMENT",
+   "TRT_ABDOMINAL_SURGERY",
+   "TRT_ACE_INHIBITOR",
+   "TRT_ANALGESICS",
+   "TRT_ANTACIDS",
+   "TRT_ANTIBIOTICS",
+   "TRT_ANTIDIARRHEALS",
+   "TRT_ANTIHYPERTENSIVES",
+   "TRT_ANTIPYRETICS",
+   "TRT_ANTITHYROID_MEDICATION",
+   "TRT_ANTIVIROTICS",
+   "TRT_BAND_LIGATION",
+   "TRT_BETA_BLOCKERS",
+   "TRT_BLOOD_TRANSFUSION",
+   "TRT_BONE_STRENGTH_PILLS",
+   "TRT_BRONCHODILATORS",
+   "TRT_COLD_TILING",
+   "TRT_CORTICOSTEROIDS",
+   "TRT_DIALYSIS",
+   "TRT_DIET_MODIFICATION",
+   "TRT_DIURETICS",
+   "TRT_EMERGENCY_CARE",
+   "TRT_ENDOSCOPIC_CAUTERIZATION",
+   "TRT_HOME_TREATMENT",
+   "TRT_HOSPITALIZATION_HIGH_PRIORITY",
+   "TRT_HOSPITALIZATION_NORMAL",
+   "TRT_HOSPITALIZATION_TRAUMA",
+   "TRT_INTERFERON_ALPHA-2B",
+   "TRT_INTRAVENOUS_ANTIBIOTICS",
+   "TRT_INTRAVENOUS_CALCIUM_GLUCONATE",
+   "TRT_INTRAVENOUS_NUTRITION",
+   "TRT_LAPAROSCOPIC_SURGERY",
+   "TRT_LIVER_CONTROL_MEDICATION",
+   "TRT_NSAIDS",
+   "TRT_OXYGENOTHERAPY",
+   "TRT_PERT",
+   "TRT_PRESSURE_BANDAGE",
+   "TRT_PROTON_PUMP_INHIBITORS",
+   "TRT_PURGATIVES",
+   "TRT_REHYDRATION",
+   "TRT_REST",
+   "TRT_SHOCK_WAVE_LITHOTRIPSY",
+   "TRT_SPASMOLYTICS",
+   "TRT_STOMACHICS",
+   "TRT_SYNTHETIC_THYROID_HORMONES",
+   "TRT_TRANQUILIZERS",
+   "TRT_TRIPLE_THERAPY_TREATMENT",
+   "TRT_VITAMIN_SUPPLEMENTATION"
+  ],
+  "DPT_INTERNAL_MEDICINE_DEPARTMENT": [
+   "TRT_A1AT_REPLACEMENT",
+   "TRT_ACE_INHIBITOR",
+   "TRT_ANALGESICS",
+   "TRT_ANTIBIOTICS",
+   "TRT_ANTIDIARRHEALS",
+   "TRT_ANTIHISTAMINES",
+   "TRT_ANTIMYCOTICS",
+   "TRT_ANTIPARASITIC_DRUGS",
+   "TRT_ANTIPYRETICS",
+   "TRT_ANTITUSICS",
+   "TRT_ANTI_ARRHYTMICALS",
+   "TRT_ANXIOLYTICS",
+   "TRT_ARTIFICIAL_VENTILATION",
+   "TRT_BETA_BLOCKERS",
+   "TRT_BLOOD_TRANSFUSION",
+   "TRT_BONE_STRENGTH_PILLS",
+   "TRT_BRONCHODILATORS",
+   "TRT_CHELATION_THERAPY",
+   "TRT_CORTICOSTEROIDS",
+   "TRT_DESMOPRESSIN",
+   "TRT_DIET_MODIFICATION",
+   "TRT_DIURETICS",
+   "TRT_DOCTOR'S_RECOMMENDATIONS",
+   "TRT_EAR_DROPS",
+   "TRT_EMERGENCY_CARE",
+   "TRT_ETHANOL_DOSES",
+   "TRT_HOME_TREATMENT",
+   "TRT_HOSPITALIZATION_HIGH_PRIORITY",
+   "TRT_HOSPITALIZATION_ICU",
+   "TRT_HOSPITALIZATION_NORMAL",
+   "TRT_HOSPITALIZATION_TRAUMA",
+   "TRT_HYDROXYUREA",
+   "TRT_INSULIN_THERAPY",
+   "TRT_INTRAVENOUS_ANTIBIOTICS",
+   "TRT_INTRAVENOUS_CORTICOSTEROIDS",
+   "TRT_INTRAVENOUS_INFUSION",
+   "TRT_MANNITOL_DOSES",
+   "TRT_MIEP",
+   "TRT_MUCOLYTICS",
+   "TRT_NSAIDS",
+   "TRT_NUMBING_OINTMENT",
+   "TRT_OXYGENOTHERAPY",
+   "TRT_PLATELET_TRANSFUSION",
+   "TRT_PULMONARY_SURGERY",
+   "TRT_PURGATIVES",
+   "TRT_REHYDRATION",
+   "TRT_REST",
+   "TRT_SALINE_NASAL_SPRAY",
+   "TRT_SLEEPING_DRUGS",
+   "TRT_SPASMOLYTICS",
+   "TRT_STEROID_TOPICAL_CREAM",
+   "TRT_STOMACHICS",
+   "TRT_THORACENTESIS",
+   "TRT_TRANQUILIZERS"
+  ],
+  "DPT_CARDIOLOGY": [
+   "TRT_ACE_INHIBITOR",
+   "TRT_ANALGESICS",
+   "TRT_ANTIBIOTICS",
+   "TRT_ANTIHYPERTENSIVES",
+   "TRT_ANTIPYRETICS",
+   "TRT_ARTIFICIAL_VENTILATION",
+   "TRT_BETA_BLOCKERS",
+   "TRT_BLOOD_TRANSFUSION",
+   "TRT_BRONCHODILATORS",
+   "TRT_CARDIAC_SURGERY",
+   "TRT_CLOT_PREVENTING_DRUGS",
+   "TRT_CORTICOSTEROIDS",
+   "TRT_DEFIBRILLATION",
+   "TRT_DIET_MODIFICATION",
+   "TRT_DIURETICS",
+   "TRT_EMERGENCY_CARE",
+   "TRT_ENDOSCOPIC_CAUTERIZATION",
+   "TRT_HOME_TREATMENT",
+   "TRT_HOSPITALIZATION_HIGH_PRIORITY",
+   "TRT_HOSPITALIZATION_NORMAL",
+   "TRT_HOSPITALIZATION_TRAUMA",
+   "TRT_INTRAVENOUS_ANTIBIOTICS",
+   "TRT_INTRAVENOUS_CORTICOSTEROIDS",
+   "TRT_INTRAVENOUS_INFUSION",
+   "TRT_INTRAVENOUS_NUTRITION",
+   "TRT_NITRATES",
+   "TRT_NSAIDS",
+   "TRT_OXYGENOTHERAPY",
+   "TRT_RENAL_VASCULAR_SURGERY",
+   "TRT_REST",
+   "TRT_SLEEPING_DRUGS",
+   "TRT_THROMBOLYTICS",
+   "TRT_TPA",
+   "TRT_VASODILATORS"
+  ],
+  "DPT_NEUROLOGY": [
+   "TRT_ACE_INHIBITOR",
+   "TRT_ANALGESICS",
+   "TRT_ANTIBIOTIC_OINTMENT",
+   "TRT_ANTIHISTAMINES",
+   "TRT_ANTIHYPERTENSIVES",
+   "TRT_ANTIPYRETICS",
+   "TRT_ANTIVIROTICS",
+   "TRT_ARTIFICIAL_VENTILATION",
+   "TRT_BANDAGE",
+   "TRT_BETA_BLOCKERS",
+   "TRT_BOTULINUM_ANTITOXIN",
+   "TRT_BRONCHODILATORS",
+   "TRT_CORTICOSTEROIDS",
+   "TRT_CRANIOTOMY",
+   "TRT_DIET_MODIFICATION",
+   "TRT_DIURETICS",
+   "TRT_EMERGENCY_CARE",
+   "TRT_EYE_DROPS",
+   "TRT_EYE_SURGERY",
+   "TRT_FRACTURE_SURGERY_HEAD",
+   "TRT_HOME_TREATMENT",
+   "TRT_HOSPITALIZATION_HIGH_PRIORITY",
+   "TRT_HOSPITALIZATION_NORMAL",
+   "TRT_HOSPITALIZATION_TRAUMA",
+   "TRT_INDUCED_COMA",
+   "TRT_INTRAVENOUS_ANTIBIOTICS",
+   "TRT_INTRAVENOUS_CORTICOSTEROIDS",
+   "TRT_INTRAVENOUS_IMMUNOGLOBULIN",
+   "TRT_NSAIDS",
+   "TRT_OXYGENOTHERAPY",
+   "TRT_PLASMAPHERESIS",
+   "TRT_PURGATIVES",
+   "TRT_RABIES_IMMUNE_GLOBULIN",
+   "TRT_REST",
+   "TRT_SLEEPING_DRUGS",
+   "TRT_SPASMOLYTICS",
+   "TRT_STOMACHICS",
+   "TRT_TRANQUILIZERS",
+   "TRT_VP_SHUNTING"
+  ],
+  "DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY": [
+   "TRT_ANALGESICS",
+   "TRT_ANTIBIOTICS",
+   "TRT_ANTIHEMORRHAGICS",
+   "TRT_ANTIPYRETICS",
+   "TRT_ARM_CAST",
+   "TRT_ARM_ORTHOSIS",
+   "TRT_BANDAGE",
+   "TRT_BLOOD_TRANSFUSION",
+   "TRT_BONE_STRENGTH_PILLS",
+   "TRT_BOSTON_BRACE",
+   "TRT_CHOLECALCIFEROL_SUPPLEMENT",
+   "TRT_CLOSED_REDUCTION",
+   "TRT_COLD_TILING",
+   "TRT_COMPRESSION_WRAPS",
+   "TRT_CORTICOSTEROIDS",
+   "TRT_CORTICOSTEROID_INJECTIONS",
+   "TRT_DOCTOR'S_RECOMMENDATIONS",
+   "TRT_ELBOW_PAD",
+   "TRT_EMERGENCY_CARE",
+   "TRT_ENDOSCOPIC_SURGERY",
+   "TRT_EXERCISE",
+   "TRT_FRACTURE_SURGERY_ARM",
+   "TRT_FRACTURE_SURGERY_HEAD_OT",
+   "TRT_FRACTURE_SURGERY_LEG",
+   "TRT_HIP_REPLACEMENT_SURGERY",
+   "TRT_HOME_TREATMENT",
+   "TRT_HOSPITALIZATION_HIGH_PRIORITY",
+   "TRT_HOSPITALIZATION_NORMAL",
+   "TRT_HOSPITALIZATION_TRAUMA",
+   "TRT_INTRAVENOUS_CALCIUM_GLUCONATE",
+   "TRT_JOINT_SURGERY_ARM",
+   "TRT_JOINT_SURGERY_LEG",
+   "TRT_LEG_CAST",
+   "TRT_LEG_ORTHOSIS",
+   "TRT_NSAIDS",
+   "TRT_OSTEOMYELITIS_SURGERY",
+   "TRT_PROLIFERATION_THERAPY",
+   "TRT_REHABILITATION",
+   "TRT_REPLANTATION",
+   "TRT_REST",
+   "TRT_RICE",
+   "TRT_SLEEPING_DRUGS",
+   "TRT_SPASMOLYTICS",
+   "TRT_STEROID_TOPICAL_CREAM",
+   "TRT_VITAMIN_SUPPLEMENTATION",
+   "TRT_WOUND_CLOSURE"
+  ]
+ },
+ "occurrences": [
+  "OCCURRENCE_COMMON",
+  "OCCURRENCE_UNCOMMON",
+  "OCCURRENCE_RARE"
+ ]
+}

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+
+    <!-- Tumeur cérébrale (à évacuer) -->
+    <GameDBMedicalCondition ID="DIA_ALG_TUMEUR_CEREBRALE">
+        <AbbreviationLocID>DIA_ALG_TUMEUR_CEREBRALE_DESCRIPTION</AbbreviationLocID>
+        <Duration>5</Duration>
+        <OccurrenceRef>OCCURRENCE_RARE</OccurrenceRef>
+        <Symptoms>
+            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>90</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_HEADACHE</GameDBSymptomRef>
+            </GameDBSymptomRules>
+            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>40</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_VOMITING</GameDBSymptomRef>
+            </GameDBSymptomRules>
+            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>30</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_SEIZURES</GameDBSymptomRef>
+            </GameDBSymptomRules>
+            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>30</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_HEMIPARESIS</GameDBSymptomRef>
+            </GameDBSymptomRules>
+            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>30</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_BLURRED_VISION</GameDBSymptomRef>
+            </GameDBSymptomRules>
+            <GameDBSymptomRules>
+                <DayOfFirstOccurence>0</DayOfFirstOccurence>
+                <ProbabilityPercent>20</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_CONFUSION</GameDBSymptomRef>
+            </GameDBSymptomRules>
+            <GameDBSymptomRules>
+                <ProbabilityPercent>100</ProbabilityPercent>
+                <GameDBSymptomRef>SYM_ALG_PROCESSUS_EXPANSIF</GameDBSymptomRef>
+            </GameDBSymptomRules>
+        </Symptoms>
+        <Examinations>
+            <ExaminationRef>EXM_INTERVIEW</ExaminationRef>
+            <ExaminationRef>EXM_PHYSICAL_AND_VISUAL_EXAMINATION</ExaminationRef>
+            <ExaminationRef>EXM_BASIC_VISUAL_TEST</ExaminationRef>
+            <ExaminationRef>EXM_OPHTHALMOSCOPY</ExaminationRef>
+            <ExaminationRef>EXM_SPEECH_LISTENING</ExaminationRef>
+            <ExaminationRef>EXM_MRI</ExaminationRef>
+            <ExaminationRef>EXM_CT</ExaminationRef>
+            <ExaminationRef>EXM_DIFFERENTIAL_DIAGNOSIS</ExaminationRef>
+        </Examinations>
+        <Treatments>
+            <TreatmentRef>TRT_ALG_EVACUATION</TreatmentRef>
+            <TreatmentRef>TRT_ANALGESICS</TreatmentRef>
+            <TreatmentRef>TRT_STOMACHICS</TreatmentRef>
+            <TreatmentRef>TRT_ANTI_SEIZURES_MEDICINE</TreatmentRef>
+            <TreatmentRef>TRT_EYE_DROPS</TreatmentRef>
+            <TreatmentRef>TRT_TRANQUILIZERS</TreatmentRef>
+            <TreatmentRef>TRT_CORTICOSTEROIDS</TreatmentRef>
+        </Treatments>
+        <IconIndex>1753</IconIndex>
+        <DepartmentRef>DPT_NEUROLOGY</DepartmentRef>
+        <InsurancePayment>1500</InsurancePayment>
+        <Tags>
+            <Tag>disease</Tag>
+            <Tag>clinic</Tag>
+        </Tags>
+    </GameDBMedicalCondition>
+</Database>
