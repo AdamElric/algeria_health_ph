@@ -70,6 +70,26 @@ trauma tenu par les A/R. Elles sont dans `plugin/CHU_Algerie_Regles`, un plugin
 BepInEx 5. Le détail est dans
 [docs/organisation_anesthesie_reanimation.md](docs/organisation_anesthesie_reanimation.md).
 
+### Radiologie
+
+- **Radiologues** : ce sont des médecins (Résident, Maître-assistant, Maître de
+  conférences, Professeur ; pas d'interne). Le service de radiologie a un
+  Professeur chef de service. Ils travaillent dans la **salle d'interprétation**
+  (nouvelle salle, un ordinateur par radiologue).
+- **MIMSP** : le personnel radio du jeu, renommé. Il faut un MIMSP dans chaque
+  salle pour faire tourner la machine.
+- **Validation** : scanner, IRM, angiographie et radios autres que le thorax ne
+  se font que si un radiologue est en poste dans l'unité pour la même équipe
+  (jour ou nuit) et si le service de radiologie a son Professeur chef. La radio
+  du thorax ne demande qu'un MIMSP.
+- **Radiologie des urgences** (nouveau service) : salle de radio obligatoire,
+  scanner et échographie facultatifs, Résidents et Maîtres-assistants
+  seulement. Elle reçoit les patients externes des UMC. Le **service de
+  radiologie** reçoit les patients hospitalisés (et les externes des autres
+  services). Sans unité aux urgences, tout passe par le service.
+- Les radiologues des urgences ont le chef du service de radiologie comme
+  supérieur.
+
 Installation :
 
 1. Installer BepInEx 5 (version `win_x64`) dans le dossier du jeu : copier le
@@ -108,6 +128,9 @@ service n'utilise : rien de bloquant.
 
 - Les horaires des gardes (équipes jour et nuit de 12 h) sont codés dans le
   jeu : un mod XML peut les renommer mais pas les changer.
-- Le mod et le plugin se chargent sans erreur (menu du jeu atteint, 45
-  méthodes du jeu adaptées aux deux réanimations), mais ils n'ont pas encore
-  été essayés en cours de partie.
+- Le mod et le plugin se chargent sans erreur (menu du jeu atteint, 71
+  méthodes du jeu réécrites pour les réanimations et la radiologie), mais ils
+  n'ont pas encore été essayés en cours de partie.
+- Un médecin déjà embauché ailleurs ne peut pas être muté en radiologie (le jeu
+  l'interdit) : il faut embaucher les radiologues depuis un poste de la salle
+  d'interprétation.

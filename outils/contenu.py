@@ -395,6 +395,32 @@ REANIMATIONS = {
 }
 
 # ---------------------------------------------------------------------------
+# Radiologie : service (patients hospitalisés) et unité des urgences (externes des UMC).
+# Radiologues = médecins (spécialité ci-dessous) ; MIMSP = personnel radio du jeu.
+# Les salles listées sont facultatives ; la salle de radio et la salle d'attente sont obligatoires.
+# ---------------------------------------------------------------------------
+SPECIALITE_RADIOLOGIE = dict(
+    id="SKILL_ALG_DOC_SPEC_RADIOLOGIE", nom="Radiologie",
+    description="Le radiologue interprète et valide les examens d'imagerie : scanner, IRM, angiographie, radiographies.")
+
+SALLE_LECTURE = dict(
+    id="ROOM_TYPE_ALG_SALLE_LECTURE", nom="Salle d'interprétation",
+    description="Bureau des radiologues : ils y lisent et valident les examens d'imagerie. Un ordinateur par radiologue.")
+
+RADIOLOGIES = {
+    "DPT_RADIOLOGY": dict(
+        verrou="false", ordre=10, nom_fichier="Radiologie",
+        salles=[("ROOM_TYPE_ALG_SALLE_LECTURE", 0, 2), ("ROOM_TYPE_CLEANING_CLOSET", 0, 1),
+                ("ROOM_TYPE_ANGIOGRAPHY_ROOM", 0, 1), ("ROOM_TYPE_CT_ROOM", 0, 1), ("ROOM_TYPE_MRI_ROOM", 0, 1),
+                ("ROOM_TYPE_RADIO_CARDIO_UNIT", 0, 1), ("ROOM_TYPE_RADIO_SONO_UNIT", 0, 1)]),
+    "DPT_ALG_RADIO_URGENCES": dict(
+        verrou="false", ordre=11, nom_fichier="RadioUrgences",
+        nom="Radiologie des urgences",
+        salles=[("ROOM_TYPE_ALG_SALLE_LECTURE", 0, 1), ("ROOM_TYPE_CLEANING_CLOSET", 0, 1),
+                ("ROOM_TYPE_CT_ROOM", 0, 1), ("ROOM_TYPE_RADIO_SONO_UNIT", 0, 1)]),
+}
+
+# ---------------------------------------------------------------------------
 # Messages des règles du CHU (affichés par le plugin)
 # ---------------------------------------------------------------------------
 MESSAGES_REGLES = {
@@ -406,6 +432,9 @@ MESSAGES_REGLES = {
     "ALG_REGLE_REA_AR": "La réanimation chirurgicale est tenue par les anesthésistes-réanimateurs.",
     "ALG_REGLE_REA_MED": "La réanimation médicale est tenue par les réanimateurs médicaux.",
     "ALG_REGLE_CTD_AR": "Le CTD est tenu par les anesthésistes-réanimateurs.",
+    "ALG_REGLE_RADIO_INTERNE": "Pas d'interne en radiologie : le premier grade est Résident.",
+    "ALG_REGLE_RADIO_RADIOLOGUE": "En radiologie, seuls les radiologues peuvent occuper un poste de médecin.",
+    "ALG_REGLE_RADIO_URGENCES": "La radiologie des urgences est tenue par des Résidents et des Maîtres-assistants.",
     "NOTIF_ALG_SERVICE_SANS_PROFESSEUR": "Service fermé : pas de Professeur",
     "NOTIF_ALG_SERVICE_SANS_PROFESSEUR_TEXT": "<i>{1}</i> ne peut pas ouvrir sans un Professeur. "
                                               "Embauchez un Professeur : il deviendra chef de service.",
@@ -431,7 +460,11 @@ RENOMMAGES = {
     "DPT_ORTHOPAEDICS_AND_TRAUMATOLOGY": "Service d'orthopédie et traumatologie",
     "DPT_CARDIOLOGY": "Service de cardiologie",
     "DPT_NEUROLOGY": "Service de neurologie",
-    "DPT_RADIOLOGY": "Service d'imagerie médicale",
+    "DPT_RADIOLOGY": "Service de radiologie",
+    "LAB_TECHNOLOGIST_RADIOLOGIST": "MIMSP (manipulateur en imagerie)",
+    "LAB_TECHNOLOGIST_RADIOLOGISTS": "MIMSP",
+    "SKILL_LAB_SPECIALIST_SPEC_RADIOLOGY": "Manipulation en imagerie (MIMSP)",
+    "SKILL_LAB_SPECIALIST_SPEC_RADIOLOGY_DESCRIPTION": "Le MIMSP (manipulateur en imagerie médicale de santé publique) fait tourner les appareils de radiologie. Il fait seul la radio du thorax ; les autres examens sont validés par un radiologue.",
     "DPT_LAB": "Laboratoire central",
     # Anesthésie-réanimation
     "DPT_ICU": "Réanimation chirurgicale (département A/R)",

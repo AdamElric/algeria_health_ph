@@ -30,8 +30,15 @@ namespace CHU_Algerie
             bool consultation = typeSalle.AcceptsOutpatients;
             int grade = Ids.Grade(perso);
 
+            bool radiologie = idService == Ids.Radiologie || idService == Ids.RadioUrgences;
+            if (grade <= Ids.Interne && radiologie)
+                return "ALG_REGLE_RADIO_INTERNE";
             if (grade <= Ids.Interne && idService != Ids.Urgences && equipe != Shift.NIGHT)
                 return "ALG_REGLE_INTERNE";
+            if (radiologie && !Ids.ASpecialite(perso, Ids.SpecRadio))
+                return "ALG_REGLE_RADIO_RADIOLOGUE";
+            if (idService == Ids.RadioUrgences && grade > Ids.MaitreAssistant)
+                return "ALG_REGLE_RADIO_URGENCES";
 
             if (grade >= Ids.Professeur)
             {

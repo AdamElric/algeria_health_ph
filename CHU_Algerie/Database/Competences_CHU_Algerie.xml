@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Fichier généré par outils/generer_mod.py : modifier outils/contenu.py puis relancer le script. -->
+<Database>
+
+    <GameDBSkill ID="SKILL_ALG_DOC_SPEC_RADIOLOGIE">
+        <AbbreviationLocID>SKILL_ALG_DOC_SPEC_RADIOLOGIE_DESCRIPTION</AbbreviationLocID>
+        <ParentSkill>SKILL_DOC_QUALIF_GENERAL_MEDICINE</ParentSkill>
+        <IconIndex>437</IconIndex>
+        <ExtraLevelingPercent>100</ExtraLevelingPercent>
+    </GameDBSkill>
+</Database>

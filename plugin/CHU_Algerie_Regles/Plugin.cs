@@ -18,7 +18,7 @@ namespace CHU_Algerie
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "adamelric.chu_algerie.regles";
-        public const string Version = "0.1.0";
+        public const string Version = "0.2.0";
 
         internal static ManualLogSource Log;
         private float m_prochaineVerification;
@@ -102,6 +102,7 @@ namespace CHU_Algerie
                 {
                     ChefDeService.VerifierTousLesServices();
                     DepartementAR.RattacherLesAR();
+                    Radiologie.RattacherLesRadiologues();
                 }
             }
             catch (Exception e)
